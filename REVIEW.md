@@ -38,6 +38,15 @@ Files: [`src/i18n/ui/pt.ts`](src/i18n/ui/pt.ts) · [`src/i18n/ui/es.ts`](src/i18
 - [ ] **NEW** Contact form: labels, required note, error messages and the notice «Obrigado! O envio pelo site ainda não está ativo…» with the email link (until the form sends, Phase 4).
 - [ ] **NEW** Filters and helpers: «Filtrar por país», «Todos os países», «Filtrar por tipo», «Todos», «N resultados», «Nesta página», «Última atualização», «Adicionar ao calendário (ficheiro .ics)», «Copiar IBAN / Copiar número» + «copiado», «Vídeo de apresentação em breve» (CEAPE), «Secções principais» (404).
 
+## Owner changes (2026-11-27, DECISIONS §20)
+
+- [ ] **ES wording (proposed by Claude):** Ofrendar, Herramientas / Todas las herramientas, «¿Dónde encontrarnos?», Reuniones, «CODE (Centro de la Obra de Dios en Europa)», «Únete a nosotros para disfrutar de la palabra profética y llevar a Cristo por toda Europa», «Formas de ofrendar», «Ofrendar en línea», «Inversores del Reino». Confirm.
+- [ ] **Derived PT wording:** «Todas as ferramentas», «Formação e ferramentas», «Formas de ofertar», «Ofertar online», «horários das reuniões», «Apoie … com uma oferta». The «Ofertar» page text still says «donativos» in the body/FAQ/aside — keep or change?
+- [ ] **New churches:** names «Igreja em Barcelona / Valência / Braga / Aveiro»; addresses exactly as given (no postal codes); Valência's address is in Xirivella. Coordinates from OpenStreetMap — **Braga is approximate** (only the street was found). The shared `city` field shows «Valencia» (local spelling) in lists, also on PT pages. Check each map.
+- [ ] **CEAPE** (PT + ES): literal translation of the original English — please read once against the old page.
+- [ ] **Event pictures:** Valencia (Ciudad de las Artes y las Ciencias, Diego Delso, CC BY-SA 3.0), Barcelona (Sagrada Família, Américo Toledano, CC BY-SA 4.0), Madrid (Edificio Metrópolis, Diego Delso, CC BY-SA 4.0), Porto (view from Gaia, Diego Delso, CC BY-SA 4.0), Vaihingen (Schloss Kaltenstein, Roland Knobloch, CC0). Approve or ask for others. **CODE logo file still needed.**
+- [ ] «Vaihingen» = Vaihingen an der Enz (Kleinglattbach). Confirm.
+
 ## Phase 4 additions
 
 - [ ] **CHANGED / NEW — ACIP to approve** Privacy Policy (PT + ES): §3 new bullet (contact form); §8 cookies rewritten (the old list named WordPress cookies that the new site doesn't use; now: no own cookies, analytics without cookies, Turnstile, YouTube only after a click); §13 new paragraph (Cloudflare hosting/analytics/Turnstile, Resend for form emails, OpenStreetMap maps, YouTube privacy mode). The «last updated» date was **not** changed: set it when approved.

@@ -124,6 +124,29 @@
 - CEAPE video link (or decision on the old MP4 files).
 - Live check (workers.dev, commit `38ab655`): `/frota-code/`, `/es/author/x/`, `/sitemap-2.xml` → 410; pages and own sitemaps 200; unknown URL 404; `/api/contact` → 422 with field errors; CSP meta + `frame-ancestors` header present; overview map rendered. Full e2e suite not re-run against the live site.
 
+## Owner changes ✅ (2026-11-27, DECISIONS §20)
+
+### Done
+
+- Wording PT/ES (Ofertar, Ferramentas, Onde nos encontrar?, Reuniões, CODE, new «Junte-se a nós» heading) in UI strings, content and schema help texts; new URLs `/ofertar/`, `/ferramentas/…` (+ ES) with 301s from the old ones.
+- 4 new churches (Barcelona, Valência, Braga, Aveiro) with street maps; Churches map, footer, filters, About text updated.
+- Event default pictures per city (`artwork` field / host church), 5 Commons photos with credits (`scripts/fetch-event-art.mjs`); CODE waits for its logo.
+- «Investidores do Reino» resource card; CEAPE literal translation (PT/ES).
+- Home: «Europe» line removed, mission/vision side by side; textured hero/footer; CSS animations (reduced-motion safe); header language menu.
+- Screenshots: `docs/screenshots/changes-1/`.
+
+### Verified (2026-11-27, local Windows)
+
+- `npm run lint` ✅ · `npm run check` ✅ 0 errors · `npm run build` ✅.
+- `npm test` ✅ **291 passed, 6 skipped** (incl. new language-menu keyboard test, 9-church filter counts, no overflow at 320–1440 px after shortening the «Ofertar» button padding on very small screens).
+- `npm run lhci` ✅ 17 URLs: performance 100, accessibility 100.
+- `npx wrangler dev`: `/programas/…`, `/doar/`, `/es/donar/`, `/es/programas/…`, `/ceape/`, `/offers/` → 301 to the new URLs; new pages 200.
+
+### Not done
+
+- CODE logo (event picture for CODE events) — owner to add the file in `brand/Logos/`.
+- Human review of the items in REVIEW.md → «Owner changes».
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.

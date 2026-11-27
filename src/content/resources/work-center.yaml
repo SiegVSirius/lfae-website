@@ -1,10 +1,10 @@
-# Source: resources page, "Work Center" = Centro de Obra (COE). Description: NEW.
+# Source: resources page, "Work Center" = CODE (formerly COE, DECISIONS §20). Description: NEW.
 order: 9
 category: programs
 title:
-  pt: Centro de Obra (COE)
-  es: Centro de Obra (COE)
+  pt: CODE (Centro da Obra de Deus na Europa)
+  es: CODE (Centro de la Obra de Dios en Europa)
 description:
-  pt: 'Materiais do Centro de Obra em Torres Vedras.'
-  es: 'Materiales del Centro de Obra en Torres Vedras.'
+  pt: 'Materiais do CODE em Torres Vedras.'
+  es: 'Materiales del CODE en Torres Vedras.'
 url: 'https://drive.google.com/drive/folders/13rEq7ULXjjeb3RHu7SjFLyaROVMAJXhe?usp=drive_link'

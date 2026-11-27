@@ -47,6 +47,29 @@ export function extractHeadings(source: string | undefined): Heading[] {
     .map((t) => ({ id: headingId(t.text), text: t.text.replace(/\*\*/g, '') }));
 }
 
+export interface Section {
+  /** Heading text (Markdown inline), '' for text before the first `## `. */
+  heading: string;
+  /** Markdown of the section without its heading. */
+  body: string;
+}
+
+/** Splits a Markdown text at its `## ` headings, so a template can lay sections out side by side. */
+export function splitSections(source: string | undefined): Section[] {
+  if (!source) return [];
+  const sections: Section[] = [];
+  let current: Section = { heading: '', body: '' };
+  for (const line of source.split('\n')) {
+    const match = /^## (.+)$/.exec(line);
+    if (match) {
+      if (current.heading || current.body.trim()) sections.push(current);
+      current = { heading: match[1]?.trim() ?? '', body: '' };
+    } else current.body += `${line}\n`;
+  }
+  if (current.heading || current.body.trim()) sections.push(current);
+  return sections.map((s) => ({ ...s, body: s.body.trim() }));
+}
+
 /** Renders Markdown. `externalLabel` is the localized sr-only text for external links. */
 export function renderMarkdown(source: string | undefined, externalLabel: string): string {
   if (!source?.trim()) return '';

@@ -1,0 +1,21 @@
+# Source: owner's list (2026-11-27): address and meeting time as given; no postal code given, so none
+# is added. Coordinates: OpenStreetMap Nominatim from the address (REVIEW.md).
+order: 7
+name:
+  pt: Igreja em Aveiro
+  es: Iglesia en Aveiro
+slug:
+  pt: aveiro
+  es: aveiro
+city: Aveiro
+country:
+  pt: Portugal
+  es: Portugal
+address: 'Rua de Sá, 62, Aveiro'
+services:
+  - day: sunday
+    time: '10:00'
+coordinates:
+  lat: 40.6461937
+  lng: -8.6443763
+# contact: left empty on purpose (DECISIONS §9: per-church contacts later)

@@ -7,7 +7,6 @@ export const es = {
   'site.description':
     'Life for All Europe: iglesias en Portugal, España y Alemania, conferencias, formación misionera y recursos para la vida cristiana.',
   'site.legalLine': 'Un ministerio de ACIP',
-  'site.region': 'Europe',
 
   'a11y.skipToContent': 'Saltar al contenido',
   'a11y.mainNav': 'Navegación principal',
@@ -20,14 +19,14 @@ export const es = {
   'nav.home': 'Inicio',
   'nav.churches': 'Iglesias',
   'nav.events': 'Eventos',
-  'nav.programs': 'Programas',
-  'nav.programsAll': 'Todos los programas',
+  'nav.programs': 'Herramientas',
+  'nav.programsAll': 'Todas las herramientas',
   'nav.resources': 'Recursos',
   'nav.about': 'Sobre nosotros',
   'nav.aboutUs': 'Quiénes somos',
   'nav.beliefs': 'Lo que creemos',
   'nav.contact': 'Contacto',
-  'nav.give': 'Donar',
+  'nav.give': 'Ofrendar',
   'nav.privacy': 'Política de privacidad',
   'nav.terms': 'Términos de servicio',
 
@@ -83,10 +82,10 @@ export const es = {
     'Tu ofrenda nos ayuda a anunciar el evangelio y a cuidar de las iglesias en Europa.',
   'page.home.accent': 'Juntos',
   'page.home.aboutLink': 'Conócenos mejor',
-  'page.home.churchesTitle': 'Nuestras iglesias',
+  'page.home.churchesTitle': '¿Dónde encontrarnos?',
   'page.home.churchesLead': 'Visítanos un domingo. Todos son bienvenidos.',
   'page.home.allChurches': 'Ver todas las iglesias',
-  'page.home.programsTitle': 'Formación y programas',
+  'page.home.programsTitle': 'Formación y herramientas',
   'page.home.resourcesTitle': 'Recursos para las iglesias',
   'page.home.resourcesText':
     'Himnos y letras, identidad visual y materiales de las conferencias, listos para usar.',
@@ -101,9 +100,9 @@ export const es = {
   'page.beliefs.description': 'La declaración de fe de Life for All Europe, en diez puntos.',
   'page.churches.title': 'Iglesias',
   'page.churches.description':
-    'Iglesias de Life for All Europe en Lisboa, Oporto, Torres Vedras, Madrid y Kleinglattbach: direcciones, horarios y cómo llegar.',
+    'Iglesias de Life for All Europe en Portugal, España y Alemania: direcciones, horarios de las reuniones y cómo llegar.',
   'page.churches.intro':
-    'Direcciones y horarios de los cultos de nuestras iglesias. ¡Ven a visitarnos un domingo!',
+    'Direcciones y horarios de las reuniones de nuestras iglesias. ¡Ven a visitarnos un domingo!',
   'page.churches.empty': 'Todavía no hay iglesias publicadas.',
   'page.churches.filterLegend': 'Filtrar por país',
   'page.churches.allCountries': 'Todos los países',
@@ -111,10 +110,11 @@ export const es = {
   'page.events.description':
     'Próximas conferencias y encuentros de Life for All Europe: fechas, lugares e inscripciones.',
   'page.events.intro': 'Conferencias, encuentros y otras actividades.',
-  'page.programs.title': 'Programas',
+  'page.programs.title': 'Herramientas',
   'page.programs.description':
-    'Programas de Life for All Europe: el CEAPE, centro de formación misionera en Torres Vedras, y la Inmersión en inglés.',
-  'page.programs.intro': 'Formación misionera y otros programas para crecer en la vida cristiana.',
+    'Herramientas de Life for All Europe: el CEAPE, centro de formación misionera en Torres Vedras, y la Inmersión en inglés.',
+  'page.programs.intro':
+    'Formación misionera y otras herramientas para crecer en la vida cristiana.',
   'page.resources.title': 'Recursos',
   'page.resources.description':
     'Materiales de Life for All Europe en Google Drive: identidad visual, himnos y letras, gritos de guerra y materiales de conferencias.',
@@ -123,7 +123,7 @@ export const es = {
   'page.resources.empty': 'Todavía no hay recursos publicados.',
   'page.resources.filterLegend': 'Filtrar por tipo',
   'page.resources.allTypes': 'Todos',
-  'page.give.title': 'Donar',
+  'page.give.title': 'Ofrendar',
   'page.give.description':
     'Apoya a Life for All Europe con una ofrenda: tarjeta, Multibanco, MB WAY o transferencia bancaria.',
   'page.give.intro': 'Formas de contribuir a la obra de Life for All Europe.',
@@ -140,7 +140,7 @@ export const es = {
   'page.terms.title': 'Términos de servicio',
   'page.terms.description': 'Condiciones de uso de los servicios y eventos de Life for All Europe.',
 
-  'give.methodsTitle': 'Formas de donar',
+  'give.methodsTitle': 'Formas de ofrendar',
   'give.trustTitle': 'Quién recibe las donaciones',
 
   'filter.results': '{count} resultados',
@@ -191,15 +191,16 @@ export const es = {
   'events.registration': 'Inscripción',
   'events.addToCalendar': 'Añadir al calendario',
   'events.addToCalendarHint': '(archivo .ics)',
+  'events.photoCredit': 'Foto:',
   'events.listLabel': 'Próximos eventos',
 
   'church.address': 'Dirección',
-  'church.services': 'Cultos',
+  'church.services': 'Reuniones',
   'church.directions': 'Cómo llegar (Google Maps)',
   'church.contact': 'Contacto',
   'church.contactFallback': 'Para más información, escribe a',
   'church.details': 'Ver iglesia',
-  'church.seoDescription': '{name}: {address}. Cultos: {services}.',
+  'church.seoDescription': '{name}: {address}. Reuniones: {services}.',
   'church.infoTitle': 'Información práctica',
   'church.directionsTitle': 'Cómo llegar',
   'church.directionsGoogle': 'Google Maps',
@@ -238,7 +239,7 @@ export const es = {
   'resources.category.utilities': 'Utilidades',
   'resources.category.music': 'Música e himnos',
   'resources.category.conferences': 'Conferencias',
-  'resources.category.programs': 'Programas',
+  'resources.category.programs': 'Herramientas',
 
   'notFound.title': 'Página no encontrada',
   'notFound.description': 'La página que buscas no existe o ha cambiado de dirección.',

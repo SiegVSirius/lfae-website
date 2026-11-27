@@ -127,6 +127,39 @@ textarea {
 .surface-inverse a {
   color: var(--color-link-inverse);
 }
+/* Navy with texture (home hero, footer): glows on top, dot grid fading in from the left. */
+.surface-textured {
+  background-color: var(--color-bg-inverse);
+  background-image:
+    radial-gradient(ellipse 70% 90% at 0% 0%, var(--texture-glow-navy), var(--texture-fade) 70%),
+    radial-gradient(
+      ellipse 60% 80% at 100% 100%,
+      var(--texture-glow-gold),
+      var(--texture-fade) 70%
+    ),
+    linear-gradient(100deg, var(--color-bg-inverse) 25%, var(--texture-fade) 75%),
+    radial-gradient(circle, var(--texture-dot) var(--texture-dot-size), var(--texture-fade) 0);
+  background-size:
+    auto,
+    auto,
+    auto,
+    var(--texture-dot-gap) var(--texture-dot-gap);
+}
+/* Footer: the reversed logo has its own navy box, so the top-left stays plain navy behind it. */
+.surface-textured--plain-start {
+  background-image:
+    radial-gradient(
+      ellipse 60% 80% at 100% 100%,
+      var(--texture-glow-gold),
+      var(--texture-fade) 70%
+    ),
+    linear-gradient(100deg, var(--color-bg-inverse) 35%, var(--texture-fade) 80%),
+    radial-gradient(circle, var(--texture-dot) var(--texture-dot-size), var(--texture-fade) 0);
+  background-size:
+    auto,
+    auto,
+    var(--texture-dot-gap) var(--texture-dot-gap);
+}
 
 .sr-only {
   position: absolute;
@@ -170,5 +203,56 @@ textarea {
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
+  }
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Motion (DECISIONS §20). CSS only, never needed to read or use anything:
+   - page headers and the home hero rise in once on load (staggered lines);
+   - cards and maps settle into place as they scroll into view (position only, no fading, so
+     text contrast never changes; browsers without scroll-driven animations just show them);
+   - link cards lift slightly on hover.
+   All of it is off for people who ask for reduced motion (see the global rule above).
+   --------------------------------------------------------------------------------------------- */
+@keyframes enter-up {
+  from {
+    opacity: 0;
+    translate: 0 var(--motion-distance);
+  }
+}
+@keyframes settle-up {
+  from {
+    translate: 0 var(--motion-distance);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero__inner > *,
+  .page-header .container > * {
+    animation: enter-up var(--dur-enter) var(--ease-out) both;
+  }
+  .hero__inner > :nth-child(2),
+  .page-header .container > :nth-child(2) {
+    animation-delay: var(--motion-stagger);
+  }
+  .hero__inner > :nth-child(n + 3),
+  .page-header .container > :nth-child(n + 3) {
+    animation-delay: calc(var(--motion-stagger) * 2);
+  }
+
+  @supports (animation-timeline: view()) {
+    main :is(.card, .program, .pillar, .cmap, .smap) {
+      animation: settle-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+
+  main :is(.card, .program) {
+    transition:
+      translate var(--dur-base) var(--ease-out),
+      box-shadow var(--dur-base) var(--ease-out);
+  }
+  main :is(.card, .program):has(a):hover {
+    translate: 0 calc(var(--space-1) * -1);
   }
 }

@@ -12,7 +12,8 @@ type Name =
   | 'external'
   | 'mail'
   | 'phone'
-  | 'play';
+  | 'play'
+  | 'globe';
 interface Props {
   name: Name;
   class?: string;
@@ -33,6 +34,8 @@ const paths: Record<Name, string> = {
   phone:
     'M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z',
   play: 'M8 5v14l11-7z',
+  globe:
+    'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z',
 };
 ---
 

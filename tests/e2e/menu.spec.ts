@@ -47,7 +47,7 @@ test.describe('mobile menu (dialog)', () => {
   test('menu offers Give and both languages', async ({ page }) => {
     await page.locator('[data-menu-open]').click();
     const dialog = page.locator('#mobile-menu');
-    await expect(dialog.getByRole('link', { name: 'Doar' })).toBeVisible();
+    await expect(dialog.getByRole('link', { name: 'Ofertar' })).toBeVisible();
     await expect(dialog.locator('[data-lang-link="es"]')).toBeVisible();
     // Launch scope: Programs = CEAPE + Immersion only, no Photos (DECISIONS §7/§8).
     await expect(dialog.getByRole('link', { name: 'CEAPE' })).toBeVisible();

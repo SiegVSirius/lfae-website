@@ -1,0 +1,21 @@
+# Source: owner's list (2026-11-27): address and meeting time as given; no postal code given, so none
+# is added. Coordinates: OpenStreetMap Nominatim from the address (REVIEW.md).
+order: 2
+name:
+  pt: Igreja em Barcelona
+  es: Iglesia en Barcelona
+slug:
+  pt: barcelona
+  es: barcelona
+city: Barcelona
+country:
+  pt: Espanha
+  es: España
+address: 'Carrer de Nàpols, 337, Barcelona'
+services:
+  - day: sunday
+    time: '10:00'
+coordinates:
+  lat: 41.404924
+  lng: 2.1666154
+# contact: left empty on purpose (DECISIONS §9: per-church contacts later)

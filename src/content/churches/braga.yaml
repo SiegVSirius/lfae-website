@@ -1,0 +1,21 @@
+# Source: owner's list (2026-11-27): address and meeting time as given; no postal code given, so none
+# is added. Coordinates: OpenStreetMap Nominatim from the address; only the street was found, not no. 29 — approximate (REVIEW.md).
+order: 6
+name:
+  pt: Igreja em Braga
+  es: Iglesia en Braga
+slug:
+  pt: braga
+  es: braga
+city: Braga
+country:
+  pt: Portugal
+  es: Portugal
+address: 'Calçada de Santa Tecla, 29, São Victor, Braga'
+services:
+  - day: sunday
+    time: '10:00'
+coordinates:
+  lat: 41.5464
+  lng: -8.4087
+# contact: left empty on purpose (DECISIONS §9: per-church contacts later)

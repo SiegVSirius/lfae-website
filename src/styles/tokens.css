@@ -22,6 +22,15 @@
   --color-bg: var(--color-white);
   --color-bg-alt: var(--color-mist);
   --color-bg-inverse: var(--color-navy);
+  /* Texture of the navy hero and footer (.surface-textured): soft glows + a faint dot grid that
+     fades in towards the right, behind the crown. Brand colours at low alpha (DECISIONS §20). */
+  --texture-glow-navy: rgb(29 65 82 / 0.95); /* navy-700 */
+  --texture-glow-gold: rgb(224 169 59 / 0.1); /* gold */
+  --texture-dot: rgb(255 255 255 / 0.08);
+  --texture-fade: rgb(21 50 64 / 0); /* navy, transparent */
+  --color-photo-shade: rgb(12 31 40 / 0.88); /* navy-deep: text on event photos */
+  --texture-dot-size: 1px;
+  --texture-dot-gap: 1.25rem;
   --color-bg-inverse-deep: var(--color-navy-deep);
   --color-text: var(--color-navy); /* 13.4:1 on white */
   --color-text-muted: var(--color-slate); /* 5.7:1 on white, 4.9:1 on mist */
@@ -131,6 +140,9 @@
   /* ── Motion ────────────────────────────────────────────────────────────── */
   --dur-fast: 150ms;
   --dur-base: 250ms;
+  --dur-enter: 600ms; /* page header / hero entrance */
+  --motion-distance: 1.5rem; /* how far things rise when they appear */
+  --motion-stagger: 90ms; /* delay between hero lines */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
 
   /* ── Layers ────────────────────────────────────────────────────────────── */

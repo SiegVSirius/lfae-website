@@ -51,7 +51,12 @@ for (let i = 0; i < 40; i++) {
 const browser = await chromium.launch();
 try {
   for (const width of WIDTHS) {
-    const page = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: 1 });
+    // Reduced motion: captures show the final layout, not cards mid-animation.
+    const page = await browser.newPage({
+      viewport: { width, height: 900 },
+      deviceScaleFactor: 1,
+      reducedMotion: 'reduce',
+    });
     for (const p of paths) {
       await page.goto(base + p, { waitUntil: 'networkidle' });
       // Scroll through the page so lazy-loaded images load, then wait for all images.

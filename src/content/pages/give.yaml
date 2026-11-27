@@ -3,8 +3,8 @@
 # on the site (REVIEW.md). Legal identity from the Privacy Policy / Terms (DECISIONS §9: as
 # currently published; no NIF is published, so none is added).
 title:
-  pt: Doar
-  es: Donar
+  pt: Ofertar
+  es: Ofrendar
 intro:
   pt: 'O seu apoio faz-nos crescer. Junte-se à equipa, contribua e ajude-nos a fazer a diferença.'
   es: 'Tu apoyo nos hace crecer. Únete al equipo, ofrenda y ayúdanos a marcar la diferencia.'
@@ -31,11 +31,11 @@ aside:
     Los datos personales de los donantes se tratan conforme a nuestra [política de privacidad](/es/politica-de-privacidad/).
 faq:
   - question:
-      pt: Que formas de doar existem?
-      es: ¿Qué formas de donar hay?
+      pt: Que formas de ofertar existem?
+      es: ¿Qué formas de ofrendar hay?
     answer:
-      pt: 'Pode doar online com cartão ou Multibanco (através do Stripe), por MB WAY (só em Portugal) ou por transferência bancária (SEPA). Os dados estão no início desta página.'
-      es: 'Puedes donar en línea con tarjeta o Multibanco (a través de Stripe), por MB WAY (solo en Portugal) o por transferencia bancaria (SEPA). Los datos están al principio de esta página.'
+      pt: 'Pode ofertar online com cartão ou Multibanco (através do Stripe), por MB WAY (só em Portugal) ou por transferência bancária (SEPA). Os dados estão no início desta página.'
+      es: 'Puedes ofrendar en línea con tarjeta o Multibanco (a través de Stripe), por MB WAY (solo en Portugal) o por transferencia bancaria (SEPA). Los datos están al principio de esta página.'
   - question:
       pt: Quem recebe o meu donativo?
       es: ¿Quién recibe mi donación?

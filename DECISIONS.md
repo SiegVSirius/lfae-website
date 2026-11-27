@@ -237,6 +237,19 @@ Made while building Phase 1; confirm or correct.
 8. **Privacy policy** updated for the new site (no own cookies; Cloudflare, Turnstile, Resend, OpenStreetMap, YouTube facade) — **Proposed** until ACIP approves (REVIEW.md); `updatedAt` stays as published until then.
 9. **Sanity** moves to Phase 5.
 
+## 20. Owner changes after Phase 4 (added 2026-11-27) — Decided (ES wording Proposed)
+
+1. **Wording** (owner): Doar → **Ofertar** (ES **Ofrendar**); Programas → **Ferramentas** (ES **Herramientas**); «As nossas igrejas» → **«Onde nos encontrar?»** (ES «¿Dónde encontrarnos?»); Cultos → **Reuniões** (ES Reuniones); COE → **CODE (Centro da Obra de Deus na Europa)** (ES «Centro de la Obra de Dios en Europa»), church name «CODE – Torres Vedras»; home heading «Junte-se a nós para desfrutar da palavra profética e levar Cristo por toda a Europa». The ES equivalents are Claude's proposals (REVIEW.md).
+2. **URLs follow the wording:** `/ofertar/`, `/es/ofrendar/`, `/ferramentas/…`, `/es/herramientas/…`. Old `/doar/`, `/es/donar/`, `/programas/…`, `/es/programas/…` and the old-site `/ceape/`, `/offers/` redirect with 301 (`public/_redirects`). Route keys stay `give` / `programs`.
+3. **Four new churches:** Barcelona, Valência (Xirivella), Braga, Aveiro — addresses and times as given by the owner, no postal codes (not given), coordinates from OpenStreetMap Nominatim (Braga approximate: street only). Order groups churches by country (Spain, Portugal, Germany).
+4. **Default event pictures per city** (`artwork` field: valencia, barcelona, madrid, porto, vaihingen, code; otherwise the host church's city): freely licensed Wikimedia Commons photos without identifiable people, downloaded by `scripts/fetch-event-art.mjs`, credited under the picture (author, licence, Wikimedia Commons; CC BY-SA / CC0). Dates and place stay HTML text on a navy shade. **CODE** keeps the brand panel until the CODE logo file is supplied (Open).
+5. **«Investidores do Reino»** is the renamed «Investors» resource card (no new page; owner's choice).
+6. **CEAPE text:** literal translation of the original English page (same headings and order; scripture ARC / RVR1960).
+7. **Home:** the gold «Europe» line above the hero title is removed; mission and vision sit side by side (first two `##` sections of the home text, `splitSections()`).
+8. **Texture** on the home hero and the footer (`.surface-textured`): soft navy/gold glows and a faint dot grid, CSS gradients from brand colours at low alpha (new tokens `--texture-*`, `--color-photo-shade`). The footer keeps plain navy behind the logo (the reversed logo has its own navy box).
+9. **Animations (CSS only):** headers rise in on load; cards and maps settle into place on scroll (position only, no fading, so contrast never changes; `animation-timeline: view()` where supported); link cards lift on hover. All off under `prefers-reduced-motion`. Tests and screenshots run with reduced motion (final state). New tokens `--dur-enter`, `--motion-distance`, `--motion-stagger`.
+10. **Language menu:** the header switcher is a disclosure button («🌐 PT ▾») listing the languages by name, same pattern/script as the header submenus. Mobile menu and footer keep the full inline list.
+
 ---
 
 ## Launch scope summary

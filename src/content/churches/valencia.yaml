@@ -1,0 +1,21 @@
+# Source: owner's list (2026-11-27): address and meeting time as given; no postal code given, so none
+# is added. Coordinates: OpenStreetMap Nominatim from the address (REVIEW.md).
+order: 3
+name:
+  pt: Igreja em Valência
+  es: Iglesia en Valencia
+slug:
+  pt: valencia
+  es: valencia
+city: Valencia
+country:
+  pt: Espanha
+  es: España
+address: 'C. Lepanto, 9, Xirivella (Valencia)'
+services:
+  - day: sunday
+    time: '11:00'
+coordinates:
+  lat: 39.4645956
+  lng: -0.4362604
+# contact: left empty on purpose (DECISIONS §9: per-church contacts later)

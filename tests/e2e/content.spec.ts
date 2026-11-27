@@ -35,15 +35,15 @@ test.describe('production content (Phase 2)', () => {
     expect(tooLong).toEqual([]);
   });
 
-  test('five churches are listed in each language', async ({ page }) => {
+  test('nine churches are listed in each language', async ({ page }) => {
     for (const path of ['/igrejas/', '/es/iglesias/']) {
       await page.goto(path);
-      await expect(page.locator('main .card')).toHaveCount(5);
+      await expect(page.locator('main .card')).toHaveCount(9);
     }
   });
 
   test('payment details are shown exactly as published', async ({ page }) => {
-    for (const path of ['/doar/', '/es/donar/']) {
+    for (const path of ['/ofertar/', '/es/ofrendar/']) {
       await page.goto(path);
       const main = page.locator('main');
       await expect(main).toContainText('PT50 0045 8700 4040 4735 3284 8');

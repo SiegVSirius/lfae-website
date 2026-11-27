@@ -11,7 +11,7 @@ test.describe('route map', () => {
     expect(localizePath({ key: 'home' }, 'pt')).toBe('/');
     expect(localizePath({ key: 'home' }, 'es')).toBe('/es/');
     expect(localizePath({ key: 'beliefs' }, 'pt')).toBe('/sobre-nos/cremos/');
-    expect(localizePath({ key: 'give' }, 'es')).toBe('/es/donar/');
+    expect(localizePath({ key: 'give' }, 'es')).toBe('/es/ofrendar/');
   });
 
   test('every static route exists in every launch locale and paths are unique', () => {

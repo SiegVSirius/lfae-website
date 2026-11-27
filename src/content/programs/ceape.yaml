@@ -1,4 +1,6 @@
 # Source: docs/audit/pages/ceape/content.md (EN; the ES page was untranslated English).
+# Description: LITERAL translation of the original EN text (owner, 2026-11-27, DECISIONS §20):
+# same headings, order and wording; COE → CODE. Only the scripture quotes use ARC / RVR1960.
 # Full name from the Terms of Service: "Centro de Aperfeiçoamento para Propagação do Evangelho".
 # Scripture: PT = Almeida Revista e Corrigida (ARC), ES = Reina-Valera 1960 (DECISIONS §16).
 # Contacts as currently published (DECISIONS §9). Gmail compose link replaced by mailto (same address).
@@ -15,8 +17,8 @@ summary:
 keyFacts:
   - label: { pt: Local, es: Lugar }
     value:
-      pt: 'Centro de Obra Life for All Europe (COE), Torres Vedras, Portugal'
-      es: 'Centro de Obra Life for All Europe (COE), Torres Vedras, Portugal'
+      pt: 'CODE (Centro da Obra de Deus na Europa), Torres Vedras, Portugal'
+      es: 'CODE (Centro de la Obra de Dios en Europa), Torres Vedras, Portugal'
   - label: { pt: Desde, es: Desde }
     value: { pt: '1998', es: '1998' }
 contactEmail: ceapecoe@gmail.com
@@ -24,41 +26,44 @@ contactEmail: ceapecoe@gmail.com
 videoPlaceholder: true
 image: ../../assets/images/coe-building.jpeg
 imageAlt:
-  pt: 'Edifício do Centro de Obra em Torres Vedras, onde funciona o CEAPE.'
-  es: 'Edificio del Centro de Obra en Torres Vedras, sede del CEAPE.'
+  pt: 'Edifício do CODE em Torres Vedras, onde funciona o CEAPE.'
+  es: 'Edificio del CODE en Torres Vedras, sede del CEAPE.'
 description:
   pt: |-
     ## Visão e propósito
 
-    O CEAPE (Centro de Aperfeiçoamento para Propagação do Evangelho) é uma resposta à necessidade urgente de preparar trabalhadores para a grande seara do Senhor, como diz Mateus 9:37–38:
+    O CEAPE (Centro de Aperfeiçoamento para Propagação do Evangelho) é uma resposta à necessidade urgente de preparar trabalhadores para a grande seara do Senhor. Como diz Mateus 9:37–38:
 
     > «A seara é realmente grande, mas poucos os ceifeiros. Rogai, pois, ao Senhor da seara que mande ceifeiros para a sua seara.»
     >
     > — Mateus 9:37–38 (ARC)
 
-    O nosso propósito é formar missionários comprometidos com o cumprimento da Grande Comissão, segundo Marcos 16:15:
+    O nosso propósito é formar missionários comprometidos em cumprir a Grande Comissão, segundo Marcos 16:15:
 
-    > «Ide por todo o mundo, pregai o evangelho a toda criatura.»
+    > «E disse-lhes: Ide por todo o mundo, pregai o evangelho a toda criatura.»
     >
     > — Marcos 16:15 (ARC)
 
-    Desde 1998, o CEAPE coopera com este mover de Deus, preparando, moldando e enviando pessoas transformadas pela Palavra e pelo Espírito. O CEAPE é um lugar de consagração e crescimento, que leva as pessoas a pôr a Palavra em prática.
+    Desde 1998, o CEAPE tem cooperado com este mover de Deus — preparando, moldando e enviando pessoas transformadas pela Palavra e pelo Espírito.
+    O CEAPE é um lugar de consagração e crescimento, que leva as pessoas a pôr a Palavra em prática.
 
-    Através da palavra profética, recebida como luz e direção, cultivamos em cada participante um coração simples, humilde e reverente diante da Palavra, como ensina Isaías 66:2:
+    Através da palavra profética — recebida como luz e direção — cultivamos em cada participante um coração simples, humilde e reverente diante da Palavra, como ensina Isaías 66:2:
 
     > «Mas eis para quem olharei: para o pobre e abatido de espírito e que treme da minha palavra.»
     >
     > — Isaías 66:2 (ARC)
 
-    O processo de aperfeiçoamento produz uma transformação sobrenatural e prepara os missionários para toda a boa obra. Com uma base sólida na Bíblia, na oração, na pregação do evangelho e numa ligação próxima às igrejas locais, formamos trabalhadores fiéis e úteis, prontos para cumprir a sua missão com excelência.
+    O processo de aperfeiçoamento traz uma transformação sobrenatural, capacitando os missionários para toda a boa obra. Com uma base sólida na Bíblia, na oração, na pregação do evangelho e numa ligação próxima às igrejas locais, formamos trabalhadores fiéis e úteis, prontos para cumprir a sua missão com excelência.
 
-    ## Onde estamos
+    ## Onde estamos?
 
-    O CEAPE funciona no **Centro de Obra Life for All Europe (COE)**:
+    O CEAPE está localizado no
+    **CODE (Centro da Obra de Deus na Europa)**, situado em:
 
-    **Rua Simão 20, 2560-044 A dos Cunhados, Torres Vedras, Portugal**
+    **R. Simão 20, 2560-044 A dos Cunhados
+    Torres Vedras, Portugal.**
 
-    ## A nossa rotina
+    ### A nossa rotina
 
     Vivemos intensamente a prática da vida cristã, com disciplinas espirituais que moldam o nosso carácter e ministério:
 
@@ -78,60 +83,62 @@ description:
     - Quartos partilhados com camas e roupeiros
     - Cozinha e refeitório
     - Salas de estudo e de oração
-    - Espaços para comunhão e atividades de grupo
+    - Espaços de comunhão e atividades de grupo
     - Espaço exterior para meditação e descanso
 
     ## Equipa de coordenação
 
     Temos uma equipa preparada e dedicada, pronta para servir com excelência e amor:
 
-    - **Coordenador geral**: responsável pela formação espiritual e pela direção geral
-    - **Responsável de manutenção**: cuida da conservação e das reparações
-    - **Responsável administrativo**: trata da gestão financeira e organizativa
-    - **Responsável de cozinha**: encarregado das refeições e da alimentação dos missionários
-    - **Responsável de logística**: apoia as atividades e os transportes
+    - **Coordenador geral** – responsável pela formação espiritual e pela direção geral
+    - **Responsável de manutenção** – supervisiona a conservação e as reparações
+    - **Responsável administrativo** – trata da gestão financeira e organizativa
+    - **Responsável de cozinha** – encarregado das refeições e da alimentação dos missionários
+    - **Responsável de logística** – apoia as atividades e os transportes
 
     ## Junte-se a nós
 
-    Se sente o chamamento para ser um trabalhador da última hora, venha preparar-se no CEAPE!
-
+    Se sente o chamado para ser um trabalhador da última hora, venha e seja preparado no CEAPE!
     «A seara é grande… e então virá o fim!»
 
     - Tarik: [+34 664 82 65 95](tel:+34664826595)
     - Josman: [+351 916 945 048](tel:+351916945048)
-    - Email: [ceapecoe@gmail.com](mailto:ceapecoe@gmail.com)
+    - [ceapecoe@gmail.com](mailto:ceapecoe@gmail.com)
   es: |-
     ## Visión y propósito
 
-    El CEAPE (Centro de Aperfeiçoamento para Propagação do Evangelho, «Centro de Perfeccionamiento para la Propagación del Evangelio») es una respuesta a la necesidad urgente de preparar obreros para la gran mies del Señor, como dice Mateo 9:37–38:
+    El CEAPE (Centro de Aperfeiçoamento para Propagação do Evangelho, «Centro de Perfeccionamiento para la Propagación del Evangelio») es una respuesta a la necesidad urgente de preparar obreros para la gran mies del Señor. Como dice Mateo 9:37–38:
 
     > «A la verdad la mies es mucha, mas los obreros pocos. Rogad, pues, al Señor de la mies, que envíe obreros a su mies.»
     >
     > — Mateo 9:37–38 (RVR1960)
 
-    Nuestro propósito es formar misioneros comprometidos con el cumplimiento de la Gran Comisión, según Marcos 16:15:
+    Nuestro propósito es formar misioneros comprometidos a cumplir la Gran Comisión, según Marcos 16:15:
 
-    > «Id por todo el mundo y predicad el evangelio a toda criatura.»
+    > «Y les dijo: Id por todo el mundo y predicad el evangelio a toda criatura.»
     >
     > — Marcos 16:15 (RVR1960)
 
-    Desde 1998, el CEAPE coopera con este mover de Dios, preparando, formando y enviando personas transformadas por la Palabra y por el Espíritu. El CEAPE es un lugar de consagración y crecimiento, que lleva a las personas a poner la Palabra en práctica.
+    Desde 1998, el CEAPE ha cooperado con este mover de Dios — preparando, formando y enviando personas transformadas por la Palabra y por el Espíritu.
+    El CEAPE es un lugar de consagración y crecimiento, que lleva a las personas a poner la Palabra en práctica.
 
-    A través de la palabra profética, recibida como luz y dirección, cultivamos en cada participante un corazón sencillo, humilde y reverente ante la Palabra, como enseña Isaías 66:2:
+    A través de la palabra profética — recibida como luz y dirección — cultivamos en cada participante un corazón sencillo, humilde y reverente ante la Palabra, como enseña Isaías 66:2:
 
     > «Pero miraré a aquel que es pobre y humilde de espíritu, y que tiembla a mi palabra.»
     >
     > — Isaías 66:2 (RVR1960)
 
-    El proceso de perfeccionamiento produce una transformación sobrenatural y prepara a los misioneros para toda buena obra. Con una base sólida en la Biblia, la oración, la predicación del evangelio y una conexión cercana con las iglesias locales, formamos obreros fieles y útiles, preparados para cumplir su misión con excelencia.
+    El proceso de perfeccionamiento produce una transformación sobrenatural, capacitando a los misioneros para toda buena obra. Con una base sólida en la Biblia, la oración, la predicación del evangelio y una conexión cercana con las iglesias locales, formamos obreros fieles y útiles, preparados para cumplir su misión con excelencia.
 
-    ## Dónde estamos
+    ## ¿Dónde estamos?
 
-    El CEAPE se encuentra en el **Centro de Obra Life for All Europe (COE)**:
+    El CEAPE se encuentra en el
+    **CODE (Centro de la Obra de Dios en Europa)**, situado en:
 
-    **Rua Simão 20, 2560-044 A dos Cunhados, Torres Vedras, Portugal**
+    **R. Simão 20, 2560-044 A dos Cunhados
+    Torres Vedras, Portugal.**
 
-    ## Nuestra rutina
+    ### Nuestra rutina
 
     Vivimos intensamente la práctica de la vida cristiana, con disciplinas espirituales que forman nuestro carácter y ministerio:
 
@@ -151,25 +158,24 @@ description:
     - Habitaciones compartidas con camas y armarios
     - Cocina y comedor
     - Salas de estudio y de oración
-    - Espacios para la comunión y actividades en grupo
+    - Espacios de comunión y actividades en grupo
     - Zona exterior para la meditación y el descanso
 
     ## Equipo de coordinación
 
     Contamos con un equipo preparado y dedicado, dispuesto a servir con excelencia y amor:
 
-    - **Coordinador general**: responsable de la formación espiritual y de la dirección general
-    - **Responsable de mantenimiento**: se ocupa de la conservación y las reparaciones
-    - **Responsable administrativo**: gestiona la parte financiera y organizativa
-    - **Responsable de cocina**: a cargo de las comidas y la alimentación de los misioneros
-    - **Responsable de logística**: apoya las actividades y el transporte
+    - **Coordinador general** – responsable de la formación espiritual y de la dirección general
+    - **Responsable de mantenimiento** – supervisa la conservación y las reparaciones
+    - **Responsable administrativo** – gestiona la parte financiera y organizativa
+    - **Responsable de cocina** – a cargo de las comidas y la alimentación de los misioneros
+    - **Responsable de logística** – apoya las actividades y el transporte
 
     ## Únete a nosotros
 
-    Si sientes el llamado a ser un obrero de la última hora, ¡ven a prepararte al CEAPE!
-
+    Si sientes el llamado a ser un obrero de la última hora, ¡ven y prepárate en el CEAPE!
     «¡La mies es mucha… y entonces vendrá el fin!»
 
     - Tarik: [+34 664 82 65 95](tel:+34664826595)
     - Josman: [+351 916 945 048](tel:+351916945048)
-    - Correo: [ceapecoe@gmail.com](mailto:ceapecoe@gmail.com)
+    - [ceapecoe@gmail.com](mailto:ceapecoe@gmail.com)

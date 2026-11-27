@@ -14,3 +14,5 @@ location:
   pt: 'Madrid, Espanha'
   es: 'Madrid, España'
 status: coming-soon
+# Default picture of the city (DECISIONS §20); there is no host church entry for this event.
+artwork: madrid

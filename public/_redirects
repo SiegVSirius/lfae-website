@@ -1,6 +1,6 @@
-# Old site → new site (DECISIONS.md §11). Only 301s here: `_redirects` cannot return 410 Gone —
-# the 410s (/frota-code/, /author/…, old /sitemap-N.xml) need a small Worker script in front of
-# the assets and are a pre-launch task (see PROGRESS.md). Both trailing-slash forms are listed.
+# Old site → new site (DECISIONS.md §11, §20). Only 301s here: `_redirects` cannot return 410 Gone —
+# the 410s (/frota-code/, /author/…, old /sitemap-N.xml) are answered by the Worker (worker/gone.ts).
+# Both trailing-slash forms are listed.
 
 # English (old root) → Portuguese
 /about-us                 /sobre-nos/                     301
@@ -9,10 +9,10 @@
 /events/                  /eventos/                       301
 /churches                 /igrejas/                       301
 /churches/                /igrejas/                       301
-/ceape                    /programas/ceape/               301
-/ceape/                   /programas/ceape/               301
-/offers                   /doar/                          301
-/offers/                  /doar/                          301
+/ceape                    /ferramentas/ceape/             301
+/ceape/                   /ferramentas/ceape/             301
+/offers                   /ofertar/                       301
+/offers/                  /ofertar/                       301
 /resources                /recursos/                      301
 /resources/               /recursos/                      301
 /photo-gallery            /                               301
@@ -29,10 +29,10 @@
 /es/events/               /es/eventos/                    301
 /es/churches              /es/iglesias/                   301
 /es/churches/             /es/iglesias/                   301
-/es/ceape                 /es/programas/ceape/            301
-/es/ceape/                /es/programas/ceape/            301
-/es/offers                /es/donar/                      301
-/es/offers/               /es/donar/                      301
+/es/ceape                 /es/herramientas/ceape/         301
+/es/ceape/                /es/herramientas/ceape/         301
+/es/offers                /es/ofrendar/                   301
+/es/offers/               /es/ofrendar/                   301
 /es/resources             /es/recursos/                   301
 /es/resources/            /es/recursos/                   301
 /es/photo-gallery         /es/                            301
@@ -50,6 +50,16 @@
 /feed/                    /                               301
 /es/feed                  /es/                            301
 /es/feed/                 /es/                            301
+
+# Renamed sections (DECISIONS §20): Programas → Ferramentas, Doar → Ofertar
+/programas               /ferramentas/                   301
+/programas/*             /ferramentas/:splat             301
+/doar                    /ofertar/                       301
+/doar/                   /ofertar/                       301
+/es/programas            /es/herramientas/               301
+/es/programas/*          /es/herramientas/:splat         301
+/es/donar                /es/ofrendar/                   301
+/es/donar/               /es/ofrendar/                   301
 
 # Old /pt/* links → matching page at the root (PT is now the default locale)
 /pt/*                     /:splat                         301

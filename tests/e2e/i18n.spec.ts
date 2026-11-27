@@ -52,11 +52,30 @@ test.describe('SEO head and language switcher on every page', () => {
 
 test('switcher round trip: PT → ES → PT lands on the same page', async ({ page }) => {
   await page.goto('/sobre-nos/cremos/');
+  const toggle = page.locator('header .lang__toggle');
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
   await page.locator('header [data-lang-link="es"]').click();
   await expect(page).toHaveURL(/\/es\/sobre-nosotros\/creencias\/$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'es-ES');
+  await page.locator('header .lang__toggle').click();
   await page.locator('header [data-lang-link="pt"]').click();
   await expect(page).toHaveURL(/\/sobre-nos\/cremos\/$/);
+});
+
+test('language menu: keyboard opens it, Esc closes it and returns focus', async ({ page }) => {
+  await page.goto('/');
+  const toggle = page.locator('header .lang__toggle');
+  await toggle.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#lang-menu')).toBeVisible();
+  await expect(page.locator('#lang-menu [aria-current="true"]')).toContainText('Português');
+  await page.keyboard.press('Tab');
+  await expect(page.locator('header [data-lang-link="es"]')).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#lang-menu')).toBeHidden();
+  await expect(toggle).toBeFocused();
 });
 
 test('untranslated page: switcher falls back to the other home and says so', async ({ page }) => {

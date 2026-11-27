@@ -42,22 +42,22 @@ test.describe('filters (CSS-only radio chips)', () => {
     await page.goto('/igrejas/');
     const items = page.locator('[data-filter-item]');
     const visible = () => items.filter({ visible: true }).count();
-    expect(await visible()).toBe(5);
+    expect(await visible()).toBe(9);
 
     await page.getByRole('radio', { name: 'Espanha' }).check();
-    expect(await visible()).toBe(1);
-    await expect(page.locator('[data-filter-status]')).toHaveText('1 resultados');
+    expect(await visible()).toBe(3);
+    await expect(page.locator('[data-filter-status]')).toHaveText('3 resultados');
 
     // Arrow keys move through the radio group.
     await page.getByRole('radio', { name: 'Espanha' }).focus();
     await page.keyboard.press('ArrowRight');
     await expect(page.getByRole('radio', { name: 'Portugal' })).toBeChecked();
-    expect(await visible()).toBe(3);
+    expect(await visible()).toBe(5);
 
     await page.getByRole('radio', { name: 'Alemanha' }).check();
     expect(await visible()).toBe(1);
     await page.getByRole('radio', { name: 'Todos os países' }).check();
-    expect(await visible()).toBe(5);
+    expect(await visible()).toBe(9);
   });
 
   test('resources: filter by type (ES)', async ({ page }) => {
@@ -80,7 +80,7 @@ test.describe('filters (CSS-only radio chips)', () => {
 
 test.describe('Give page', () => {
   test('FAQ accordion opens with the keyboard', async ({ page }) => {
-    await page.goto('/doar/');
+    await page.goto('/ofertar/');
     const first = page.locator('[data-faq] details').first();
     await expect(first).not.toHaveAttribute('open', '');
     await first.locator('summary').focus();
@@ -90,7 +90,7 @@ test.describe('Give page', () => {
 
   test('copy buttons copy IBAN / MB WAY and confirm accessibly', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
-    await page.goto('/doar/');
+    await page.goto('/ofertar/');
     const btn = page.getByRole('button', { name: 'Copiar IBAN' });
     await expect(btn).toBeVisible();
     await btn.click();
@@ -225,7 +225,7 @@ test('legal pages: table of contents links point to real headings', async ({ pag
 });
 
 test('detail pages have breadcrumbs ending in the current page', async ({ page }) => {
-  for (const path of ['/igrejas/lisboa/', '/programas/ceape/', '/sobre-nos/cremos/']) {
+  for (const path of ['/igrejas/lisboa/', '/ferramentas/ceape/', '/sobre-nos/cremos/']) {
     await page.goto(path);
     const current = page.locator('nav.crumbs [aria-current="page"]');
     await expect(current).toHaveCount(1);

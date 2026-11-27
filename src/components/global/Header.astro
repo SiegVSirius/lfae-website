@@ -81,7 +81,7 @@ const current = refId(routeRef);
       <LanguageSwitcher
         locale={locale}
         routeRef={routeRef}
-        variant="compact"
+        variant="dropdown"
         class="header__lang"
       />
       <Button href={pathTo('give', locale)} variant="accent" size="sm" class="header__give">
@@ -276,6 +276,9 @@ const current = refId(routeRef);
   }
   /* Very narrow screens: keep the toggle's name for assistive tech, show the icon only. */
   @media (max-width: 23.75rem) {
+    .header__actions :global(.header__give) {
+      padding-inline: var(--space-3);
+    }
     .header__menu-label {
       position: absolute;
       width: 1px;

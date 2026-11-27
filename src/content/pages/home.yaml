@@ -1,6 +1,6 @@
 # Home page text. Source: docs/audit/pages/home/content.md (EN) and es (ES).
 # Hero = the old site's tagline + "Follow the path of God". The values use the About page's list (the
-# old Home listed only three; see REVIEW.md). "Junte-se a nós" text from the old Home.
+# old Home listed only three; see REVIEW.md). "Junte-se a nós" heading: owner's wording (2026-11-27, DECISIONS §20).
 title:
   pt: 'O lugar para encontrar as palavras que nos fazem sentir a presença de Deus'
   es: 'El lugar para encontrar las palabras que te hacen sentir la presencia de Dios'
@@ -26,7 +26,7 @@ body:
 
     Os nossos valores são o amor, o entusiasmo, a excelência, a inclusão e o compromisso, no serviço a **Deus**.
 
-    ## Junte-se a nós para partilhar o amor de Deus e transformar vidas por toda a Europa
+    ## Junte-se a nós para desfrutar da palavra profética e levar Cristo por toda a Europa
 
     Quer saber mais sobre quem somos e aquilo em que acreditamos? Conheça a nossa história, os nossos valores e a visão que Deus pôs no nosso coração.
   es: |-
@@ -44,6 +44,6 @@ body:
 
     Nuestros valores son el amor, el entusiasmo, la excelencia, la inclusión y el compromiso, en el servicio a **Dios**.
 
-    ## Únete a nosotros para compartir el amor de Dios y transformar vidas en toda Europa
+    ## Únete a nosotros para disfrutar de la palabra profética y llevar a Cristo por toda Europa
 
     ¿Quieres saber más sobre quiénes somos y lo que creemos? Descubre nuestra historia, nuestros valores y la visión que Dios ha puesto en nuestro corazón.

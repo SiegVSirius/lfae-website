@@ -14,9 +14,11 @@ export const staticRoutes = {
   beliefs: { pt: 'sobre-nos/cremos', es: 'sobre-nosotros/creencias' },
   churches: { pt: 'igrejas', es: 'iglesias' },
   events: { pt: 'eventos', es: 'eventos' },
-  programs: { pt: 'programas', es: 'programas' },
+  // Shown as «Ferramentas / Herramientas» and «Ofertar / Ofrendar» (DECISIONS §20); the route keys
+  // stay `programs` / `give`. Old /programas/ and /doar/ URLs redirect (public/_redirects).
+  programs: { pt: 'ferramentas', es: 'herramientas' },
   resources: { pt: 'recursos', es: 'recursos' },
-  give: { pt: 'doar', es: 'donar' },
+  give: { pt: 'ofertar', es: 'ofrendar' },
   contact: { pt: 'contacto', es: 'contacto' },
   privacy: { pt: 'politica-de-privacidade', es: 'politica-de-privacidad' },
   terms: { pt: 'termos-de-servico', es: 'terminos-de-servicio' },

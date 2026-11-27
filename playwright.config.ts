@@ -18,6 +18,9 @@ export default defineConfig({
   use: {
     baseURL: remote ?? `http://localhost:${PORT}`,
     trace: 'retain-on-failure',
+    // Static checks (axe contrast, layout) run on the final state, not mid-animation. Motion is
+    // CSS-only and off under reduced motion anyway (src/styles/base.css).
+    reducedMotion: 'reduce',
   },
   ...(remote
     ? {}

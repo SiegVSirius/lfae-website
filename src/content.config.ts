@@ -12,6 +12,7 @@
 import { defineCollection, reference, type SchemaContext } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { eventArtCities } from './lib/eventArt';
 import { youtubeId } from './lib/video';
 
 /** Localized field. To add a locale, add one line here (e.g. `en: schema.optional()`). */
@@ -93,6 +94,12 @@ const events = defineCollection({
       location: localized(z.string()).describe('Cidade e país, por exemplo "Madrid, Espanha".'),
       venue: z.string().optional().describe('Nome do local e morada, se já forem conhecidos.'),
       church: reference('churches').optional().describe('Igreja anfitriã, se houver.'),
+      artwork: z
+        .enum(eventArtCities)
+        .optional()
+        .describe(
+          'Imagem-padrão da cidade, usada quando o evento não tem imagem própria (valencia, barcelona, madrid, porto, vaihingen, code). Se ficar vazio, usa a cidade da igreja anfitriã.',
+        ),
       status: z
         .enum(['open', 'coming-soon', 'closed'])
         .default('coming-soon')
@@ -136,7 +143,7 @@ const churches = defineCollection({
           }),
         )
         .default([])
-        .describe('Dias e horas dos cultos.'),
+        .describe('Dias e horas das reuniões.'),
       coordinates: z
         .object({ lat: z.number().min(-90).max(90), lng: z.number().min(-180).max(180) })
         .optional()
@@ -170,7 +177,7 @@ const programs = defineCollection({
       title: localized(z.string().min(1)).describe('Nome do programa, por exemplo "CEAPE".'),
       slug: localized(slug).describe('Parte final do endereço, por exemplo "ceape" ou "imersao".'),
       summary: localized(z.string()).describe(
-        'Uma ou duas frases para a lista de programas e o menu.',
+        'Uma ou duas frases para a lista de ferramentas e o menu.',
       ),
       description: localized(z.string()).optional().describe(`Texto completo. ${MARKDOWN_HELP}`),
       keyFacts: z
@@ -225,7 +232,7 @@ const giving = defineCollection({
     sample,
     order,
     title: localized(z.string().min(1)).describe(
-      'Nome da forma de doar, por exemplo "Transferência bancária".',
+      'Nome da forma de ofertar, por exemplo "Transferência bancária".',
     ),
     description: localized(z.string())
       .optional()

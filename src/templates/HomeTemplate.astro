@@ -17,6 +17,7 @@ import type { Locale } from '@/i18n/config';
 import { pathTo, useTranslations } from '@/i18n/utils';
 import { getChurches, getPage, getPrograms, getUpcomingEvents } from '@/lib/content';
 import { organization } from '@/lib/jsonld';
+import { splitSections } from '@/lib/markdown';
 
 interface Props {
   locale: Locale;
@@ -32,6 +33,14 @@ const [entry, churches, programs, upcoming] = await Promise.all([
 const page = entry?.data.title[locale] ? entry.data : undefined;
 const nextEvents = upcoming.slice(0, 3);
 const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
+// Mission and vision (the first two `## ` sections of the home text) sit side by side; the rest
+// of the text follows below.
+const sections = splitSections(page?.body?.[locale]);
+const pillars = sections.slice(0, 2).filter((s) => s.heading);
+const rest = sections
+  .slice(pillars.length)
+  .map((s) => (s.heading ? `## ${s.heading}\n\n${s.body}` : s.body))
+  .join('\n\n');
 ---
 
 <BaseLayout
@@ -41,10 +50,9 @@ const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
   description={page?.seoDescription?.[locale] ?? t('page.home.description')}
   jsonLd={organization(origin)}
 >
-  <section class="hero surface-inverse">
+  <section class="hero surface-inverse surface-textured">
     <Watermark class="hero__crown" aria-hidden="true" focusable="false" />
     <div class="container hero__inner">
-      <p class="hero__region">{t('site.region')}</p>
       <h1 class="hero__title">{page?.title[locale] ?? t('page.home.heroTitle')}</h1>
       <p class="hero__intro">{page?.intro?.[locale] ?? t('page.home.heroIntro')}</p>
       <div class="hero__actions">
@@ -98,7 +106,17 @@ const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
   {page?.body?.[locale] && (
     <section class="band mission" aria-label={t('nav.aboutUs')}>
       <div class="container mission__inner">
-        <Prose text={page.body[locale]} locale={locale} class="mission__prose" />
+        {pillars.length > 0 && (
+          <div class="pillars">
+            {pillars.map((s) => (
+              <article class="pillar">
+                <h2 class="pillar__title">{s.heading.replace(/\*\*/g, '')}</h2>
+                <Prose text={s.body} locale={locale} />
+              </article>
+            ))}
+          </div>
+        )}
+        <Prose text={rest} locale={locale} class="mission__prose" />
         <p>
           <Button href={pathTo('about', locale)} variant="secondary">
             {t('page.home.aboutLink')}
@@ -176,15 +194,6 @@ const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
     gap: var(--space-4);
     justify-items: start;
   }
-  .hero__region {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: var(--text-sm);
-    font-weight: var(--weight-medium);
-    letter-spacing: var(--tracking-label);
-    text-transform: uppercase;
-    color: var(--color-accent);
-  }
   .hero__title {
     max-width: var(--size-hero-text);
     margin: 0;
@@ -225,7 +234,25 @@ const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
 
   .mission__inner {
     display: grid;
+    gap: var(--space-6);
+  }
+  .pillars {
+    display: grid;
     gap: var(--space-5);
+  }
+  @media (min-width: 48rem) {
+    .pillars {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .pillar {
+    padding: var(--space-6);
+    border-top: var(--border-thick) solid var(--color-accent-text);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-alt);
+  }
+  .pillar__title {
+    margin: 0 0 var(--space-4);
   }
   .mission :global(.mission__prose h2) {
     margin-top: var(--space-6);

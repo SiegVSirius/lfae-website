@@ -45,6 +45,7 @@ src/
                    EventDetail, Programs, ProgramDetail, Resources, Give, Contact, NotFound)
   assets/brand/    GENERATED from brand/ by scripts/build-assets.mjs (git-ignored)
   assets/maps/     Church street maps (committed; made by scripts/fetch-maps.mjs)
+  assets/images/events/  Default event pictures per city + credits.json (scripts/fetch-event-art.mjs)
   styles/
     tokens.css     ALL design tokens (custom properties)
     fonts.css      @font-face (self-hosted WOFF2)
@@ -57,6 +58,7 @@ public/
 worker/            Worker script: /api/contact (Turnstile + Resend) and 410 Gone (DECISIONS §19)
 scripts/           build-assets.mjs (brand → site assets, runs before dev/build/check),
                    fetch-maps.mjs (OSM street maps, run by hand),
+                   fetch-event-art.mjs (Commons event pictures, run by hand),
                    postbuild.mjs (es/404.html), lhci.mjs (Lighthouse via Playwright Chromium)
 tests/
   e2e/             Playwright specs (axe + structure on every sitemap URL, i18n/switcher, menus)
