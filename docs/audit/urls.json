@@ -1,0 +1,1402 @@
+{
+  "generated": "2026-11-27T01:24:30+00:00",
+  "base": "https://lifeforall-europe.org/",
+  "robots": {
+    "robots_status": 200,
+    "robots_disallow": [],
+    "declared_sitemaps": [
+      "https://lifeforall-europe.org/sitemap.xml",
+      "https://lifeforall-europe.org/sitemap-1.xml",
+      "https://lifeforall-europe.org/sitemap-2.xml",
+      "https://lifeforall-europe.org/sitemap-3.xml",
+      "https://lifeforall-europe.org/sitemap-4.xml",
+      "https://lifeforall-europe.org/sitemap-5.xml",
+      "https://lifeforall-europe.org/wp-sitemap.xml",
+      "https://lifeforall-europe.org/sitemap_index.xml"
+    ],
+    "sitemaps": [
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap.xml",
+        "status": 200,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap-1.xml",
+        "status": 404,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap-2.xml",
+        "status": 404,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap-3.xml",
+        "status": 404,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap-4.xml",
+        "status": 404,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap-5.xml",
+        "status": 404,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/wp-sitemap.xml",
+        "status": 200,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/sitemap_index.xml",
+        "status": 404,
+        "urls": 0
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/wp-sitemap-posts-page-1.xml",
+        "status": 200,
+        "urls": 11
+      },
+      {
+        "sitemap": "https://lifeforall-europe.org/wp-sitemap-users-1.xml",
+        "status": 200,
+        "urls": 1
+      }
+    ]
+  },
+  "summary": {
+    "crawled": 24,
+    "live_html_pages": 24,
+    "sitemap_urls": 12,
+    "redirects": 0,
+    "broken": 0,
+    "orphans_in_sitemap_not_linked": 0,
+    "live_pages_not_in_sitemap": 12,
+    "documents": 0,
+    "external_links": 59,
+    "subdomain_links": 0,
+    "by_section": {
+      "/": 1,
+      "/about-us/": 1,
+      "/author/": 1,
+      "/ceape/": 1,
+      "/churches/": 1,
+      "/es/": 12,
+      "/events/": 1,
+      "/frota-code/": 1,
+      "/offers/": 1,
+      "/photo-gallery/": 1,
+      "/privacy-policy/": 1,
+      "/resources/": 1,
+      "/terms-of-service/": 1
+    }
+  },
+  "pages": [
+    {
+      "url": "https://lifeforall-europe.org/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-05-16T12:35:55+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/about-us/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/about-us/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "About Us – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-04-03T01:14:18+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/about-us/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/author/ivenyyqszj66/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/author/ivenyyqszj66/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "LFAE-ADM – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": null,
+      "inlink_count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/"
+      ],
+      "section": "/author/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/ceape/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/ceape/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "CEAPE – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-04-03T16:29:30+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/ceape/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/churches/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/churches/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Churches – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-10-21T12:30:52+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/churches/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/about-us/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/about-us/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "About Us – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "LFAE-ADM – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/ceape/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/ceape/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "CEAPE – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/churches/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/churches/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Churches – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/events/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/events/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Events – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/frota-code/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/frota-code/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Frota CODE – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/frota-code/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/offers/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/offers/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Offers – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/offers/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/photo-gallery/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/photo-gallery/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Photo Gallery – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/photo-gallery/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/privacy-policy/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/privacy-policy/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Privacy Policy​ – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/privacy-policy/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/resources/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/resources/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Resources – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/resources/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/es/terms-of-service/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/es/terms-of-service/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Terms of Service – Life for All Europe",
+      "error": null,
+      "in_sitemap": false,
+      "sitemap_lastmod": null,
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/es/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/events/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/events/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Events – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-08-31T00:29:38+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/events/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/frota-code/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/frota-code/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Frota CODE – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-03-12T21:46:13+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/frota-code/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/offers/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/offers/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Offers – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2025-07-04T11:03:30+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/offers/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/photo-gallery/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/photo-gallery/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Photo Gallery – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-08-30T13:12:34+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/photo-gallery/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/privacy-policy/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/privacy-policy/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Privacy Policy​ – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2025-06-27T20:10:09+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/privacy-policy/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/resources/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/resources/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Resources – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2026-08-30T21:39:21+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/resources/"
+    },
+    {
+      "url": "https://lifeforall-europe.org/terms-of-service/",
+      "status": 200,
+      "final_url": "https://lifeforall-europe.org/terms-of-service/",
+      "redirect_chain": [],
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Terms of Service – Life for All Europe",
+      "error": null,
+      "in_sitemap": true,
+      "sitemap_lastmod": "2025-06-27T20:07:28+01:00",
+      "inlink_count": 13,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ],
+      "section": "/terms-of-service/"
+    }
+  ],
+  "redirects": [],
+  "broken": [],
+  "orphans": [],
+  "not_in_sitemap": [
+    "https://lifeforall-europe.org/es/",
+    "https://lifeforall-europe.org/es/about-us/",
+    "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+    "https://lifeforall-europe.org/es/ceape/",
+    "https://lifeforall-europe.org/es/churches/",
+    "https://lifeforall-europe.org/es/events/",
+    "https://lifeforall-europe.org/es/frota-code/",
+    "https://lifeforall-europe.org/es/offers/",
+    "https://lifeforall-europe.org/es/photo-gallery/",
+    "https://lifeforall-europe.org/es/privacy-policy/",
+    "https://lifeforall-europe.org/es/resources/",
+    "https://lifeforall-europe.org/es/terms-of-service/"
+  ],
+  "documents": [],
+  "subdomain_links": [],
+  "external_links": [
+    {
+      "url": "http://www.cnpd.pt/",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/privacy-policy/"
+      ]
+    },
+    {
+      "url": "https://arvoredavida.org.br/",
+      "count": 24,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    },
+    {
+      "url": "https://cloud.google.com/security/gdpr",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/privacy-policy/"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_-1P2zzS4b8BNBGS8f6p4dBBYY3eRL9TJle-8M4X-Ii6tqA/viewform?usp=sharing&ouid=112329134223526560285",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeG_KgptpC9RRMCo7KeYTc8_xgor7KIK01lLzqqmPfxuRWuOw/viewform",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://donate.stripe.com/8wM7vp3YEa8XaDC144",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/offers/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/12EPiMLrkFw5lPLqCEQoFcywaye4SSipc",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/13rEq7ULXjjeb3RHu7SjFLyaROVMAJXhe?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/14_x5Hm2PurMXYwMUE48cX0d6BoTdsvxP?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1HFslWtzgLRHGx6-CoZcf8Z77XHKlhmBe?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1LgPvVf1RfeX77ParL2i5WtTvctoQ4Aa7?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1O3lCIgcixXRK_WSqUud4bznUt91wDer8",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1S5HD7RXpoXYyuI6PTSxLsu2-oEtUO5yO",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1V12ysdj7Se7B20wLP3YjRWNd8I1OCgxD?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1W75AiCEf09jugafxbGab9pTVc47_FMT8?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1Y7NFWScMO4j3PLHeIPpx_ACWNB40KoYn?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1cnYFsXP4rSJZOo5Mz9vLhFweQ9h2jCFS",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1fm5QTZPWMV5PvDTIJEfTAUZPEMXe6h9r?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1qLBv5fot-8-S0Qrcc5GrzDHBYMSdZNT-?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1rcJC-4G7dqSFuE5WLB-FfHL-aKhX0-yi?usp=drive_link",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/resources/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/19TFkfNXvjDyJXlJyTYYx1C_E2a4cSSZ5/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1GwhrQLd5A4oFiiDjijKHVUpUD0OKoNte/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1HgQh_rQe3i8w58N8LUMwEmr5BA_Rk2u0/view",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/ceape/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1JI-kH0mW0qFgt0S3LvgAa5cqcFAmcwTU/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1NW0dj1KC99xJhXBqORaCclKFKP-Ecte7/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1O1F23dPU2dGz5W45nfpePWuLR8WlT2ok/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1P9FtK55zOnudZS5q49LJj0qk0wU-zlpJ/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1QRO0QNP38kTlo2TQs7CwnVLZ_Q57RR15/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1Xf04fk60GUFQd4Pi2FQJl-An2cX_3c68/view",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/ceape/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1YH8VnwAWfk8pxf8MfvU3VX_YZdp8cJAI/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1cQc8bnFcBD4SEoctquiVxuwyH7qgZOkc/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1qjFQs_AUQDbpYtIme_wGbEsOeQzP2m75/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1rAuGIsHU0sWkhVzz2Pxv-FHLE-K2Rg9L/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1rKfxmY6FDHbqLODvTfakoO17XNHlSjXw/view",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/ceape/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1v5KSHqKAA5UrrJ5I2jz8u-G5MvAjdyYf/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1xgFcAvxsEjiw2bF9pLhtdf08X-Yopt9N/view?usp=sharing",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://forms.gle/2rwjqw1zPJisb1xt5",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://forms.gle/A98cv8v9vczi3U7d7",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://forms.gle/KxcGJ3T8Fa7C6d6d6",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/frota-code/"
+      ]
+    },
+    {
+      "url": "https://forms.gle/LNNot81isHKGJANZ9",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://forms.gle/ea1KKtGnPphTqcHJ7",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/frota-code/"
+      ]
+    },
+    {
+      "url": "https://forms.gle/pkRrgSnYZ6YN1FsZ9",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/events/"
+      ]
+    },
+    {
+      "url": "https://institutovidaparatodos.org.br/",
+      "count": 24,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    },
+    {
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=ceapecoe@gmail.com&su=Estoy%20interesado%20en%20el%20CEAPE",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/ceape/"
+      ]
+    },
+    {
+      "url": "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba",
+      "count": 24,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    },
+    {
+      "url": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "count": 24,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    },
+    {
+      "url": "https://policies.google.com/privacy",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/privacy-policy/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps?q=38.724395,-9.140555",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/churches/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps?q=39.13016,-9.319465",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/churches/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps?q=40.461296,-3.702508",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/churches/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps?q=41.167453,-8.610805",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/churches/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps?q=48.953545,8.983454",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/churches/"
+      ]
+    },
+    {
+      "url": "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+      "count": 24,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    },
+    {
+      "url": "https://www.whatsapp.com/legal/privacy-policy-eea",
+      "count": 2,
+      "linked_from": [
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/privacy-policy/"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/@lifeforall-europe",
+      "count": 24,
+      "linked_from": [
+        "https://lifeforall-europe.org/",
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/churches/",
+        "https://lifeforall-europe.org/es/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+        "https://lifeforall-europe.org/es/ceape/",
+        "https://lifeforall-europe.org/es/churches/",
+        "https://lifeforall-europe.org/es/events/",
+        "https://lifeforall-europe.org/es/frota-code/",
+        "https://lifeforall-europe.org/es/offers/",
+        "https://lifeforall-europe.org/es/photo-gallery/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/resources/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/events/",
+        "https://lifeforall-europe.org/frota-code/",
+        "https://lifeforall-europe.org/offers/",
+        "https://lifeforall-europe.org/photo-gallery/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/resources/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    }
+  ],
+  "other_links": [
+    {
+      "url": "mailto:staff@lifeforall-europe.org",
+      "linked_from": [
+        "https://lifeforall-europe.org/about-us/",
+        "https://lifeforall-europe.org/es/about-us/",
+        "https://lifeforall-europe.org/es/privacy-policy/",
+        "https://lifeforall-europe.org/es/terms-of-service/",
+        "https://lifeforall-europe.org/privacy-policy/",
+        "https://lifeforall-europe.org/terms-of-service/"
+      ]
+    },
+    {
+      "url": "tel:+34664826595",
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/ceape/"
+      ]
+    },
+    {
+      "url": "tel:+351916945048",
+      "linked_from": [
+        "https://lifeforall-europe.org/ceape/",
+        "https://lifeforall-europe.org/es/ceape/"
+      ]
+    }
+  ],
+  "skipped_internal": []
+}

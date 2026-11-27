@@ -1,0 +1,53 @@
+---
+/**
+ * Editable text page (About, Beliefs, Privacy, Terms). Uses the `pages` entry whose ID equals
+ * the route key when it exists in this locale; otherwise shows the Phase 1 placeholder.
+ */
+import PageHeader from '@/components/sections/PageHeader.astro';
+import Prose from '@/components/ui/Prose.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { localeMeta, type Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+import { getPage } from '@/lib/content';
+
+export type ContentRouteKey = 'about' | 'beliefs' | 'privacy' | 'terms';
+interface Props {
+  locale: Locale;
+  routeKey: ContentRouteKey;
+}
+const { locale, routeKey } = Astro.props;
+const t = useTranslations(locale);
+const entry = await getPage(routeKey);
+const page = entry && entry.data.title[locale] ? entry.data : undefined;
+
+const title = page?.title[locale] ?? t(`page.${routeKey}.title`);
+const description = page?.seoDescription?.[locale] ?? t(`page.${routeKey}.description`);
+const updated = page?.updatedAt
+  ? new Intl.DateTimeFormat(localeMeta[locale].intl, { dateStyle: 'long', timeZone: 'UTC' }).format(
+      page.updatedAt,
+    )
+  : undefined;
+---
+
+<BaseLayout locale={locale} routeRef={{ key: routeKey }} title={title} description={description}>
+  <PageHeader
+    locale={locale}
+    title={title}
+    intro={page?.intro?.[locale]}
+    placeholder={!page || page.sample}
+    sample={page?.sample ?? false}
+  />
+  <div class="container section">
+    {page ? <Prose text={page.body?.[locale]} /> : <p class="prose">{t('placeholder.body')}</p>}
+    {updated && <p class="updated">{updated}</p>}
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+  .updated {
+    color: var(--color-text-muted);
+  }
+</style>

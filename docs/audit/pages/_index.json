@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "home",
+    "url": "https://lifeforall-europe.org/",
+    "template": "home",
+    "words": 141,
+    "requests": 84
+  },
+  {
+    "slug": "about-us",
+    "url": "https://lifeforall-europe.org/about-us/",
+    "template": "about",
+    "words": 509,
+    "requests": 78
+  },
+  {
+    "slug": "author--ivenyyqszj66",
+    "url": "https://lifeforall-europe.org/author/ivenyyqszj66/",
+    "template": "author-archive",
+    "words": 5,
+    "requests": 61
+  },
+  {
+    "slug": "ceape",
+    "url": "https://lifeforall-europe.org/ceape/",
+    "template": "landing / program page",
+    "words": 452,
+    "requests": 138
+  },
+  {
+    "slug": "churches",
+    "url": "https://lifeforall-europe.org/churches/",
+    "template": "landing / program page",
+    "words": 97,
+    "requests": 79
+  },
+  {
+    "slug": "es",
+    "url": "https://lifeforall-europe.org/es/",
+    "template": "home",
+    "words": 138,
+    "requests": 88
+  },
+  {
+    "slug": "es--about-us",
+    "url": "https://lifeforall-europe.org/es/about-us/",
+    "template": "about",
+    "words": 514,
+    "requests": 81
+  },
+  {
+    "slug": "es--author--ivenyyqszj66",
+    "url": "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+    "template": "author-archive",
+    "words": 5,
+    "requests": 63
+  },
+  {
+    "slug": "es--ceape",
+    "url": "https://lifeforall-europe.org/es/ceape/",
+    "template": "landing / program page",
+    "words": 452,
+    "requests": 143
+  },
+  {
+    "slug": "es--churches",
+    "url": "https://lifeforall-europe.org/es/churches/",
+    "template": "landing / program page",
+    "words": 97,
+    "requests": 84
+  },
+  {
+    "slug": "es--events",
+    "url": "https://lifeforall-europe.org/es/events/",
+    "template": "events-listing",
+    "words": 43,
+    "requests": 82
+  },
+  {
+    "slug": "es--frota-code",
+    "url": "https://lifeforall-europe.org/es/frota-code/",
+    "template": "landing / program page",
+    "words": 5,
+    "requests": 65
+  },
+  {
+    "slug": "es--offers",
+    "url": "https://lifeforall-europe.org/es/offers/",
+    "template": "landing / program page",
+    "words": 42,
+    "requests": 81
+  },
+  {
+    "slug": "es--photo-gallery",
+    "url": "https://lifeforall-europe.org/es/photo-gallery/",
+    "template": "gallery",
+    "words": 5,
+    "requests": 74
+  },
+  {
+    "slug": "es--privacy-policy",
+    "url": "https://lifeforall-europe.org/es/privacy-policy/",
+    "template": "legal",
+    "words": 2006,
+    "requests": 65
+  },
+  {
+    "slug": "es--resources",
+    "url": "https://lifeforall-europe.org/es/resources/",
+    "template": "resource-library",
+    "words": 41,
+    "requests": 82
+  },
+  {
+    "slug": "es--terms-of-service",
+    "url": "https://lifeforall-europe.org/es/terms-of-service/",
+    "template": "legal",
+    "words": 1511,
+    "requests": 65
+  },
+  {
+    "slug": "events",
+    "url": "https://lifeforall-europe.org/events/",
+    "template": "events-listing",
+    "words": 37,
+    "requests": 76
+  },
+  {
+    "slug": "frota-code",
+    "url": "https://lifeforall-europe.org/frota-code/",
+    "template": "landing / program page",
+    "words": 5,
+    "requests": 62
+  },
+  {
+    "slug": "offers",
+    "url": "https://lifeforall-europe.org/offers/",
+    "template": "landing / program page",
+    "words": 42,
+    "requests": 79
+  },
+  {
+    "slug": "photo-gallery",
+    "url": "https://lifeforall-europe.org/photo-gallery/",
+    "template": "gallery",
+    "words": 5,
+    "requests": 71
+  },
+  {
+    "slug": "privacy-policy",
+    "url": "https://lifeforall-europe.org/privacy-policy/",
+    "template": "legal",
+    "words": 2002,
+    "requests": 62
+  },
+  {
+    "slug": "resources",
+    "url": "https://lifeforall-europe.org/resources/",
+    "template": "resource-library",
+    "words": 41,
+    "requests": 78
+  },
+  {
+    "slug": "terms-of-service",
+    "url": "https://lifeforall-europe.org/terms-of-service/",
+    "template": "legal",
+    "words": 1377,
+    "requests": 62
+  }
+]

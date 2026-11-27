@@ -1,0 +1,205 @@
+---
+/**
+ * Mobile menu (<64rem) as a modal <dialog>: native focus containment and Esc via showModal(),
+ * aria-expanded kept in sync on the header toggle, focus returned to the toggle on close.
+ */
+import type { Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { pathTo, useTranslations } from '@/i18n/utils';
+import { isGroup, refId, type NavItem } from '@/lib/navigation';
+import Button from '../ui/Button.astro';
+import Icon from '../ui/Icon.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+interface Props {
+  locale: Locale;
+  routeRef: RouteRef;
+  nav: NavItem[];
+}
+const { locale, routeRef, nav } = Astro.props;
+const t = useTranslations(locale);
+const current = refId(routeRef);
+---
+
+<dialog id="mobile-menu" class="menu surface-inverse" aria-labelledby="mobile-menu-title">
+  <div class="menu__top">
+    <h2 id="mobile-menu-title" class="menu__title">
+      {t('menu.title')}
+    </h2>
+    <button type="button" class="menu__close" data-menu-close>
+      <Icon name="close" />
+      <span>{t('menu.close')}</span>
+    </button>
+  </div>
+
+  <nav aria-label={t('a11y.mainNav')}>
+    <ul class="menu__list">
+      {nav.map((item) =>
+        isGroup(item) ? (
+          <li class="menu__group">
+            <h3 class="menu__group-title">{item.label}</h3>
+            <ul class="menu__sublist">
+              {item.links.map((link) => (
+                <li>
+                  <a
+                    class="menu__link"
+                    href={link.href}
+                    aria-current={current === link.match ? 'page' : undefined}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ) : (
+          <li>
+            <a
+              class="menu__link"
+              href={item.href}
+              aria-current={current === item.match ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          </li>
+        ),
+      )}
+    </ul>
+  </nav>
+
+  <Button href={pathTo('give', locale)} variant="accent" class="menu__give">
+    {t('nav.give')}
+  </Button>
+  <LanguageSwitcher
+    locale={locale}
+    routeRef={routeRef}
+    variant="full"
+    placement="menu"
+    class="menu__lang"
+  />
+</dialog>
+
+<script>
+  const dialog = document.getElementById('mobile-menu');
+  const openBtn = document.querySelector<HTMLButtonElement>('[data-menu-open]');
+  if (dialog instanceof HTMLDialogElement && openBtn) {
+    openBtn.addEventListener('click', () => {
+      dialog.showModal();
+      openBtn.setAttribute('aria-expanded', 'true');
+    });
+    dialog.querySelector('[data-menu-close]')?.addEventListener('click', () => dialog.close());
+    // Click on the backdrop (outside the panel content) closes the menu.
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    // Explicit focus trap: browsers let Tab leave a modal dialog for the browser UI.
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key !== 'Tab') return;
+      const focusables = [...dialog.querySelectorAll<HTMLElement>('a[href], button')].filter(
+        (el) => el.offsetParent !== null,
+      );
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (!first || !last) return;
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    dialog.addEventListener('close', () => {
+      openBtn.setAttribute('aria-expanded', 'false');
+      openBtn.focus();
+    });
+    // Close if the viewport grows to the desktop layout while open.
+    window.matchMedia('(min-width: 64rem)').addEventListener('change', (mq) => {
+      if (mq.matches && dialog.open) dialog.close();
+    });
+  }
+</script>
+
+<style>
+  .menu {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: var(--space-4) var(--gutter) var(--space-7);
+    border: 0;
+    overflow-y: auto;
+  }
+  .menu::backdrop {
+    background: var(--color-navy-deep);
+  }
+  .menu__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--size-header);
+  }
+  .menu__title {
+    margin: 0;
+    font-size: var(--text-xl);
+  }
+  .menu__close {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--size-target);
+    min-width: var(--size-target);
+    padding-inline: var(--space-3);
+    border: var(--border-thick) solid var(--color-white);
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--color-white);
+    font-family: var(--font-display);
+    font-weight: var(--weight-medium);
+    cursor: pointer;
+  }
+  .menu__list,
+  .menu__sublist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .menu__list {
+    margin-block: var(--space-4) var(--space-6);
+  }
+  .menu__list > li {
+    border-bottom: var(--border-thin) solid var(--color-border-inverse);
+  }
+  .menu__link {
+    display: flex;
+    align-items: center;
+    min-height: var(--size-target);
+    padding-block: var(--space-2);
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-medium);
+    text-decoration: none;
+  }
+  .menu__link[aria-current='page'] {
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-decoration-thickness: var(--border-thick);
+  }
+  .menu__group {
+    padding-block: var(--space-3);
+  }
+  .menu__group-title {
+    margin: 0;
+    color: var(--color-text-inverse-muted);
+    font-size: var(--text-base);
+    font-weight: var(--weight-medium);
+  }
+  .menu__sublist .menu__link {
+    padding-inline-start: var(--space-4);
+  }
+  .menu :global(.menu__give) {
+    width: 100%;
+    margin-block-end: var(--space-6);
+  }
+</style>

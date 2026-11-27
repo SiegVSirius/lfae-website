@@ -1,0 +1,310 @@
+[
+  {
+    "id": "link-name",
+    "impact": "serious",
+    "help": "Links must have discernible text",
+    "pages": [
+      "about-us",
+      "author--ivenyyqszj66",
+      "ceape",
+      "churches",
+      "es",
+      "es--about-us",
+      "es--author--ivenyyqszj66",
+      "es--ceape",
+      "es--churches",
+      "es--events",
+      "es--frota-code",
+      "es--offers",
+      "es--photo-gallery",
+      "es--privacy-policy",
+      "es--resources",
+      "es--terms-of-service",
+      "events",
+      "frota-code",
+      "home",
+      "offers",
+      "photo-gallery",
+      "privacy-policy",
+      "resources",
+      "terms-of-service"
+    ],
+    "nodes": 184,
+    "examples": [
+      {
+        "target": ".elementor-element-fce9990 > .elementor-widget-container > a[target=\"_blank\"]",
+        "html": "<a href=\"https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==\" target=\"_blank\">",
+        "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+      },
+      {
+        "target": ".elementor-element-2149a69 > .elementor-widget-container > a[target=\"_blank\"]",
+        "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+        "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+      },
+      {
+        "target": ".elementor-element-f7a8405 > .elementor-widget-container > a[target=\"_blank\"]",
+        "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+        "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+      },
+      {
+        "target": ".elementor-element-02d5198 > .elementor-widget-container > a[target=\"_blank\"]",
+        "html": "<a href=\"https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba\" target=\"_blank\">",
+        "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+      }
+    ]
+  },
+  {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "pages": [
+      "author--ivenyyqszj66",
+      "ceape",
+      "es--author--ivenyyqszj66",
+      "es--ceape",
+      "es--privacy-policy",
+      "es--terms-of-service",
+      "privacy-policy",
+      "terms-of-service"
+    ],
+    "nodes": 26,
+    "examples": [
+      {
+        "target": "h1",
+        "html": "<h1 class=\"entry-title\">Author: <span>LFAE-ADM</span></h1>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.02 (foreground color: #fcfcfc, background color: #ffffff, font size: 30.0pt (40px), font weight: normal). Expected contrast ratio of 3:1"
+      },
+      {
+        "target": "h1 > span",
+        "html": "<span>LFAE-ADM</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.02 (foreground color: #fcfcfc, background color: #ffffff, font size: 30.0pt (40px), font weight: normal). Expected contrast ratio of 3:1"
+      },
+      {
+        "target": ".elementor-element-153aa92 > .elementor-widget-container > p:nth-child(1)",
+        "html": "<p>CEAPE is located at the<br><strong>Life for All Europe Work Center (COE)</strong>, situated at:</p>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #fcfcfc, background color: #82895f, font size: 16.8pt (22.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": ".elementor-widget-container > p:nth-child(1) > strong",
+        "html": "<strong>Life for All Europe Work Center (COE)</strong>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.59 (foreground color: #fcfcfc, background color: #82895f, font size: 16.8pt (22.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    ]
+  },
+  {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "pages": [
+      "es--events",
+      "events"
+    ],
+    "nodes": 20,
+    "examples": [
+      {
+        "target": ".skip-link",
+        "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\" data-no-translation=\"\" data-trp-gettext=\"\">Ir al contenido</a>",
+        "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+        "target": ".elementor-element-19d0a4b",
+        "html": "<div class=\"elementor-element elementor-element-19d0a4b e-con-full elementor-hidden-mobile e-flex e-con e-child\" data-id=\"19d0a4b\" data-element_type=\"container\" data-e-type=\"container\">",
+        "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+        "target": ".skip-link",
+        "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\">Skip to content</a>",
+        "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+        "target": ".elementor-element-19d0a4b",
+        "html": "<div class=\"elementor-element elementor-element-19d0a4b e-con-full elementor-hidden-mobile e-flex e-con e-child\" data-id=\"19d0a4b\" data-element_type=\"container\" data-e-type=\"container\">",
+        "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+    ]
+  },
+  {
+    "id": "page-has-heading-one",
+    "impact": "moderate",
+    "help": "Page should contain a level-one heading",
+    "pages": [
+      "about-us",
+      "ceape",
+      "churches",
+      "es",
+      "es--about-us",
+      "es--ceape",
+      "es--churches",
+      "es--events",
+      "es--frota-code",
+      "es--offers",
+      "es--photo-gallery",
+      "es--resources",
+      "events",
+      "frota-code",
+      "home",
+      "offers",
+      "photo-gallery",
+      "resources"
+    ],
+    "nodes": 18,
+    "examples": [
+      {
+        "target": "html",
+        "html": "<html lang=\"en-GB\">",
+        "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      },
+      {
+        "target": "html",
+        "html": "<html lang=\"en-GB\">",
+        "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      },
+      {
+        "target": "html",
+        "html": "<html lang=\"en-GB\">",
+        "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      },
+      {
+        "target": "html",
+        "html": "<html lang=\"es-ES\">",
+        "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      }
+    ]
+  },
+  {
+    "id": "link-in-text-block",
+    "impact": "serious",
+    "help": "Links must be distinguishable without relying on color",
+    "pages": [
+      "es--privacy-policy",
+      "es--terms-of-service",
+      "privacy-policy",
+      "terms-of-service"
+    ],
+    "nodes": 12,
+    "examples": [
+      {
+        "target": "p:nth-child(17) > a",
+        "html": "<a href=\"https://www.whatsapp.com/legal/privacy-policy-eea\">https://www.whatsapp.com/legal/privacy-policy-eea</a>",
+        "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.39:1 with the surrounding text. (Minimum contrast is 3:1, link text: #124e6a, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+      },
+      {
+        "target": ".elementor-element-f333aba > .elementor-widget-container > p:nth-child(3) > a",
+        "html": "<a href=\"mailto:staff@lifeforall-europe.org\">staff@lifeforall-europe.org</a>",
+        "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.39:1 with the surrounding text. (Minimum contrast is 3:1, link text: #124e6a, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+      },
+      {
+        "target": "p:nth-child(2) > a",
+        "html": "<a href=\"https://lifeforall-europe.org/es/privacy-policy/\">Política de privacidad</a>",
+        "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.39:1 with the surrounding text. (Minimum contrast is 3:1, link text: #124e6a, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+      },
+      {
+        "target": ".elementor-element-a8589bc > .elementor-widget-container > p:nth-child(1) > a",
+        "html": "<a href=\"https://lifeforall-europe.org/es/privacy-policy/\">Política de privacidad</a>",
+        "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.39:1 with the surrounding text. (Minimum contrast is 3:1, link text: #124e6a, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+      }
+    ]
+  },
+  {
+    "id": "aria-allowed-role",
+    "impact": "minor",
+    "help": "ARIA role should be appropriate for the element",
+    "pages": [
+      "ceape",
+      "es--ceape",
+      "es--offers",
+      "es--resources",
+      "offers",
+      "resources"
+    ],
+    "nodes": 6,
+    "examples": [
+      {
+        "target": ".elementor-background-video-hosted",
+        "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" loop=\"\" src=\"https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_initial_video.mp4\" style=\"width: 1440px; height: 810px;\"></video>",
+        "summary": "Fix any of the following:\n  ARIA role presentation is not allowed for given element"
+      },
+      {
+        "target": ".elementor-background-video-hosted",
+        "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" loop=\"\" src=\"https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_initial_video.mp4\" style=\"width: 1440px; height: 810px;\"></video>",
+        "summary": "Fix any of the following:\n  ARIA role presentation is not allowed for given element"
+      },
+      {
+        "target": ".elementor-background-video-hosted",
+        "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" src=\"http://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=0,8\" style=\"width: 1440px; height: 810px;\"></video>",
+        "summary": "Fix any of the following:\n  ARIA role presentation is not allowed for given element"
+      },
+      {
+        "target": "video",
+        "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" src=\"http://lifeforall-europe.org/wp-content/uploads/2025/05/Banner-Video-Resources.mp4#t=0,5\" style=\"width: 1440px; height: 810px;\"></video>",
+        "summary": "Fix any of the following:\n  ARIA role presentation is not allowed for given element"
+      }
+    ]
+  },
+  {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "pages": [
+      "about-us",
+      "es--about-us"
+    ],
+    "nodes": 2,
+    "examples": [
+      {
+        "target": ".elementor-element-8fd3570 > .elementor-widget-container > h4",
+        "html": "<h4 class=\"elementor-heading-title elementor-size-default\">We want to meet you!</h4>",
+        "summary": "Fix any of the following:\n  Heading order invalid"
+      },
+      {
+        "target": ".elementor-element-8fd3570 > .elementor-widget-container > h4",
+        "html": "<h4 class=\"elementor-heading-title elementor-size-default\">¡Queremos conocerte!</h4>",
+        "summary": "Fix any of the following:\n  Heading order invalid"
+      }
+    ]
+  },
+  {
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "help": "Document should have one main landmark",
+    "pages": [
+      "es--events",
+      "events"
+    ],
+    "nodes": 2,
+    "examples": [
+      {
+        "target": "html",
+        "html": "<html lang=\"es-ES\">",
+        "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      },
+      {
+        "target": "html",
+        "html": "<html lang=\"en-GB\">",
+        "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      }
+    ]
+  },
+  {
+    "id": "skip-link",
+    "impact": "moderate",
+    "help": "The skip-link target should exist and be focusable",
+    "pages": [
+      "es--events",
+      "events"
+    ],
+    "nodes": 2,
+    "examples": [
+      {
+        "target": ".skip-link",
+        "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\" data-no-translation=\"\" data-trp-gettext=\"\">Ir al contenido</a>",
+        "summary": "Fix any of the following:\n  No skip link target"
+      },
+      {
+        "target": ".skip-link",
+        "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\">Skip to content</a>",
+        "summary": "Fix any of the following:\n  No skip link target"
+      }
+    ]
+  }
+]

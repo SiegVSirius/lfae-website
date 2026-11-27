@@ -1,0 +1,26 @@
+---
+/** Link to another site: visible ↗ marker + screen-reader text, rel="noopener", same tab. */
+import type { HTMLAttributes } from 'astro/types';
+import type { Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+
+type Props = HTMLAttributes<'a'> & { href: string; locale: Locale };
+const { href, locale, class: className, ...rest } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<a href={href} rel="noopener" class:list={['external', className]} {...rest}>
+  <slot />
+  <span class="external__icon" aria-hidden="true">
+    ↗
+  </span>
+  <span class="sr-only">{t('a11y.externalSite')}</span>
+</a>
+
+<style>
+  .external__icon {
+    display: inline-block;
+    margin-inline-start: var(--space-1);
+    font-size: var(--text-sm);
+  }
+</style>

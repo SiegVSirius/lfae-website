@@ -1,0 +1,14 @@
+# SAMPLE ENTRY (Phase 1) — placeholder. Launches as a short page with a link to the external
+# programme (DECISIONS §7) until the full content is written.
+sample: true
+order: 2
+title:
+  pt: Imersão
+  es: Inmersión
+slug:
+  pt: imersao
+  es: inmersion
+summary:
+  pt: '[Exemplo] Programa de imersão em inglês.'
+  es: '[Ejemplo] Programa de inmersión en inglés.'
+externalUrl: 'https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/'

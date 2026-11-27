@@ -1,0 +1,230 @@
+---
+/**
+ * Footer (brief §4, minus Photos and skipped programs — DECISIONS §7/§8).
+ * Columns: brand · Visit (churches) · Explore · About · Follow · Partners; bottom legal line.
+ * Background graphic: one watermark crown in Navy 700, bleeding off the right edge (brand guide p.7).
+ */
+import type { CollectionEntry } from 'astro:content';
+import Logo from '@/assets/brand/lfae-horizontal-reversed.svg';
+import Watermark from '@/assets/brand/crown-watermark.svg';
+import type { Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { homePath, localizePath, pathTo, useTranslations } from '@/i18n/utils';
+import type { NavLink } from '@/lib/navigation';
+import { site } from '@/lib/site';
+import ExternalLink from '../ui/ExternalLink.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+interface Props {
+  locale: Locale;
+  routeRef: RouteRef;
+  churches: CollectionEntry<'churches'>[];
+  programLinks: NavLink[];
+}
+const { locale, routeRef, churches, programLinks } = Astro.props;
+const t = useTranslations(locale);
+const year = new Date().getFullYear();
+
+const churchLinks = churches.flatMap((c) => {
+  const href = localizePath({ key: 'churchDetail', slugs: c.data.slug, id: c.id }, locale);
+  const label = c.data.name[locale];
+  return href && label ? [{ href, label }] : [];
+});
+---
+
+<footer class="footer surface-inverse">
+  <Watermark class="footer__watermark" aria-hidden="true" focusable="false" />
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a class="footer__logo" href={homePath(locale)} aria-label={t('a11y.homeLink')}>
+        <Logo class="footer__logo-img" aria-hidden="true" focusable="false" />
+      </a>
+      <p class="footer__about">{t('footer.about')}</p>
+    </div>
+
+    <nav class="footer__nav" aria-label={t('a11y.footerNav')}>
+      <div class="footer__col">
+        <h2 class="footer__heading">{t('footer.visit')}</h2>
+        <ul>
+          {churchLinks.map((l) => (
+            <li>
+              <a href={l.href}>{l.label}</a>
+            </li>
+          ))}
+          <li>
+            <a href={pathTo('churches', locale)}>{t('footer.allChurches')}</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">{t('footer.explore')}</h2>
+        <ul>
+          <li>
+            <a href={pathTo('events', locale)}>{t('nav.events')}</a>
+          </li>
+          <li>
+            <a href={pathTo('programs', locale)}>{t('nav.programs')}</a>
+          </li>
+          {programLinks.map((l) => (
+            <li>
+              <a href={l.href}>{l.label}</a>
+            </li>
+          ))}
+          <li>
+            <a href={pathTo('resources', locale)}>{t('nav.resources')}</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">{t('footer.aboutHeading')}</h2>
+        <ul>
+          <li>
+            <a href={pathTo('about', locale)}>{t('nav.aboutUs')}</a>
+          </li>
+          <li>
+            <a href={pathTo('beliefs', locale)}>{t('nav.beliefs')}</a>
+          </li>
+          <li>
+            <a href={pathTo('contact', locale)}>{t('nav.contact')}</a>
+          </li>
+          <li>
+            <a href={pathTo('give', locale)}>{t('nav.give')}</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__heading">{t('footer.follow')}</h2>
+        <ul>
+          <li>
+            <ExternalLink href={site.social.youtube} locale={locale}>
+              {t('social.youtube')}
+            </ExternalLink>
+          </li>
+          <li>
+            <ExternalLink href={site.social.spotify} locale={locale}>
+              {t('social.spotify')}
+            </ExternalLink>
+          </li>
+          <li>
+            <ExternalLink href={site.social.instagram} locale={locale}>
+              {t('social.instagram')}
+            </ExternalLink>
+          </li>
+        </ul>
+        <h2 class="footer__heading footer__heading--spaced">{t('footer.partners')}</h2>
+        <ul>
+          <li>
+            <ExternalLink href={site.partners.arvore} locale={locale}>
+              {t('partner.arvore')}
+            </ExternalLink>
+          </li>
+          <li>
+            <ExternalLink href={site.partners.ivpt} locale={locale}>
+              {t('partner.ivpt')}
+            </ExternalLink>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="footer__bottom">
+      <p class="footer__legal">
+        {t('footer.copyright', { year })} · {t('site.legalLine')}
+      </p>
+      <ul class="footer__legal-links">
+        <li>
+          <a href={pathTo('privacy', locale)}>{t('nav.privacy')}</a>
+        </li>
+        <li>
+          <a href={pathTo('terms', locale)}>{t('nav.terms')}</a>
+        </li>
+      </ul>
+      <LanguageSwitcher locale={locale} routeRef={routeRef} variant="full" placement="footer" />
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    position: relative;
+    overflow: hidden;
+    padding-block: var(--space-8) var(--space-6);
+    border-top: var(--border-thin) solid var(--color-border-inverse);
+  }
+  .footer :global(.footer__watermark) {
+    position: absolute;
+    right: calc(var(--size-watermark) * -0.3);
+    bottom: calc(var(--size-watermark) * -0.15);
+    width: var(--size-watermark);
+    height: auto;
+    z-index: var(--z-base);
+    pointer-events: none;
+  }
+  .footer__inner {
+    position: relative;
+    z-index: var(--z-raised);
+    display: grid;
+    gap: var(--space-7);
+  }
+  .footer__logo {
+    display: inline-flex;
+    border-radius: var(--radius-sm);
+  }
+  .footer :global(.footer__logo-img) {
+    height: var(--size-logo-footer);
+    width: auto;
+  }
+  .footer__about {
+    max-width: var(--container-narrow);
+    margin-top: var(--space-4);
+    color: var(--color-text-inverse-muted);
+  }
+  .footer__nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(var(--size-subnav), 1fr));
+    gap: var(--space-6);
+  }
+  .footer__heading {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    color: var(--color-accent);
+  }
+  .footer__heading--spaced {
+    margin-top: var(--space-5);
+  }
+  .footer ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .footer__col a,
+  .footer__legal-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--size-target);
+    min-width: var(--size-target);
+    text-decoration: none;
+  }
+  .footer__col a:hover,
+  .footer__legal-links a:hover {
+    text-decoration: underline;
+  }
+  .footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-6);
+    padding-top: var(--space-5);
+    border-top: var(--border-thin) solid var(--color-border-inverse);
+  }
+  .footer__legal {
+    margin: 0;
+    color: var(--color-text-inverse-muted);
+  }
+  .footer__legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+</style>

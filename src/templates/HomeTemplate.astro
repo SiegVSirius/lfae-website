@@ -1,0 +1,191 @@
+---
+import Button from '@/components/ui/Button.astro';
+import CardGrid from '@/components/ui/CardGrid.astro';
+import EventCard from '@/components/ui/EventCard.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import { pathTo, useTranslations } from '@/i18n/utils';
+import { getUpcomingEvents } from '@/lib/content';
+import { organization } from '@/lib/jsonld';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const nextEvents = (await getUpcomingEvents(locale)).slice(0, 3);
+const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
+
+const quickLinks = [
+  { href: pathTo('churches', locale), label: t('nav.churches') },
+  { href: pathTo('events', locale), label: t('nav.events') },
+  { href: pathTo('programs', locale), label: t('nav.programs') },
+  { href: pathTo('resources', locale), label: t('nav.resources') },
+  { href: pathTo('about', locale), label: t('nav.aboutUs') },
+  { href: pathTo('contact', locale), label: t('nav.contact') },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={{ key: 'home' }}
+  title={t('page.home.title')}
+  description={t('page.home.description')}
+  jsonLd={organization(origin)}
+>
+  <section class="hero surface-inverse">
+    <div class="container hero__inner">
+      <p class="hero__region">{t('site.region')}</p>
+      <h1 class="hero__title">{t('page.home.heroTitle')}</h1>
+      <p class="hero__intro">{t('page.home.heroIntro')}</p>
+      <div class="hero__actions">
+        <Button href={pathTo('churches', locale)} variant="inverse">
+          {t('page.home.ctaChurches')}
+        </Button>
+        <Button href={pathTo('events', locale)} variant="outline-inverse">
+          {t('page.home.ctaEvents')}
+        </Button>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <p class="home__notice" role="note">
+      {t('placeholder.notice')}
+    </p>
+
+    <section aria-labelledby="quick-links">
+      <h2 id="quick-links">{t('page.home.quickLinks')}</h2>
+      <ul class="quick-links">
+        {quickLinks.map((l) => (
+          <li>
+            <a class="quick-links__link" href={l.href}>
+              {l.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    {nextEvents.length > 0 && (
+      <section aria-labelledby="next-events" data-next-events>
+        <h2 id="next-events">{t('page.home.nextEvents')}</h2>
+        <CardGrid>
+          {nextEvents.map((event) => (
+            <li>
+              <EventCard event={event} locale={locale} headingLevel={3} />
+            </li>
+          ))}
+        </CardGrid>
+        <p class="home__more">
+          <a href={pathTo('events', locale)}>{t('page.home.allEvents')}</a>
+        </p>
+      </section>
+    )}
+  </div>
+
+  <section class="give-band surface-inverse" aria-labelledby="give-band-title">
+    <div class="container give-band__inner">
+      <p class="give-band__accent">{t('page.home.accent')}</p>
+      <h2 id="give-band-title" class="give-band__title">
+        {t('page.home.giveTitle')}
+      </h2>
+      <p class="give-band__text">{t('page.home.giveText')}</p>
+      <Button href={pathTo('give', locale)} variant="accent">
+        {t('nav.give')}
+      </Button>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding-block: var(--space-9) var(--space-8);
+  }
+  .hero__inner {
+    display: grid;
+    gap: var(--space-4);
+    justify-items: start;
+  }
+  .hero__region {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  .hero__title {
+    max-width: var(--container-narrow);
+    margin: 0;
+    font-size: var(--text-display);
+  }
+  .hero__intro {
+    max-width: var(--measure);
+    margin: 0;
+    font-size: var(--text-lg);
+    color: var(--color-text-inverse-muted);
+  }
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-3);
+  }
+  .home__notice {
+    margin-top: var(--space-6);
+    color: var(--color-text-muted);
+  }
+  .quick-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-subnav)), 1fr));
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .quick-links__link {
+    display: flex;
+    align-items: center;
+    min-height: calc(var(--size-target) * 1.5);
+    padding: var(--space-3) var(--space-5);
+    border: var(--border-thin) solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-lg);
+    color: var(--color-navy);
+    text-decoration: none;
+  }
+  .quick-links__link:hover {
+    background: var(--color-mist);
+    text-decoration: underline;
+  }
+  .home__more {
+    margin-top: var(--space-5);
+  }
+  .give-band {
+    margin-top: var(--space-9);
+    padding-block: var(--space-8);
+  }
+  .give-band__inner {
+    display: grid;
+    gap: var(--space-3);
+    justify-items: start;
+  }
+  .give-band__accent {
+    margin: 0;
+    font-family: var(--font-accent);
+    font-size: var(--text-accent);
+    line-height: var(--leading-tight);
+    color: var(--color-accent);
+  }
+  .give-band__title {
+    margin: 0;
+  }
+  .give-band__text {
+    max-width: var(--measure);
+    color: var(--color-text-inverse-muted);
+  }
+</style>

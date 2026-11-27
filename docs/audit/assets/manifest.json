@@ -1,0 +1,323 @@
+{
+  "assets": [
+    {
+      "group": "logo",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+      "file": "assets/logo/Icono-LFAE.png",
+      "status": 200,
+      "bytes": 40038,
+      "content_type": "image/png"
+    },
+    {
+      "group": "logo",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/lfae-shadows-logo.png",
+      "file": "assets/logo/lfae-shadows-logo.png",
+      "status": 200,
+      "bytes": 32787,
+      "content_type": "image/png"
+    },
+    {
+      "group": "logo",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/05/LFAE-Logo-Blue.png",
+      "file": "assets/logo/LFAE-Logo-Blue.png",
+      "status": 200,
+      "bytes": 74868,
+      "content_type": "image/png"
+    },
+    {
+      "group": "logo",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1.png",
+      "file": "assets/logo/Corona-LFAE-Blanco-1.png",
+      "status": 200,
+      "bytes": 83640,
+      "content_type": "image/png"
+    },
+    {
+      "group": "home-activity-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/events-home-button.png",
+      "file": "assets/home-activity-icons/events-home-button.png",
+      "status": 200,
+      "bytes": 9830,
+      "content_type": "image/png"
+    },
+    {
+      "group": "home-activity-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/immersion-home-button.png",
+      "file": "assets/home-activity-icons/immersion-home-button.png",
+      "status": 200,
+      "bytes": 7030,
+      "content_type": "image/png"
+    },
+    {
+      "group": "home-activity-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/photo-gallery-home-button.png",
+      "file": "assets/home-activity-icons/photo-gallery-home-button.png",
+      "status": 200,
+      "bytes": 22852,
+      "content_type": "image/png"
+    },
+    {
+      "group": "home-activity-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/offerings-home-button.png",
+      "file": "assets/home-activity-icons/offerings-home-button.png",
+      "status": 200,
+      "bytes": 8316,
+      "content_type": "image/png"
+    },
+    {
+      "group": "home-activity-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/resources-home-button.png",
+      "file": "assets/home-activity-icons/resources-home-button.png",
+      "status": 200,
+      "bytes": 13961,
+      "content_type": "image/png"
+    },
+    {
+      "group": "nav-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/galeria-de-imagenes.png",
+      "file": "assets/nav-icons/galeria-de-imagenes.png",
+      "status": 200,
+      "bytes": 20041,
+      "content_type": "image/png"
+    },
+    {
+      "group": "nav-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/07/Resources-Icon.png",
+      "file": "assets/nav-icons/Resources-Icon.png",
+      "status": 200,
+      "bytes": 129970,
+      "content_type": "image/png"
+    },
+    {
+      "group": "social-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/youtube.png",
+      "file": "assets/social-icons/youtube.png",
+      "status": 200,
+      "bytes": 13025,
+      "content_type": "image/png"
+    },
+    {
+      "group": "social-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/spotify.png",
+      "file": "assets/social-icons/spotify.png",
+      "status": 200,
+      "bytes": 18089,
+      "content_type": "image/png"
+    },
+    {
+      "group": "social-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/instagram.png",
+      "file": "assets/social-icons/instagram.png",
+      "status": 200,
+      "bytes": 19917,
+      "content_type": "image/png"
+    },
+    {
+      "group": "social-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/07/logotipo-de-instagram.png",
+      "file": "assets/social-icons/logotipo-de-instagram.png",
+      "status": 200,
+      "bytes": 20900,
+      "content_type": "image/png"
+    },
+    {
+      "group": "social-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/07/juego.png",
+      "file": "assets/social-icons/juego.png",
+      "status": 200,
+      "bytes": 9532,
+      "content_type": "image/png"
+    },
+    {
+      "group": "social-icons",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/07/logotipo-de-spotify.png",
+      "file": "assets/social-icons/logotipo-de-spotify.png",
+      "status": 200,
+      "bytes": 27063,
+      "content_type": "image/png"
+    },
+    {
+      "group": "partners",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Editora-Arvore-da-Vida-Logo.png",
+      "file": "assets/partners/Editora-Arvore-da-Vida-Logo.png",
+      "status": 200,
+      "bytes": 35608,
+      "content_type": "image/png"
+    },
+    {
+      "group": "partners",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+      "file": "assets/partners/Logo-IVPT.png",
+      "status": 200,
+      "bytes": 13072,
+      "content_type": "image/png"
+    },
+    {
+      "group": "payment-logos",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/05/Stripe-Logo.png",
+      "file": "assets/payment-logos/Stripe-Logo.png",
+      "status": 200,
+      "bytes": 32302,
+      "content_type": "image/png"
+    },
+    {
+      "group": "payment-logos",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/05/MBWay-Logo.png",
+      "file": "assets/payment-logos/MBWay-Logo.png",
+      "status": 200,
+      "bytes": 44308,
+      "content_type": "image/png"
+    },
+    {
+      "group": "payment-logos",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/05/SEPA-Logo.png",
+      "file": "assets/payment-logos/SEPA-Logo.png",
+      "status": 200,
+      "bytes": 101953,
+      "content_type": "image/png"
+    },
+    {
+      "group": "flags",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "file": "assets/flags/reino-unido.png",
+      "status": 200,
+      "bytes": 19051,
+      "content_type": "image/png"
+    },
+    {
+      "group": "flags",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/espana.png",
+      "file": "assets/flags/espana.png",
+      "status": 200,
+      "bytes": 12375,
+      "content_type": "image/png"
+    },
+    {
+      "group": "flags",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/portugal-1.png",
+      "file": "assets/flags/portugal-1.png",
+      "status": 200,
+      "bytes": 17996,
+      "content_type": "image/png"
+    },
+    {
+      "group": "hero-images",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe_main_image.jpeg",
+      "file": "assets/hero-images/coe_main_image.jpeg",
+      "status": 200,
+      "bytes": 342525,
+      "content_type": "image/jpeg"
+    },
+    {
+      "group": "hero-images",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/brother_preaching_in_youth_conference_gradient_01.png",
+      "file": "assets/hero-images/brother_preaching_in_youth_conference_gradient_01.png",
+      "status": 200,
+      "bytes": 521737,
+      "content_type": "image/png"
+    },
+    {
+      "group": "hero-images",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/sisters_hugging_in_conference_gradient.png",
+      "file": "assets/hero-images/sisters_hugging_in_conference_gradient.png",
+      "status": 200,
+      "bytes": 756950,
+      "content_type": "image/png"
+    },
+    {
+      "group": "hero-images",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe_above_drone_photo.jpg",
+      "file": "assets/hero-images/coe_above_drone_photo.jpg",
+      "status": 200,
+      "bytes": 345327,
+      "content_type": "image/jpeg"
+    },
+    {
+      "group": "event-badges",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Europe-Icon-Banner.png",
+      "file": "assets/event-badges/Europe-Icon-Banner.png",
+      "status": 200,
+      "bytes": 293040,
+      "content_type": "image/png"
+    },
+    {
+      "group": "event-badges",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Espana-Rojo.png",
+      "file": "assets/event-badges/Espana-Rojo.png",
+      "status": 200,
+      "bytes": 53517,
+      "content_type": "image/png"
+    },
+    {
+      "group": "event-badges",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Italia-Verde.png",
+      "file": "assets/event-badges/Italia-Verde.png",
+      "status": 200,
+      "bytes": 63110,
+      "content_type": "image/png"
+    },
+    {
+      "group": "favicon",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/07/LFAE-site-icon-150x150.png",
+      "file": "assets/favicon/LFAE-site-icon-150x150.png",
+      "status": 200,
+      "bytes": 2275,
+      "content_type": "image/png"
+    },
+    {
+      "group": "favicon",
+      "url": "https://lifeforall-europe.org/wp-content/uploads/2025/07/LFAE-site-icon-300x300.png",
+      "file": "assets/favicon/LFAE-site-icon-300x300.png",
+      "status": 200,
+      "bytes": 4566,
+      "content_type": "image/png"
+    }
+  ],
+  "fonts_not_downloaded": [
+    {
+      "family": "Helixa",
+      "weight": "100",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Helixa-Thin.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Helixa",
+      "weight": "normal",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Helixa-Italic.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Helixa",
+      "weight": "300",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Helixa-Light.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Helixa",
+      "weight": "400",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Helixa-Book.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Helixa",
+      "weight": "bold",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Helixa-Bold.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Helixa",
+      "weight": "900",
+      "src": ""
+    },
+    {
+      "family": "Portico",
+      "weight": "normal",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Portico-Outline.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Zuumerough",
+      "weight": "normal",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/07/FONTSPRINGDEMO-ZuumeRoughItalic.woff\") format(\"woff\")"
+    },
+    {
+      "family": "Zuumerough",
+      "weight": "bold",
+      "src": "url(\"https://lifeforall-europe.org/wp-content/uploads/2025/07/FONTSPRINGDEMO-ZuumeRoughBold.woff\") format(\"woff\")"
+    }
+  ]
+}

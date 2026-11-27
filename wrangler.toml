@@ -1,0 +1,6 @@
+# Cloudflare Pages project configuration (static site, free plan).
+# Build settings are set in the Cloudflare dashboard (see README.md):
+#   build command: npm run build   ·   output directory: dist   ·   Node version: from .nvmrc
+name = "lfae-website"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-27"

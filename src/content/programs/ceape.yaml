@@ -1,0 +1,18 @@
+# SAMPLE ENTRY (Phase 1) — placeholder text; real CEAPE content is migrated in Phase 2.
+sample: true
+order: 1
+title:
+  pt: CEAPE
+  es: CEAPE
+slug:
+  pt: ceape
+  es: ceape
+summary:
+  pt: '[Exemplo] Centro de formação missionária em Torres Vedras.'
+  es: '[Ejemplo] Centro de formación misionera en Torres Vedras.'
+description:
+  pt: 'Texto provisório. O conteúdo real do CEAPE será migrado na Fase 2.'
+  es: 'Texto provisional. El contenido real del CEAPE se migrará en la Fase 2.'
+keyFacts:
+  - label: { pt: Local, es: Lugar }
+    value: { pt: 'Torres Vedras, Portugal', es: 'Torres Vedras, Portugal' }

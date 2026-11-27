@@ -1,0 +1,56 @@
+---
+/** Programs hub. Launch scope: CEAPE and Immersion only (DECISIONS §7) — driven by content. */
+import PageHeader from '@/components/sections/PageHeader.astro';
+import Badge from '@/components/ui/Badge.astro';
+import Card from '@/components/ui/Card.astro';
+import CardGrid from '@/components/ui/CardGrid.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import { localizePath, useTranslations } from '@/i18n/utils';
+import { getPrograms } from '@/lib/content';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const programs = await getPrograms(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={{ key: 'programs' }}
+  title={t('page.programs.title')}
+  description={t('page.programs.description')}
+>
+  <PageHeader
+    locale={locale}
+    title={t('page.programs.title')}
+    intro={t('page.programs.intro')}
+    placeholder
+  />
+  <div class="container section">
+    <CardGrid>
+      {programs.map((p) => {
+        const href = localizePath({ key: 'programDetail', slugs: p.data.slug, id: p.id }, locale);
+        const title = p.data.title[locale];
+        return href && title ? (
+          <li>
+            <Card href={href} title={title}>
+              <Fragment slot="meta">
+                {p.data.sample && <Badge tone="muted">{t('sample.badge')}</Badge>}
+              </Fragment>
+              <p>{p.data.summary[locale] ?? p.data.summary.pt}</p>
+            </Card>
+          </li>
+        ) : null;
+      })}
+    </CardGrid>
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+</style>

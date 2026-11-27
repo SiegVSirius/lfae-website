@@ -1,0 +1,318 @@
+{
+  "violations": [
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "html",
+          "html": "<html lang=\"es-ES\">",
+          "summary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodes": 6,
+      "examples": [
+        {
+          "target": ".elementor-element-f7a8405 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-02d5198 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-2214b07 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-a2dfa4a > .elementor-widget-container > a",
+          "html": "<a href=\"https://lifeforall-europe.org/es/\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": "a[href$=\"arvoredavida.org.br\"]",
+          "html": "<a href=\"https://arvoredavida.org.br\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-51587db > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://institutovidaparatodos.org.br\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "html",
+          "html": "<html lang=\"es-ES\">",
+          "summary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodes": 10,
+      "examples": [
+        {
+          "target": ".skip-link",
+          "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\" data-no-translation=\"\" data-trp-gettext=\"\">Ir al contenido</a>",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-19d0a4b",
+          "html": "<div class=\"elementor-element elementor-element-19d0a4b e-con-full elementor-hidden-mobile e-flex e-con e-child\" data-id=\"19d0a4b\" data-element_type=\"container\" data-e-type=\"container\">",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-c6d8048",
+          "html": "<div class=\"elementor-element elementor-element-c6d8048 elementor-widget elementor-widget-heading\" data-id=\"c6d8048\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-c78e517",
+          "html": "<div class=\"elementor-element elementor-element-c78e517 elementor-widget elementor-widget-text-editor\" data-id=\"c78e517\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-72fbd9a",
+          "html": "<div class=\"elementor-element elementor-element-72fbd9a elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-id=\"72fbd9a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-73789b1",
+          "html": "<div class=\"elementor-element elementor-element-73789b1 elementor-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button\" data-id=\"73789b1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.defau",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-6cde26a",
+          "html": "<div class=\"elementor-element elementor-element-6cde26a e-con-full elementor-hidden-mobile e-flex e-con e-child\" data-id=\"6cde26a\" data-element_type=\"container\" data-e-type=\"container\">",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "target": ".elementor-element-6ea086a",
+          "html": "<div class=\"elementor-element elementor-element-6ea086a elementor-widget elementor-widget-heading\" data-id=\"6ea086a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "id": "skip-link",
+      "impact": "moderate",
+      "help": "The skip-link target should exist and be focusable",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-12.7.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": ".skip-link",
+          "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\" data-no-translation=\"\" data-trp-gettext=\"\">Ir al contenido</a>",
+          "summary": "Fix any of the following:\n  No skip link target"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodes": 2,
+      "examples": [
+        {
+          "target": "div[data-slide=\"1\"][aria-label=\"1 / 4\"][data-swiper-slide-index=\"0\"]:nth-child(2) > .elementor-element-d52e741.e-con-boxed[data-id=\"d52e741\"] > .e-con-inner > .elementor-background-video-container > video",
+          "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" src=\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Video-Banner-Events.mp4#t=0,5\" style=\"width: 1440px; height: 810px;\"></video>",
+          "summary": "Fix any of the following:\n  ARIA role presentation must be removed when the element is made visible, as it is not allowed for the element"
+        },
+        {
+          "target": ".swiper-slide-duplicate[data-slide=\"1\"][aria-label=\"1 / 4\"] > .elementor-element-d52e741.e-con-boxed[data-id=\"d52e741\"] > .e-con-inner > .elementor-background-video-container > video",
+          "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" src=\"https://lifeforall-europe.org/wp-content/uploads/2025/04/Video-Banner-Events.mp4#t=0,5\" style=\"width: 1440px; height: 810px;\"></video>",
+          "summary": "Fix any of the following:\n  ARIA role presentation must be removed when the element is made visible, as it is not allowed for the element"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix all of the following:\n  aria-labelledby attribute is not well supported on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": 8,
+      "examples": [
+        {
+          "target": ".elementor-element-c6d8048 > .elementor-widget-container > h2",
+          "html": "<h2 class=\"elementor-heading-title elementor-size-default\">Estancia en Valencia</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-c78e517 > .elementor-widget-container > p:nth-child(1)",
+          "html": "<p>València – Espanya</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-c78e517 > .elementor-widget-container > p:nth-child(2)",
+          "html": "<p>12 y 13 de septiembre | 2026</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-72fbd9a > .elementor-widget-container > p",
+          "html": "<p>¡La inscripción está abierta!</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-6ea086a > .elementor-widget-container > h2",
+          "html": "<h2 class=\"elementor-heading-title elementor-size-default\">CONFERENCIA DE SPANISH</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-185211f > .elementor-widget-container > p:nth-child(1)",
+          "html": "<p>Madrid – España</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-185211f > .elementor-widget-container > p:nth-child(2)",
+          "html": "<p>Del 5 al 7 de diciembre | 2026</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": ".elementor-element-1e90fbd > .elementor-widget-container > p",
+          "html": "<p>¡La inscripción comenzará próximamente!</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": "critical",
+      "help": "IDs used in ARIA and labels must be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/duplicate-id-aria?application=axeAPI",
+      "tags": [
+        "cat.parsing",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-8.2.1"
+      ],
+      "nodes": 4,
+      "examples": [
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-toggle[aria-controls=\"menubar-136\"][aria-label=\"Cambiar el menú\"]",
+          "html": "<button class=\"e-n-menu-toggle\" id=\"menu-toggle-136\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"menubar-136\" aria-label=\"Cambiar el menú\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menu-toggle-136"
+        },
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menubar-136"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-click.e-n-menu-title.elementor-animation-shrink > .e-n-menu-dropdown-icon[aria-controls=\"e-n-menu-content-1366\"][data-focus-index=\"6\"]",
+          "html": "<button id=\"e-n-menu-dropdown-icon-1366\" class=\"e-n-menu-dropdown-icon e-focus\" data-tab-index=\"6\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"e-n-menu-content-1366\" data-focus-index=\"6\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-dropdown-icon-1366"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-n-menu-content > .elementor-element-ea68596[aria-labelledby=\"e-n-menu-dropdown-icon-1366\"][data-id=\"ea68596\"]",
+          "html": "<div id=\"e-n-menu-content-136...\" data-tab-index=\"6\" aria-labelledby=\"e-n-menu-dropdown-ic...\" class=\"elementor-element el...\" data-id=\"ea68596\" data-element_type=\"container\" data-e-type=\"container\" style=\"position: var(--posi...\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-content-1366"
+        }
+      ]
+    }
+  ],
+  "passes": 38
+}

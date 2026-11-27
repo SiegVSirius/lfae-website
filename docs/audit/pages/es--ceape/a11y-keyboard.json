@@ -1,0 +1,204 @@
+{
+  "tab_stops": [
+    {
+      "tag": "a",
+      "text": "",
+      "href": "https://lifeforall-europe.org/es",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Eventos",
+      "href": "https://lifeforall-europe.org/es/events/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Iglesias",
+      "href": "https://lifeforall-europe.org/es/churches/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Inmersión",
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "CEAPE",
+      "href": "https://lifeforall-europe.org/es/ceape/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Sobre nosotros",
+      "href": "https://lifeforall-europe.org/es/about-us/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "button",
+      "text": "Abrir Más",
+      "href": null,
+      "outline": "auto 1px rgb(68, 70, 64)",
+      "boxShadow": "rgba(0, 0, 0, 0.5) 2px 2px 15px -6px",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Donear",
+      "href": "https://lifeforall-europe.org/es/offers/",
+      "outline": "auto 2px rgb(92, 95, 88)",
+      "boxShadow": "rgba(0, 0, 0, 0.5) 2px 2px 15px -6px",
+      "in_viewport": true
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "video",
+      "text": "",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "div",
+      "text": "Play Video",
+      "href": null,
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "iframe",
+      "text": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal",
+      "href": null,
+      "outline": "none 3px rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Tarik: +34 664 82 65 95",
+      "href": "tel:+34664826595",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    }
+  ]
+}

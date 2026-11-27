@@ -1,0 +1,89 @@
+---
+/**
+ * Program page (generic: CEAPE, Immersion, and later Youth / Connected Woman / Teenage House
+ * without code changes). Short version = summary + external link (Immersion at launch).
+ */
+import type { CollectionEntry } from 'astro:content';
+import PageHeader from '@/components/sections/PageHeader.astro';
+import Button from '@/components/ui/Button.astro';
+import Prose from '@/components/ui/Prose.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { useTranslations } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  program: CollectionEntry<'programs'>;
+}
+const { locale, program } = Astro.props;
+const t = useTranslations(locale);
+const d = program.data;
+const routeRef: RouteRef = { key: 'programDetail', slugs: d.slug, id: program.id };
+const title = d.title[locale] ?? d.title.pt;
+const summary = d.summary[locale] ?? d.summary.pt;
+---
+
+<BaseLayout locale={locale} routeRef={routeRef} title={title} description={summary}>
+  <PageHeader
+    locale={locale}
+    title={title}
+    intro={summary}
+    placeholder={d.sample}
+    sample={d.sample}
+  />
+  <div class="container section">
+    {d.keyFacts.length > 0 && (
+      <section aria-labelledby="key-facts">
+        <h2 id="key-facts" class="key-facts__title">
+          {t('program.keyFacts')}
+        </h2>
+        <dl class="key-facts">
+          {d.keyFacts.map((f) => (
+            <div>
+              <dt>{f.label[locale] ?? f.label.pt}</dt>
+              <dd>{f.value[locale] ?? f.value.pt}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
+    <Prose text={d.description?.[locale]} />
+    {d.externalUrl && (
+      <p>
+        <Button
+          href={d.externalUrl}
+          variant="secondary"
+          external
+          externalLabel={t('a11y.externalSite')}
+        >
+          {t('program.externalLink')}
+        </Button>
+      </p>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+  .key-facts__title {
+    margin-top: 0;
+    font-size: var(--text-xl);
+  }
+  .key-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-subnav)), 1fr));
+    gap: var(--space-4);
+    max-width: var(--container-narrow);
+    margin-bottom: var(--space-6);
+  }
+  .key-facts dt {
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .key-facts dd {
+    margin: 0;
+  }
+</style>

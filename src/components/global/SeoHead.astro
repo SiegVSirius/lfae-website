@@ -1,0 +1,78 @@
+---
+/**
+ * <head> SEO: title, description, canonical, hreflang (+ x-default → pt), Open Graph,
+ * Twitter card and a JSON-LD slot (`jsonLd` prop).
+ */
+import { defaultLocale, localeMeta, type Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { alternates, localizePath, useTranslations } from '@/i18n/utils';
+import type { JsonLd } from '@/lib/jsonld';
+import { site } from '@/lib/site';
+
+interface Props {
+  locale: Locale;
+  routeRef: RouteRef;
+  title: string;
+  description: string;
+  ogImage?: string | undefined;
+  jsonLd?: JsonLd | JsonLd[] | undefined;
+  noindex?: boolean | undefined;
+  /** Set false for pages without a canonical URL (404). */
+  canonical?: boolean | undefined;
+}
+const {
+  locale,
+  routeRef,
+  title,
+  description,
+  ogImage = site.ogImage,
+  jsonLd,
+  noindex = false,
+  canonical = true,
+} = Astro.props;
+const t = useTranslations(locale);
+const origin = Astro.site ?? new URL(Astro.url.origin);
+const abs = (path: string) => new URL(path, origin).href;
+
+const selfPath = localizePath(routeRef, locale) ?? Astro.url.pathname;
+const alts = canonical ? alternates(routeRef) : [];
+const xDefault = canonical ? localizePath(routeRef, defaultLocale) : undefined;
+const fullTitle =
+  routeRef.key === 'home' && canonical
+    ? `${t('site.name')} — ${t('site.tagline')}`
+    : `${title} | ${t('site.name')}`;
+const otherOgLocales = alts
+  .filter((a) => a.locale !== locale)
+  .map((a) => localeMeta[a.locale].ogLocale);
+const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+---
+
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+{noindex && <meta name="robots" content="noindex" />}
+{canonical && <link rel="canonical" href={abs(selfPath)} />}
+{alts.map((a) => (
+  <link rel="alternate" hreflang={localeMeta[a.locale].hreflang} href={abs(a.href)} />
+))}
+{xDefault && <link rel="alternate" hreflang="x-default" href={abs(xDefault)} />}
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={site.name} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={abs(selfPath)} />
+<meta property="og:image" content={abs(ogImage)} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content={localeMeta[locale].ogLocale} />
+{otherOgLocales.map((l) => (
+  <meta property="og:locale:alternate" content={l} />
+))}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={abs(ogImage)} />
+
+{ldList.map((ld) => (
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+))}

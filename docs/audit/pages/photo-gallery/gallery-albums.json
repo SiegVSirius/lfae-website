@@ -1,0 +1,917 @@
+[
+  {
+    "index": 1,
+    "card": {
+      "bg": "url(\"https://lifeforall-europe.org/wp-content/uploads/2026/08/Banner_Assumir_O_Risco.jpeg\")",
+      "aria": null,
+      "onclick": null,
+      "data": {
+        "id": "b5d42c5",
+        "element_type": "container",
+        "eType": "container",
+        "settings": "{\"background_background\":\"classic\",\"animation\":\"fadeIn\",\"_transform_scale_effect_hover\":{\"unit\":\"px\",\"size\":1.03,\"sizes\":[]},\"_transform_scale_effect_hover_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"_transform_scale_effect_hover_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}",
+        "folderid": "1DbzGZiBn_KmsH87JIwarZ9uS1sW9sMW8"
+      },
+      "html": "<a class=\"elementor-element elementor-element-b5d42c5 e-con-full event-btn e-transform e-flex e-con e-child animated fadeIn\" data-id=\"b5d42c5\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;_transform_scale_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+    },
+    "rendered": {
+      "exists": true,
+      "text": "LOOK ALL IN DRIVE\nImages",
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/d/1SFOupllODidquBBd-vvQlmpeQic8z_kW=s800",
+          "alt": "107",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1SXgt06YTgGc4qMgZSbnDvJ09foMJEtZN=s800",
+          "alt": "106",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1kWl1MCAej_VZxS_LW6PngTkjIDoJ8kHp=s800",
+          "alt": "105",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1UUSEfvKt2daU3zUGR5rgdUz0N9QviMG7=s800",
+          "alt": "104",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1F3HWGmzVMLApHu9eKymWYpwLOMY8OCBK=s800",
+          "alt": "103",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1FpeOoqBKCCmITs6dnaTFt5ejMpqggIu2=s800",
+          "alt": "102",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1r174LnT7lzGnTmCJaglTpD4NdCd3j5g5=s800",
+          "alt": "101",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1hYjEWts9aR0IkXJIruN136jFMleJHu5p=s800",
+          "alt": "100",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1GXQnCVrKsoj9g7htprKznWY4rBLKC0TX=s800",
+          "alt": "99",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1oVd0WsdaCp6GdmpPUPHAjRW5K7Hj_v7b=s800",
+          "alt": "98",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1aSNEUrbs3oNy9669mMV8xbtczxpiOl69=s800",
+          "alt": "97",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1FA4mkIEb-wphrmkesQv_ZfKDCXlVPE-c=s800",
+          "alt": "96",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/18r4WpJSdBHPYZ_o7eizlQsS-cfW-yD54=s800",
+          "alt": "95",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1YPz6TN_WCCFjOStwMCmEL9AYdOeD654c=s800",
+          "alt": "94",
+          "natural": [
+            800,
+            532
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1UqSu2G2UuoZXRlShcVRLNnhzGyisIbCN=s800",
+          "alt": "93",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/19U4Yj8qQkf7Aia_HrSuqSWJM7CNkig5C=s800",
+          "alt": "92",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1EOrwZowKJZ5k2DHvz1YPqVZNS7DDc5f2=s800",
+          "alt": "91",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1fowLL28XBlbJw5FinrSCRBrdniMIxNez=s800",
+          "alt": "90",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/16svDEmRmdpj27wvHysLw7w-yXfyOKK4k=s800",
+          "alt": "89",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/17bL9Ba-_9n4TrRbZ7enPxWg7QbHHKT6I=s800",
+          "alt": "88",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1XPh4bLnk7oIxbT6C7tKo2Vpu6HS3vbb7=s800",
+          "alt": "87",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1VtZez77dIs1-RCrYF3Dnd0zF3pVHYkuj=s800",
+          "alt": "86",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1__XgH0oR5X98W1aAmR1exlO5ED81nw7X=s800",
+          "alt": "85",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1pgLfJAyJG0YJfw_D7ZKbvG1hnKjS5grB=s800",
+          "alt": "84",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1dmV5dA1pRfnEb7zM05qMxVHV6-hd1ob2=s800",
+          "alt": "83",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1LZBlQRzObqg7YDJIfiiLzyih_YclMAaK=s800",
+          "alt": "82",
+          "natural": [
+            532,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1IFKXuLYVEfAl0Xc-PlEiqWKKoyNQ6K5r=s800",
+          "alt": "81",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1SlB9DP0IF2bIOJg56VAi8PTk4hx3D1yX=s800",
+          "alt": "80",
+          "natural": [
+            800,
+            532
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1o5-eLNLm4Y7VGwi_PIrusNxvZhY_nKy9=s800",
+          "alt": "79",
+          "natural": [
+            800,
+            532
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1-Rmmd-8sI0y9jBBGPsdqd0fVOzCrGiv1=s800",
+          "alt": "78",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1PhEMzGwIaB4yHwHfD1u2neO6Mfty5_N1=s800",
+          "alt": "77",
+          "natural": [
+            800,
+            532
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1TRNVTXjVzg6w6ZFxa0qWYjKJ2VFC_cV_=s800",
+          "alt": "76",
+          "natural": [
+            800,
+            532
+          ]
+        }
+      ],
+      "links": [],
+      "iframes": [],
+      "image_count": 32
+    }
+  },
+  {
+    "index": 2,
+    "card": {
+      "bg": "url(\"https://lifeforall-europe.org/wp-content/uploads/2026/05/Banner_CFE2026.png\")",
+      "aria": null,
+      "onclick": null,
+      "data": {
+        "id": "5b2e263",
+        "element_type": "container",
+        "eType": "container",
+        "settings": "{\"background_background\":\"classic\",\"animation\":\"fadeIn\",\"_transform_scale_effect_hover\":{\"unit\":\"px\",\"size\":1.03,\"sizes\":[]},\"_transform_scale_effect_hover_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"_transform_scale_effect_hover_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}",
+        "folderid": "1lfFwf285p7pXh-raBYDkIJiSIPIWF7LQ"
+      },
+      "html": "<a class=\"elementor-element elementor-element-5b2e263 e-con-full event-btn e-transform e-flex e-con e-child animated fadeIn\" data-id=\"5b2e263\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;_transform_scale_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+    },
+    "rendered": {
+      "exists": true,
+      "text": "LOOK ALL IN DRIVE\nImages",
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/d/1AZBl2EVdKnVSniN8OkD2NcFC0l84wwIX=s800",
+          "alt": "IMG_2901.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1rWii13d7Xz_PF2kfvHM4a8FL5vmhAFZL=s800",
+          "alt": "IMG_2910.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1ZRlMKrshYsY9W9LzVmkegBuLWz0UE08N=s800",
+          "alt": "IMG_2614.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1SL1g-I27M65lDh8LSELZb4aoQUsGoI7n=s800",
+          "alt": "IMG_3672.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1rNXAUFjZEJ7iWyk42pntDBTSxgmbSQoV=s800",
+          "alt": "IMG_3511.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1WoaDO4PxgrSpxlkl5QG_DzBt9zpS8Tv3=s800",
+          "alt": "IMG_2867.jpg",
+          "natural": [
+            534,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1UAh326ZPpv8FINy-w-vPKoRSRWQvBVgs=s800",
+          "alt": "IMG_2903.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1f5VCFTKJFmLtPJWebMQALbHE8MPM_CdR=s800",
+          "alt": "IMG_2913.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/173ZOadbEDhtHcHvMZV4sTY1DiiVrPZtq=s800",
+          "alt": "IMG_2998-2.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1pZb6Sk3UPc1Xs96b-TbgctaLwuW_RSAu=s800",
+          "alt": "IMG_3723.jpg",
+          "natural": [
+            534,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1qjQK6OhQdLL3R83X2haEf6mLVyeBT99h=s800",
+          "alt": "IMG_2873.jpg",
+          "natural": [
+            534,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1kch21R81fJN-d40zRYDTd7zG14d7_R1t=s800",
+          "alt": "IMG_2756.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1CIDVEWqR6KrLfkY3k3FlnlbKlGVV29il=s800",
+          "alt": "IMG_3030.jpg",
+          "natural": [
+            534,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1fvvPF4bKWpn6h3d0d9lgAOdcreMIyLsE=s800",
+          "alt": "IMG_2707.jpg",
+          "natural": [
+            800,
+            533
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1HBB1I4xsEWwhGhsmOGo6sQ-LDHzZGNgy=s800",
+          "alt": "IMG_3647.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1ilKVoq-7xzaAuWEUwO7-89-tTgtKA7t2=s800",
+          "alt": "IMG_2692.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1jwrsNIE2K-9aZhrSACZ_koFCrg625Ygl=s800",
+          "alt": "IMG_3046.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1OyYN0dfb7g2F_2ycl-GkQESSIH3qg6ZH=s800",
+          "alt": "IMG_2894.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1yiD2IFc7F6s2s4KhADk5yjzIADbccA7M=s800",
+          "alt": "IMG_2787.jpg",
+          "natural": [
+            800,
+            533
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/11ioDaG7uKGcQIYAdknB2mcWNWUsFJg0x=s800",
+          "alt": "IMG_2824.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1ZKvuj5KepWkgT2mgdZkuhAh75hX7vXe_=s800",
+          "alt": "IMG_2942.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1yfqWRivITkM0WOns7y1DWimnc2uwM7Bx=s800",
+          "alt": "IMG_3612.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1KIBs14-gAgvErtmVnw7qpqlQaPGWzClN=s800",
+          "alt": "IMG_2704.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1XnYhYJGSm37zv9xZmYyrtkBXyMLhEb0t=s800",
+          "alt": "IMG_2899.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1sUvpLnruM7uCnnn7t-37uCSCtQ1zZBc8=s800",
+          "alt": "IMG_2689.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1LpKqGgduwvMA5KMm4Kb5cNVPCNm4-Qnt=s800",
+          "alt": "IMG_2747.jpg",
+          "natural": [
+            800,
+            533
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1VW2JFkmfXzPFmx5HCdAJ4xjwNiB6Eyi0=s800",
+          "alt": "IMG_2905.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/17_IFVLhOJ1e6zzk-TkQj40VJnWKwVijv=s800",
+          "alt": "IMG_3005.jpg",
+          "natural": [
+            534,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1twXHbOKeebkwmJ91OEe_OAvWCmjgvJxA=s800",
+          "alt": "IMG_3697.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/10EE5zL8Affg8UnUfAaw3KOU3D8xttCGY=s800",
+          "alt": "IMG_2699.jpg",
+          "natural": [
+            533,
+            800
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1WCM3w0WU6brl1Rw1O6_MpGQd0dqLbEYw=s800",
+          "alt": "IMG_3520.jpg",
+          "natural": [
+            800,
+            533
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/12At8V_RtAYhXudbeZq64jw1z3FgPwIg8=s800",
+          "alt": "IMG_2775.jpg",
+          "natural": [
+            800,
+            534
+          ]
+        }
+      ],
+      "links": [],
+      "iframes": [],
+      "image_count": 32
+    }
+  },
+  {
+    "index": 3,
+    "card": {
+      "bg": "url(\"https://lifeforall-europe.org/wp-content/uploads/2026/04/buscadores_photo_banner.webp\")",
+      "aria": null,
+      "onclick": null,
+      "data": {
+        "id": "9924d95",
+        "element_type": "container",
+        "eType": "container",
+        "settings": "{\"background_background\":\"classic\",\"animation\":\"fadeIn\",\"_transform_scale_effect_hover\":{\"unit\":\"px\",\"size\":1.03,\"sizes\":[]},\"_transform_scale_effect_hover_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"_transform_scale_effect_hover_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}",
+        "folderid": "1Z1ZH9_rHF0IJnySePFsArnRNjLB0GfPg"
+      },
+      "html": "<a class=\"elementor-element elementor-element-9924d95 e-con-full event-btn e-transform e-flex e-con e-child animated fadeIn\" data-id=\"9924d95\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;_transform_scale_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+    },
+    "rendered": {
+      "exists": true,
+      "text": "LOOK ALL IN DRIVE\nImages",
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/d/1c_xdNmPi-vUZn63rmdn97oQZERX4Y75z=s800",
+          "alt": "_MG_1541.CR2",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/10JJ6KctNhbJuE4rASIOwTuXndzMtyH-s=s800",
+          "alt": "IMG_1233.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1Cvo2--WNfm4evCUoGj9dgaPNkZrw1wHx=s800",
+          "alt": "IMG_1228.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1nBjS5T7xKR6eLhy7LVSMVpNUhry_6lFB=s800",
+          "alt": "IMG_1232.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1F2uZrU3F07gUSl2eOkFLoq-fx4Vu3Xhx=s800",
+          "alt": "IMG_1225.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1vq3OMnkUMM0OC7R2EiHcgce5N0_eKQSe=s800",
+          "alt": "IMG_1226.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1IsH60ynDI3dWQdTc5y1AoTfzRbZQfeln=s800",
+          "alt": "IMG_1227.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1CrHFK0kZXwbgEey-Nn6A35GQMN6hPRC3=s800",
+          "alt": "IMG_1219.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1W8MOjtsGNAKA0OwDabex8SrefhH0mXkn=s800",
+          "alt": "IMG_1215.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1ASbgHTDf_kSsJOvrv-Zls8S5-H9NcaRv=s800",
+          "alt": "IMG_1206.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1XvllRbHur4JtgfhEZUzFdRPW_Cm97RYZ=s800",
+          "alt": "IMG_1182.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1FK6Lnvq_hCt39V7AxVq7PE12R1bAo-3c=s800",
+          "alt": "IMG_1174.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1Aw7UiukYwX2E-aJR-W9SCR9P4egqPJ_D=s800",
+          "alt": "IMG_1168.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1LIkFus7MN2uvPh_TjN9zRyNCmld-4pSr=s800",
+          "alt": "IMG_1164.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1GJOcgdgggCXOt7uLXWPaat_-bApbk16j=s800",
+          "alt": "IMG_1163.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1UhYyoDBKuwiMxePLt2znsdEG12uiJwbn=s800",
+          "alt": "IMG_1162.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1D0MXXL5vg9DSZ4fe4oZDNi8nDvM4zWrJ=s800",
+          "alt": "IMG_1159.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1OFy_luW0B_Bfmrryp5Yew6DTwCLHfmSB=s800",
+          "alt": "IMG_1156.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1XQxgxtD3KHqpqFEWqvqFPpwQbpVDebaL=s800",
+          "alt": "IMG_1154.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1-RyKEII7QKwL_zlnQlM8xNmxsZFBf3LG=s800",
+          "alt": "IMG_1152.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1nQABSG8oxG2Cj6nh0Pa1xfzu08bZd1pL=s800",
+          "alt": "IMG_1149.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1okONTpZrAVt4DbmFwrK4G9j3Dt-tHZZ9=s800",
+          "alt": "IMG_1147.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1ZMTHp79buDEOt8CJ4oaJHm-ufv31tKlo=s800",
+          "alt": "IMG_1142.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1NCft4hTzHUxzjv6MCwjBSu-aFv-jbKlI=s800",
+          "alt": "IMG_1141.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1pBLEbGpZ3_rAdrrAEFURh0jQbr9LrBBW=s800",
+          "alt": "IMG_1138.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1iI3wYtWA47fpuaypznPUrsBviTZ-pL0w=s800",
+          "alt": "IMG_1131.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1MuwFSON3CDhd266pnx3m1YlpPyCqrVSh=s800",
+          "alt": "IMG_1129.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1oiLilBABi_cX_Lwu27yKZRxt6lfZmvui=s800",
+          "alt": "IMG_1127.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1KRjIKZgQN1Zp4FFRMMhAn5EYTeUJiaaB=s800",
+          "alt": "IMG_1115.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1QwapOL2i8Y8DT0QbuIEYm61d8BlCzZn-=s800",
+          "alt": "IMG_1112.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1tmqGeKgKrvtVoT0BBxBn8bPgqy2EePl9=s800",
+          "alt": "IMG_1111.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/d/1HIObohR7qkV1IC9MgWp7UAyNlskewIUE=s800",
+          "alt": "IMG_1110.JPG",
+          "natural": [
+            800,
+            534
+          ]
+        }
+      ],
+      "links": [],
+      "iframes": [],
+      "image_count": 32
+    }
+  },
+  {
+    "index": 4,
+    "card": {
+      "bg": "url(\"https://lifeforall-europe.org/wp-content/uploads/2026/04/connected_women_2025_photo_banner.webp\")",
+      "aria": null,
+      "onclick": null,
+      "data": {
+        "id": "4cc362e",
+        "element_type": "container",
+        "eType": "container",
+        "settings": "{\"background_background\":\"classic\",\"animation\":\"fadeIn\",\"_transform_scale_effect_hover\":{\"unit\":\"px\",\"size\":1.03,\"sizes\":[]},\"_transform_scale_effect_hover_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"_transform_scale_effect_hover_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}",
+        "folderid": "18E1pG-xsPMV6YSC7fA7Tt5qsKBuG7FO9"
+      },
+      "html": "<a class=\"elementor-element elementor-element-4cc362e e-con-full event-btn e-transform e-flex e-con e-child animated fadeIn\" data-id=\"4cc362e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;_transform_scale_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+    },
+    "rendered": {
+      "exists": true,
+      "text": "LOOK ALL IN DRIVE\nAll\nImages",
+      "images": [],
+      "links": [],
+      "iframes": [],
+      "image_count": 0
+    }
+  },
+  {
+    "index": 5,
+    "card": {
+      "bg": "url(\"https://lifeforall-europe.org/wp-content/uploads/2026/04/conduzidos_photo_banner.webp\")",
+      "aria": null,
+      "onclick": null,
+      "data": {
+        "id": "97e5f3f",
+        "element_type": "container",
+        "eType": "container",
+        "settings": "{\"background_background\":\"classic\",\"animation\":\"fadeIn\",\"_transform_scale_effect_hover\":{\"unit\":\"px\",\"size\":1.03,\"sizes\":[]},\"_transform_scale_effect_hover_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"_transform_scale_effect_hover_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}",
+        "folderid": "1_sgI0VSZVnLO4qE9zAQ-WlkTWzEeCopy"
+      },
+      "html": "<a class=\"elementor-element elementor-element-97e5f3f e-con-full event-btn e-transform e-flex e-con e-child animated fadeIn\" data-id=\"97e5f3f\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;_transform_scale_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+    },
+    "rendered": {
+      "exists": true,
+      "text": "LOOK ALL IN DRIVE\nAll\nImages",
+      "images": [],
+      "links": [],
+      "iframes": [],
+      "image_count": 0
+    }
+  },
+  {
+    "index": 6,
+    "card": {
+      "bg": "url(\"https://lifeforall-europe.org/wp-content/uploads/2026/04/connected_women_2024_photo_banner.webp\")",
+      "aria": null,
+      "onclick": null,
+      "data": {
+        "id": "ea4367f",
+        "element_type": "container",
+        "eType": "container",
+        "settings": "{\"background_background\":\"classic\",\"animation\":\"fadeIn\",\"_transform_scale_effect_hover\":{\"unit\":\"px\",\"size\":1.03,\"sizes\":[]},\"_transform_scale_effect_hover_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"_transform_scale_effect_hover_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}",
+        "folderid": "1oEIdOaDjg7oe6ghc0izMHjS9sa3M1sto"
+      },
+      "html": "<a class=\"elementor-element elementor-element-ea4367f e-con-full event-btn e-transform e-flex e-con e-child animated fadeIn\" data-id=\"ea4367f\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;_transform_scale_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+    },
+    "rendered": {
+      "exists": true,
+      "text": "LOOK ALL IN DRIVE\nAll\nImages",
+      "images": [],
+      "links": [],
+      "iframes": [],
+      "image_count": 0
+    }
+  }
+]

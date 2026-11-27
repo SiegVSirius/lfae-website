@@ -1,0 +1,2851 @@
+{
+  "doc_headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "content-encoding": "br",
+    "content-security-policy": "upgrade-insecure-requests",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Fri, 27 Nov 2026 01:25:11 GMT",
+    "link": "<https://lifeforall-europe.org/wp-json/>; rel=\"https://api.w.org/\"\n<https://lifeforall-europe.org/wp-json/wp/v2/pages/5003>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"\n<https://lifeforall-europe.org/?p=5003>; rel=shortlink",
+    "panel": "hpanel",
+    "platform": "hostinger",
+    "server": "hcdn",
+    "vary": "Accept-Encoding",
+    "x-hcdn-cache-status": "DYNAMIC",
+    "x-hcdn-request-id": "3571c67d82f2c01aad67671b7d13881c-int-edge7",
+    "x-hcdn-upstream-rt": "0.548",
+    "x-powered-by": "PHP/8.2.36"
+  },
+  "generator": "WordPress 6.8.13",
+  "themes": [
+    [
+      "hello-elementor",
+      96
+    ]
+  ],
+  "plugins": [
+    [
+      "elementor",
+      424
+    ],
+    [
+      "elementor-pro",
+      254
+    ],
+    [
+      "translatepress-multilingual",
+      93
+    ]
+  ],
+  "third_party_hosts": [
+    [
+      "maps.googleapis.com",
+      40
+    ],
+    [
+      "",
+      24
+    ],
+    [
+      "www.google.com",
+      20
+    ],
+    [
+      "c.tile.openstreetmap.org",
+      8
+    ],
+    [
+      "a.tile.openstreetmap.org",
+      8
+    ],
+    [
+      "b.tile.openstreetmap.org",
+      8
+    ],
+    [
+      "fonts.gstatic.com",
+      6
+    ],
+    [
+      "unpkg.com",
+      6
+    ],
+    [
+      "raw.githubusercontent.com",
+      6
+    ],
+    [
+      "cdn.jsdelivr.net",
+      6
+    ],
+    [
+      "maps.gstatic.com",
+      4
+    ],
+    [
+      "fonts.googleapis.com",
+      4
+    ],
+    [
+      "places.googleapis.com",
+      4
+    ],
+    [
+      "maps.google.com",
+      2
+    ]
+  ],
+  "third_party_scripts": [
+    "cdn.jsdelivr.net",
+    "unpkg.com"
+  ],
+  "big_images_over_150kb": [
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/elder-comforts-crying-kid.webp",
+      349729
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/connected_women_2025_photo_banner.webp",
+      308263
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/connected_women_2024_photo_banner.webp",
+      307492
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe_above_drone_photo.jpg",
+      282214
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe_main_image.jpeg",
+      267099
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/brothers_jumping_and_praising_01.webp",
+      259028
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe-european_conference-01.png",
+      253453
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/brother_preaching_in_youth_conference_gradient_01-1536x953.png",
+      242016
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/05/Banner_CFE2026.png",
+      238208
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/buscadores_photo_banner.webp",
+      222557
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2025/04/Madrid-918x1024.webp",
+      194412
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe-european_conference-01-1024x854.png",
+      193784
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/conduzidos_photo_banner.webp",
+      185979
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/sisters_hugging_in_conference_gradient-1536x950.png",
+      184099
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/man-praying.jpg",
+      176134
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/04/churches_of_spain_gathered_01.webp",
+      163511
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2026/08/fellowship_in_valencia_event_banner_2026-1024x867.png",
+      156110
+    ],
+    [
+      "https://lifeforall-europe.org/wp-content/uploads/2025/04/Portugal-905x1024.webp",
+      154599
+    ]
+  ],
+  "perf": [
+    {
+      "page": "about-us",
+      "requests": 78,
+      "kb": 1951,
+      "by_type": {
+        "image": {
+          "n": 24,
+          "kb": 1563
+        },
+        "script": {
+          "n": 23,
+          "kb": 150
+        },
+        "font": {
+          "n": 5,
+          "kb": 102
+        },
+        "document": {
+          "n": 1,
+          "kb": 97
+        },
+        "stylesheet": {
+          "n": 25,
+          "kb": 38
+        }
+      },
+      "images": 31,
+      "images_no_alt": 13,
+      "images_lazy": 6,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/troops-and-captains-youth-reading-1024x840.png",
+          [
+            800,
+            656
+          ],
+          [
+            322,
+            495
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe-european_conference-01.png",
+          [
+            800,
+            667
+          ],
+          [
+            322,
+            495
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/sisters_hugging_in_conference-1024x533.jpg",
+          [
+            800,
+            416
+          ],
+          [
+            322,
+            495
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 31,
+      "render_blocking_css": 24,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.27
+    },
+    {
+      "page": "author--ivenyyqszj66",
+      "requests": 61,
+      "kb": 513,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 157
+        },
+        "script": {
+          "n": 23,
+          "kb": 150
+        },
+        "document": {
+          "n": 1,
+          "kb": 90
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 22,
+          "kb": 47
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 6,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.36
+    },
+    {
+      "page": "ceape",
+      "requests": 138,
+      "kb": 15201,
+      "by_type": {
+        "media": {
+          "n": 7,
+          "kb": 11776
+        },
+        "image": {
+          "n": 40,
+          "kb": 2173
+        },
+        "script": {
+          "n": 39,
+          "kb": 610
+        },
+        "font": {
+          "n": 9,
+          "kb": 477
+        },
+        "document": {
+          "n": 3,
+          "kb": 106
+        },
+        "stylesheet": {
+          "n": 31,
+          "kb": 50
+        },
+        "xhr": {
+          "n": 9,
+          "kb": 9
+        }
+      },
+      "images": 40,
+      "images_no_alt": 10,
+      "images_lazy": 15,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_receiving_word-1024x768.jpg",
+          [
+            800,
+            600
+          ],
+          [
+            368,
+            675
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_01-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_02-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_03-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_04-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_receiving_word-1024x768.jpg",
+          [
+            800,
+            600
+          ],
+          [
+            390,
+            315
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe_above_drone_photo-1024x576.jpg",
+          [
+            800,
+            450
+          ],
+          [
+            390,
+            315
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_transcritpion_image_01-1024x768.jpg",
+          [
+            800,
+            600
+          ],
+          [
+            390,
+            315
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ]
+      ],
+      "non_modern_formats": 34,
+      "render_blocking_css": 28,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [
+        {
+          "type": "warning",
+          "text": "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://lifeforall-europe.org') does not match the recipient window's origin ('https://www.google.com')."
+        }
+      ],
+      "load_event_s": 3.39
+    },
+    {
+      "page": "churches",
+      "requests": 79,
+      "kb": 751,
+      "by_type": {
+        "image": {
+          "n": 24,
+          "kb": 351
+        },
+        "script": {
+          "n": 24,
+          "kb": 192
+        },
+        "document": {
+          "n": 1,
+          "kb": 98
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 37
+        },
+        "fetch": {
+          "n": 3,
+          "kb": 3
+        },
+        "xhr": {
+          "n": 1,
+          "kb": 0
+        }
+      },
+      "images": 37,
+      "images_no_alt": 22,
+      "images_lazy": 0,
+      "images_no_srcset": 24,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 37,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 2.04
+    },
+    {
+      "page": "es",
+      "requests": 88,
+      "kb": 2033,
+      "by_type": {
+        "image": {
+          "n": 25,
+          "kb": 1619
+        },
+        "script": {
+          "n": 26,
+          "kb": 195
+        },
+        "document": {
+          "n": 1,
+          "kb": 100
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 30,
+          "kb": 47
+        },
+        "xhr": {
+          "n": 3,
+          "kb": 1
+        }
+      },
+      "images": 43,
+      "images_no_alt": 14,
+      "images_lazy": 18,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/lfae-shadows-logo.png",
+          [
+            959,
+            244
+          ],
+          [
+            426,
+            108
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/photo-gallery-home-button-1024x1024.png",
+          [
+            800,
+            800
+          ],
+          [
+            176,
+            176
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            304,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 39,
+      "render_blocking_css": 29,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "load_event_s": 1.79
+    },
+    {
+      "page": "es--about-us",
+      "requests": 81,
+      "kb": 1959,
+      "by_type": {
+        "image": {
+          "n": 24,
+          "kb": 1563
+        },
+        "script": {
+          "n": 24,
+          "kb": 156
+        },
+        "font": {
+          "n": 5,
+          "kb": 102
+        },
+        "document": {
+          "n": 1,
+          "kb": 98
+        },
+        "stylesheet": {
+          "n": 25,
+          "kb": 38
+        },
+        "xhr": {
+          "n": 2,
+          "kb": 1
+        }
+      },
+      "images": 31,
+      "images_no_alt": 13,
+      "images_lazy": 6,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/troops-and-captains-youth-reading-1024x840.png",
+          [
+            800,
+            656
+          ],
+          [
+            322,
+            495
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe-european_conference-01.png",
+          [
+            800,
+            667
+          ],
+          [
+            322,
+            495
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/sisters_hugging_in_conference-1024x533.jpg",
+          [
+            800,
+            416
+          ],
+          [
+            322,
+            495
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 31,
+      "render_blocking_css": 24,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.33
+    },
+    {
+      "page": "es--author--ivenyyqszj66",
+      "requests": 63,
+      "kb": 521,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 157
+        },
+        "script": {
+          "n": 24,
+          "kb": 156
+        },
+        "document": {
+          "n": 1,
+          "kb": 91
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 22,
+          "kb": 47
+        },
+        "xhr": {
+          "n": 1,
+          "kb": 0
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 6,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.35
+    },
+    {
+      "page": "es--ceape",
+      "requests": 143,
+      "kb": 15201,
+      "by_type": {
+        "media": {
+          "n": 7,
+          "kb": 11771
+        },
+        "image": {
+          "n": 40,
+          "kb": 2169
+        },
+        "script": {
+          "n": 40,
+          "kb": 616
+        },
+        "font": {
+          "n": 9,
+          "kb": 477
+        },
+        "document": {
+          "n": 3,
+          "kb": 107
+        },
+        "stylesheet": {
+          "n": 31,
+          "kb": 50
+        },
+        "xhr": {
+          "n": 13,
+          "kb": 11
+        }
+      },
+      "images": 40,
+      "images_no_alt": 10,
+      "images_lazy": 15,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_receiving_word-1024x768.jpg",
+          [
+            800,
+            600
+          ],
+          [
+            368,
+            675
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_01-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_02-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_03-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/accomodations_image_04-1024x683.webp",
+          [
+            800,
+            533
+          ],
+          [
+            244,
+            270
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_receiving_word-1024x768.jpg",
+          [
+            800,
+            600
+          ],
+          [
+            390,
+            315
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/coe_above_drone_photo-1024x576.jpg",
+          [
+            800,
+            450
+          ],
+          [
+            390,
+            315
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_transcritpion_image_01-1024x768.jpg",
+          [
+            800,
+            600
+          ],
+          [
+            390,
+            315
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ]
+      ],
+      "non_modern_formats": 34,
+      "render_blocking_css": 28,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [
+        {
+          "type": "warning",
+          "text": "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://lifeforall-europe.org') does not match the recipient window's origin ('https://www.google.com')."
+        }
+      ],
+      "load_event_s": 3.42
+    },
+    {
+      "page": "es--churches",
+      "requests": 84,
+      "kb": 758,
+      "by_type": {
+        "image": {
+          "n": 24,
+          "kb": 351
+        },
+        "script": {
+          "n": 25,
+          "kb": 198
+        },
+        "document": {
+          "n": 1,
+          "kb": 98
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 37
+        },
+        "fetch": {
+          "n": 3,
+          "kb": 3
+        },
+        "xhr": {
+          "n": 5,
+          "kb": 2
+        }
+      },
+      "images": 37,
+      "images_no_alt": 22,
+      "images_lazy": 0,
+      "images_no_srcset": 24,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 37,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 2.04
+    },
+    {
+      "page": "es--events",
+      "requests": 82,
+      "kb": 2087,
+      "by_type": {
+        "media": {
+          "n": 2,
+          "kb": 1192
+        },
+        "image": {
+          "n": 17,
+          "kb": 457
+        },
+        "script": {
+          "n": 26,
+          "kb": 195
+        },
+        "document": {
+          "n": 1,
+          "kb": 113
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 27,
+          "kb": 51
+        },
+        "xhr": {
+          "n": 5,
+          "kb": 2
+        }
+      },
+      "images": 51,
+      "images_no_alt": 14,
+      "images_lazy": 26,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 33,
+      "render_blocking_css": 26,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 2.27
+    },
+    {
+      "page": "es--frota-code",
+      "requests": 65,
+      "kb": 518,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 156
+        },
+        "script": {
+          "n": 24,
+          "kb": 156
+        },
+        "document": {
+          "n": 1,
+          "kb": 92
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 22,
+          "kb": 34
+        },
+        "xhr": {
+          "n": 2,
+          "kb": 1
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.42
+    },
+    {
+      "page": "es--offers",
+      "requests": 81,
+      "kb": 16120,
+      "by_type": {
+        "media": {
+          "n": 3,
+          "kb": 15388
+        },
+        "image": {
+          "n": 17,
+          "kb": 356
+        },
+        "script": {
+          "n": 25,
+          "kb": 164
+        },
+        "document": {
+          "n": 1,
+          "kb": 94
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 28,
+          "kb": 38
+        },
+        "xhr": {
+          "n": 3,
+          "kb": 1
+        }
+      },
+      "images": 29,
+      "images_no_alt": 14,
+      "images_lazy": 4,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/Stripe-Logo-1024x426.png",
+          [
+            800,
+            332
+          ],
+          [
+            238,
+            99
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/MBWay-Logo-1024x498.png",
+          [
+            800,
+            389
+          ],
+          [
+            204,
+            99
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/SEPA-Logo.png",
+          [
+            1065,
+            487
+          ],
+          [
+            216,
+            99
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 29,
+      "render_blocking_css": 27,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [
+        {
+          "type": "warning",
+          "text": "Mixed Content: The page at 'https://lifeforall-europe.org/es/offers/' was loaded over HTTPS, but requested an insecure video 'http://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=0,8'. This content should also be served over HTTPS."
+        },
+        {
+          "type": "warning",
+          "text": "Mixed Content: The page at 'https://lifeforall-europe.org/es/offers/' was loaded over HTTPS, but requested an insecure video 'http://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=0,8'. This content should also be served over HTTPS."
+        },
+        {
+          "type": "warning",
+          "text": "Mixed Content: The page at 'https://lifeforall-europe.org/es/offers/' was loaded over HTTPS, but requested an insecure video 'http://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=0,8'. This content should also be served over HTTPS."
+        }
+      ],
+      "load_event_s": 2.5
+    },
+    {
+      "page": "es--photo-gallery",
+      "requests": 74,
+      "kb": 1864,
+      "by_type": {
+        "image": {
+          "n": 18,
+          "kb": 1492
+        },
+        "script": {
+          "n": 25,
+          "kb": 158
+        },
+        "document": {
+          "n": 1,
+          "kb": 100
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 36
+        },
+        "xhr": {
+          "n": 3,
+          "kb": 1
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.95
+    },
+    {
+      "page": "es--privacy-policy",
+      "requests": 65,
+      "kb": 518,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 156
+        },
+        "script": {
+          "n": 24,
+          "kb": 156
+        },
+        "document": {
+          "n": 1,
+          "kb": 100
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 35
+        },
+        "xhr": {
+          "n": 2,
+          "kb": 1
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 22,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.43
+    },
+    {
+      "page": "es--resources",
+      "requests": 82,
+      "kb": 2304,
+      "by_type": {
+        "media": {
+          "n": 1,
+          "kb": 1266
+        },
+        "image": {
+          "n": 26,
+          "kb": 672
+        },
+        "script": {
+          "n": 24,
+          "kb": 156
+        },
+        "document": {
+          "n": 1,
+          "kb": 95
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 35
+        },
+        "xhr": {
+          "n": 3,
+          "kb": 1
+        }
+      },
+      "images": 39,
+      "images_no_alt": 21,
+      "images_lazy": 14,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/4-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/5-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/8-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/09/Banners-LFAE-WEB-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/7-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/6-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/9-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/10-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/11-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ]
+      ],
+      "non_modern_formats": 38,
+      "render_blocking_css": 22,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [
+        {
+          "type": "warning",
+          "text": "Mixed Content: The page at 'https://lifeforall-europe.org/es/resources/' was loaded over HTTPS, but requested an insecure video 'http://lifeforall-europe.org/wp-content/uploads/2025/05/Banner-Video-Resources.mp4#t=0,5'. This content should also be served over HTTPS."
+        },
+        {
+          "type": "warning",
+          "text": "Mixed Content: The page at 'https://lifeforall-europe.org/es/resources/' was loaded over HTTPS, but requested an insecure video 'http://lifeforall-europe.org/wp-content/uploads/2025/05/Banner-Video-Resources.mp4#t=0,5'. This content should also be served over HTTPS."
+        },
+        {
+          "type": "warning",
+          "text": "Mixed Content: The page at 'https://lifeforall-europe.org/es/resources/' was loaded over HTTPS, but requested an insecure video 'http://lifeforall-europe.org/wp-content/uploads/2025/05/Banner-Video-Resources.mp4#t=0,5'. This content should also be served over HTTPS."
+        }
+      ],
+      "load_event_s": 1.54
+    },
+    {
+      "page": "es--terms-of-service",
+      "requests": 65,
+      "kb": 516,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 156
+        },
+        "script": {
+          "n": 24,
+          "kb": 156
+        },
+        "document": {
+          "n": 1,
+          "kb": 98
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 35
+        },
+        "xhr": {
+          "n": 2,
+          "kb": 1
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 22,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.31
+    },
+    {
+      "page": "events",
+      "requests": 76,
+      "kb": 2078,
+      "by_type": {
+        "media": {
+          "n": 2,
+          "kb": 1192
+        },
+        "image": {
+          "n": 17,
+          "kb": 457
+        },
+        "script": {
+          "n": 25,
+          "kb": 189
+        },
+        "document": {
+          "n": 1,
+          "kb": 112
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 27,
+          "kb": 51
+        }
+      },
+      "images": 51,
+      "images_no_alt": 14,
+      "images_lazy": 26,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 33,
+      "render_blocking_css": 26,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.46
+    },
+    {
+      "page": "frota-code",
+      "requests": 62,
+      "kb": 510,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 156
+        },
+        "script": {
+          "n": 23,
+          "kb": 150
+        },
+        "document": {
+          "n": 1,
+          "kb": 91
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 22,
+          "kb": 34
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.33
+    },
+    {
+      "page": "home",
+      "requests": 84,
+      "kb": 2018,
+      "by_type": {
+        "image": {
+          "n": 25,
+          "kb": 1612
+        },
+        "script": {
+          "n": 25,
+          "kb": 189
+        },
+        "document": {
+          "n": 1,
+          "kb": 99
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 30,
+          "kb": 47
+        }
+      },
+      "images": 43,
+      "images_no_alt": 14,
+      "images_lazy": 18,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/lfae-shadows-logo.png",
+          [
+            959,
+            244
+          ],
+          [
+            426,
+            108
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2026/04/photo-gallery-home-button-1024x1024.png",
+          [
+            800,
+            800
+          ],
+          [
+            176,
+            176
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            304,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 39,
+      "render_blocking_css": 29,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "load_event_s": 1.77
+    },
+    {
+      "page": "offers",
+      "requests": 79,
+      "kb": 15782,
+      "by_type": {
+        "media": {
+          "n": 5,
+          "kb": 15059
+        },
+        "image": {
+          "n": 17,
+          "kb": 356
+        },
+        "script": {
+          "n": 24,
+          "kb": 158
+        },
+        "document": {
+          "n": 1,
+          "kb": 93
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 28,
+          "kb": 38
+        }
+      },
+      "images": 29,
+      "images_no_alt": 14,
+      "images_lazy": 4,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/Stripe-Logo-1024x426.png",
+          [
+            800,
+            332
+          ],
+          [
+            238,
+            99
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/MBWay-Logo-1024x498.png",
+          [
+            800,
+            389
+          ],
+          [
+            204,
+            99
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/SEPA-Logo.png",
+          [
+            1065,
+            487
+          ],
+          [
+            216,
+            99
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 29,
+      "render_blocking_css": 27,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 2.26
+    },
+    {
+      "page": "photo-gallery",
+      "requests": 71,
+      "kb": 1857,
+      "by_type": {
+        "image": {
+          "n": 18,
+          "kb": 1492
+        },
+        "script": {
+          "n": 24,
+          "kb": 152
+        },
+        "document": {
+          "n": 1,
+          "kb": 100
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 36
+        },
+        "xhr": {
+          "n": 1,
+          "kb": 0
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 21,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.59
+    },
+    {
+      "page": "privacy-policy",
+      "requests": 62,
+      "kb": 510,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 156
+        },
+        "script": {
+          "n": 23,
+          "kb": 150
+        },
+        "document": {
+          "n": 1,
+          "kb": 99
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 35
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 22,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.23
+    },
+    {
+      "page": "resources",
+      "requests": 78,
+      "kb": 2296,
+      "by_type": {
+        "media": {
+          "n": 1,
+          "kb": 1267
+        },
+        "image": {
+          "n": 26,
+          "kb": 672
+        },
+        "script": {
+          "n": 23,
+          "kb": 150
+        },
+        "document": {
+          "n": 1,
+          "kb": 94
+        },
+        "font": {
+          "n": 4,
+          "kb": 78
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 35
+        }
+      },
+      "images": 39,
+      "images_no_alt": 21,
+      "images_lazy": 14,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/4-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/5-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/8-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/09/Banners-LFAE-WEB-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/7-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/6-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/9-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/10-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/05/11-1024x576.png",
+          [
+            800,
+            450
+          ],
+          [
+            183,
+            103
+          ]
+        ]
+      ],
+      "non_modern_formats": 38,
+      "render_blocking_css": 22,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.51
+    },
+    {
+      "page": "terms-of-service",
+      "requests": 62,
+      "kb": 508,
+      "by_type": {
+        "image": {
+          "n": 12,
+          "kb": 156
+        },
+        "script": {
+          "n": 23,
+          "kb": 150
+        },
+        "document": {
+          "n": 1,
+          "kb": 97
+        },
+        "font": {
+          "n": 3,
+          "kb": 69
+        },
+        "stylesheet": {
+          "n": 23,
+          "kb": 35
+        }
+      },
+      "images": 25,
+      "images_no_alt": 10,
+      "images_lazy": 0,
+      "images_no_srcset": 12,
+      "oversized_images": [
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+          [
+            953,
+            240
+          ],
+          [
+            241,
+            61
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+          [
+            1439,
+            1439
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        [
+          "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+          [
+            850,
+            268
+          ],
+          [
+            137,
+            48
+          ]
+        ]
+      ],
+      "non_modern_formats": 25,
+      "render_blocking_css": 22,
+      "render_blocking_js": 3,
+      "blocking_js": [
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8"
+      ],
+      "console_errors": [],
+      "load_event_s": 1.37
+    }
+  ]
+}

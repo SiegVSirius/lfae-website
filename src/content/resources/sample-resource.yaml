@@ -1,0 +1,11 @@
+# SAMPLE ENTRY (Phase 1) — not real content. The 14 real Drive folders are added in Phase 2.
+sample: true
+order: 1
+title:
+  pt: '[Exemplo] Hinos e letras'
+  es: '[Ejemplo] Himnos y letras'
+category: music
+url: 'https://example.org/recurso-exemplo'
+description:
+  pt: 'Recurso de exemplo.'
+  es: 'Recurso de ejemplo.'

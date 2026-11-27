@@ -1,0 +1,66 @@
+{
+  "toggle_html": "<div class=\"elementor-element elementor-element-bba482a elementor-hidden-desktop e-transform elementor-view-default elementor-widget elementor-widget-icon\" data-id=\"bba482a\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:0,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:3,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&qu",
+  "toggle_is_button_or_link": true,
+  "toggle_aria_label": null,
+  "after_click_visible_links": [
+    {
+      "text": "",
+      "href": "https://lifeforall-europe.org/"
+    },
+    {
+      "text": "",
+      "href": "https://lifeforall-europe.org/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE1NzgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+    },
+    {
+      "text": "",
+      "href": "https://lifeforall-europe.org/"
+    },
+    {
+      "text": "Close",
+      "href": "https://lifeforall-europe.org/#"
+    },
+    {
+      "text": "",
+      "href": "https://lifeforall-europe.org/"
+    },
+    {
+      "text": "Events",
+      "href": "https://lifeforall-europe.org/events/"
+    },
+    {
+      "text": "Immersion",
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/"
+    },
+    {
+      "text": "Churches",
+      "href": "https://lifeforall-europe.org/churches"
+    },
+    {
+      "text": "CEAPE",
+      "href": "https://lifeforall-europe.org/ceape"
+    },
+    {
+      "text": "About us",
+      "href": "https://lifeforall-europe.org/about-us/"
+    },
+    {
+      "text": "Resources",
+      "href": "https://lifeforall-europe.org/resources/"
+    },
+    {
+      "text": "Photo Gallery",
+      "href": "https://lifeforall-europe.org/photo-gallery"
+    },
+    {
+      "text": "Offers",
+      "href": "https://lifeforall-europe.org/offers/"
+    }
+  ],
+  "popup": {
+    "cls": "dialog-widget dialog-lightbox-widget dialog-type-buttons dialog-type-lightbox elementor-popup-modal",
+    "role": "document",
+    "aria_modal": "true",
+    "visible": true
+  },
+  "closes_on_escape": true
+}

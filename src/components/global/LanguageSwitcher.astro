@@ -1,0 +1,132 @@
+---
+/**
+ * Language switcher: links to the SAME page in each locale (route map). If the page isn't
+ * translated, links to that locale's home and says so (visible text + accessible name).
+ * Text labels only, no flags. `compact` shows language codes (header); `full` shows names.
+ */
+import type { Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { localeMeta } from '@/i18n/config';
+import { switcherLinks, useTranslations } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  routeRef: RouteRef;
+  variant?: 'compact' | 'full';
+  /** Landmark name; must differ between switchers on the same page (axe landmark-unique). */
+  placement?: 'header' | 'menu' | 'footer';
+  class?: string;
+}
+const { locale, routeRef, variant = 'full', placement = 'header', class: className } = Astro.props;
+const t = useTranslations(locale);
+const links = switcherLinks(routeRef, locale);
+---
+
+<nav
+  class:list={['lang', `lang--${variant}`, className]}
+  aria-label={placement === 'footer' ? t('lang.labelFooter') : t('lang.label')}
+>
+  <ul class="lang__list">
+    {links.map((link) => {
+      const code = link.locale.toUpperCase();
+      const name = link.label;
+      if (link.current) {
+        return (
+          <li>
+            <span class="lang__current" aria-current="true">
+              {variant === 'compact' ? (
+                <>
+                  <span aria-hidden="true">{code}</span>
+                  <span class="sr-only" lang={localeMeta[link.locale].htmlLang}>
+                    {name}
+                  </span>
+                  <span class="sr-only">({t('lang.current')})</span>
+                </>
+              ) : (
+                <span lang={localeMeta[link.locale].htmlLang}>{name}</span>
+              )}
+            </span>
+          </li>
+        );
+      }
+      // Compact variant: visible code + explicit accessible name that starts with the code
+      // (WCAG 2.5.3 label in name). Full variant: visible text is the accessible name.
+      const compactLabel = `${code} — ${
+        link.fallback
+          ? t('lang.notTranslated', { language: name })
+          : t('lang.switchTo', { language: name })
+      }`;
+      return (
+        <li>
+          <a
+            class="lang__link"
+            href={link.href}
+            hreflang={localeMeta[link.locale].hreflang}
+            aria-label={variant === 'compact' ? compactLabel : undefined}
+            title={link.fallback ? t('lang.notTranslated', { language: name }) : undefined}
+            data-lang-link={link.locale}
+            data-fallback={link.fallback ? 'true' : undefined}
+          >
+            <span lang={localeMeta[link.locale].htmlLang}>
+              {variant === 'compact' ? code : name}
+            </span>
+            {link.fallback && (
+              <span class="lang__note">
+                {variant === 'compact' ? t('lang.fallbackHint') : t('lang.notTranslatedShort')}
+              </span>
+            )}
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</nav>
+
+<style>
+  .lang__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .lang--full .lang__list {
+    gap: var(--space-2) var(--space-4);
+  }
+  .lang__link,
+  .lang__current {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: var(--size-target);
+    min-width: var(--size-target);
+    padding-inline: var(--space-2);
+    font-family: var(--font-display);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+  }
+  .lang--compact .lang__link,
+  .lang--compact .lang__current {
+    align-items: center;
+  }
+  .lang__current {
+    border-bottom: var(--border-thick) solid var(--color-accent);
+  }
+  .lang__link {
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+  }
+  .lang__link:hover {
+    text-decoration: underline;
+  }
+  .lang__note {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-regular);
+  }
+  .lang--compact .lang__note {
+    font-size: var(--text-sm);
+  }
+</style>

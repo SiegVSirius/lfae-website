@@ -1,0 +1,56 @@
+---
+/** Contact placeholder: general email now; the form arrives in Phase 4 (DECISIONS §3). */
+import PageHeader from '@/components/sections/PageHeader.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+import { site } from '@/lib/site';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={{ key: 'contact' }}
+  title={t('page.contact.title')}
+  description={t('page.contact.description')}
+>
+  <PageHeader
+    locale={locale}
+    title={t('page.contact.title')}
+    intro={t('page.contact.intro')}
+    placeholder
+  />
+  <div class="container section">
+    <h2 class="contact__label">{t('page.contact.emailLabel')}</h2>
+    <p>
+      <a class="contact__email" href={`mailto:${site.email}`}>
+        {site.email}
+      </a>
+    </p>
+    <p class="contact__pending">{t('page.contact.formPending')}</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+  .contact__label {
+    margin-top: 0;
+    font-size: var(--text-xl);
+  }
+  .contact__email {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--size-target);
+    font-size: var(--text-lg);
+  }
+  .contact__pending {
+    color: var(--color-text-muted);
+  }
+</style>

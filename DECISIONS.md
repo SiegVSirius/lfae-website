@@ -1,0 +1,217 @@
+# DECISIONS — Life for All Europe rebuild
+
+_Last updated: 2026-11-27. These decisions override `docs/audit/REBUILD-BRIEF.md` wherever they differ. Items marked **(derived)** follow from an answer below but were not stated explicitly. Confirm or correct them before the phase that uses them._
+
+---
+
+## 1. Editors and CMS
+
+**Decision:** The site is edited by the project owner and church volunteers, some with no technical knowledge. Ease of use and low maintenance are requirements, not nice-to-haves.
+
+**Consequences:**
+- **(derived)** CMS: **Sanity, free plan**. Volunteers edit through a form-based Studio, sign in with Google/email, and need no GitHub account. Git-based CMSs (Decap, Pages CMS) are ruled out because they require GitHub accounts and are harder to use for non-technical editors.
+- Phase 1 builds content collections with schemas shaped like the future Sanity models (Event, Church, Program, Resource, Page). The Sanity loader replaces them in a later phase without template rewrites.
+- Content models must stay simple: few required fields, clear labels and help text in Portuguese, image upload with automatic cropping, no free-form layout building.
+- An editor guide (in Portuguese) covering "add an event" and "edit a page" is part of the launch deliverables.
+
+## 2. Languages
+
+**Decision:** Launch with **Portuguese (default)** and **Spanish**.
+
+**Consequences:**
+- PT lives at the root (`/`), ES under `/es/`, both with localized slugs (see brief §4 for slug names).
+- **English is not a launch language.** **(derived)** The current English URLs at the root redirect (301) to their Portuguese equivalents (see §11).
+- `hreflang`: `pt`, `es`, `x-default` → PT. Sitemaps per locale.
+- Portuguese content doesn't exist yet. It will be drafted from the existing EN/ES content and **must be reviewed by a native Portuguese speaker** before launch. The ES content will be corrected (untranslated titles, slugs, alt texts).
+- The language switcher shows two options: PT and ES (text labels, no flags).
+- German and English can be added later; the i18n setup must allow adding a locale without restructuring.
+
+## 3. Budget
+
+**Decision:** **Free tiers only.**
+
+**Consequences (derived):**
+- Hosting: Cloudflare Pages (free).
+- CMS: Sanity (free plan).
+- Analytics: **Cloudflare Web Analytics** (free, cookieless, no banner needed), on the same platform as hosting.
+- Contact form: a free-tier form service or Cloudflare Pages Function. The exact choice will be made in Phase 4, with its monthly submission limits documented here. The general email address remains visible as a fallback.
+- **Fonts: free, open-source fonts only, self-hosted as WOFF2.** Proposed: Inter or Manrope for body/UI, Archivo (expanded widths) for display titles. Helixa, Portico and Zuumerough are **not** used unless valid webfont licenses already exist (see Open questions).
+- Maps: build-time static map images plus "Open in Google Maps / Apple Maps" links. No paid map API.
+- Video: YouTube with a click-to-load facade, or compressed self-hosted files within the free hosting limits.
+
+## 4. Event registrations
+
+**Decision:** **TBD** whether to keep Google Forms.
+
+**Consequences:**
+- The Event model has a generic **registration URL** field plus a registration status (Open / Coming soon / Closed). This works with Google Forms or any future tool, so the build isn't blocked by this decision.
+
+## 5. Events content
+
+**Decision:** **Remove all past events.** Only the framework for creating future events is needed.
+
+**Consequences:**
+- No old events are migrated. No past-events archive at launch.
+- The Events page needs a friendly **empty state** ("No upcoming events right now. Follow us on Instagram/YouTube for news"), since it may launch with zero events.
+- Events disappear from the upcoming list automatically after their end date.
+- The Home page's "Next events" section hides itself when there are no upcoming events.
+
+## 6. Frota CODE
+
+**Decision:** **Remove.** `/frota-code/` and `/es/frota-code/` return **410 Gone**. Also remove the link from the footer and menus.
+
+## 7. Programs
+
+**Decision:**
+- **Immersion:** hosted on this site, content developed in the future.
+- **Youth (Troops and Captains), Connected Woman, Teenage House:** skipped. No pages at launch.
+
+**Consequences:**
+- The Programs section launches with **CEAPE** and **Immersion** only. The navigation shows only these two.
+- **(derived)** Immersion launches as a short page (intro paragraph plus a link to the external program) until its full content is written. The Program template supports the full version later.
+- The Program model and template stay generic, so the skipped programs can be added later without code changes.
+
+## 8. Photos and photo albums
+
+**Decision:** Photo consent for public albums isn't confirmed → **remove photo albums.** Curated selection: **skipped**.
+
+**Consequences:**
+- **No Photos section** at launch: no `/fotos/` page, no albums, no lightbox, no nav item.
+- `/photo-gallery/` and `/es/photo-gallery/` redirect (301) to the home page of their locale.
+- The Album content model is not built for launch.
+- **(derived)** Other photos with identifiable people (hero images, CEAPE, events) need a check — see Open questions.
+
+## 9. Leadership, legal details and contacts
+
+**Decision:**
+- Naming leaders and showing ACIP's legal details is **approved**.
+- Legal details: use them **as currently published** on the site (Privacy Policy / Terms: ACIP as controller).
+- Per-church contacts: **later.**
+
+**Consequences:**
+- The Give and Contact pages show ACIP's legal details as they appear on the current site. If a registration number/NIF isn't on the current site, it is not added.
+- Church detail pages launch with address, service times and directions, but no contact person. The contact field exists in the model but stays empty. Contact goes through the general address `staff@lifeforall-europe.org` and the contact form.
+- The CEAPE contacts (as listed in the brief §9) remain, since they are already published.
+
+## 10. Brand assets
+
+**Decision:** Vector logos and brand guidelines are in this Google Drive folder:
+https://drive.google.com/drive/folders/1E2I1fPR-WBTSUm0a9Xe3I-4Fc6-w0Ois?usp=drive_link
+
+**Consequences:**
+- Claude Code cannot access this folder directly. **Action for the owner:** download the logo files and brand guidelines and place them in `brand/` in the repository before Phase 1 asset work starts.
+- If the guidelines conflict with the tokens in brief §6, the guidelines win. Record any change here.
+
+## 11. URL migration (replaces brief §8 table)
+
+Because PT is now the default at the root and EN is dropped, old English URLs redirect to the Portuguese pages. Redirect both trailing-slash and non-trailing-slash forms.
+
+| Old URL | New URL | Code |
+|---|---|---|
+| `/` | `/` (PT home) | — |
+| `/about-us/` | `/sobre-nos/` | 301 |
+| `/events/` | `/eventos/` | 301 |
+| `/churches/` | `/igrejas/` | 301 |
+| `/ceape/` | `/programas/ceape/` | 301 |
+| `/offers/` | `/doar/` | 301 |
+| `/resources/` | `/recursos/` | 301 |
+| `/photo-gallery/` | `/` | 301 |
+| `/privacy-policy/` | `/politica-de-privacidade/` | 301 |
+| `/terms-of-service/` | `/termos-de-servico/` | 301 |
+| `/frota-code/` | — | 410 |
+| `/author/ivenyyqszj66/` | — | 410 |
+| `/es/` | `/es/` | — |
+| `/es/about-us/` | `/es/sobre-nosotros/` | 301 |
+| `/es/events/` | `/es/eventos/` | 301 |
+| `/es/churches/` | `/es/iglesias/` | 301 |
+| `/es/ceape/` | `/es/programas/ceape/` | 301 |
+| `/es/offers/` | `/es/donar/` | 301 |
+| `/es/resources/` | `/es/recursos/` | 301 |
+| `/es/photo-gallery/` | `/es/` | 301 |
+| `/es/privacy-policy/` | `/es/politica-de-privacidad/` | 301 |
+| `/es/terms-of-service/` | `/es/terminos-de-servicio/` | 301 |
+| `/es/frota-code/` | — | 410 |
+| `/es/author/ivenyyqszj66/` | — | 410 |
+| `/pt/*` | matching page at root | 301 |
+| Old sitemaps, feeds, `wp-content/uploads/*` | as in brief §8 | as in brief §8 |
+
+## 12. Resources and Google Drive
+
+**Decision:** Add all Drive folder links **as they are**. The owner will review sharing permissions after the build.
+
+**Consequences:**
+- The Resources page links to all 14 Drive folders listed in the brief (§9).
+- **Launch blocker:** Drive permissions must be reviewed before go-live (especially "Investors" and "Holyrics files"). This item is on the launch checklist.
+
+## 13. Accounts, hosting and domain
+
+**Decision:**
+- GitHub and Cloudflare: the owner connects them when Claude Code asks.
+- Domain registrar, DNS and current hosting are all on **Hostinger**. The owner has access; ask when needed.
+
+**Consequences:**
+- Claude Code never handles passwords. When an account step is needed, it stops and tells the owner exactly what to do.
+- **Before any DNS change:** list every current DNS record on Hostinger, especially email records (MX, SPF, DKIM, DMARC), and check whether `staff@lifeforall-europe.org` is hosted there. Email must keep working throughout the migration.
+- Keep the Hostinger hosting plan active for a few weeks after launch. Cancel the hosting only if email doesn't depend on it.
+
+## 14. Brand guidelines override brief §6 (added 2026-11-27, before Phase 1)
+
+Source: `brand/LFAE-Guia-de-Marca.pdf` (v1.0, Nov 2026) and `brand/README.txt`. Per §10, the guidelines win over brief §6. Changes:
+
+| Topic | Brief §6 / Phase 1 request | Brand guidelines (adopted) |
+|---|---|---|
+| **Fonts** | Inter or Manrope (body/UI) + Archivo expanded (display) | **Outfit** (titles, wordmark, labels: 700 / 600 / 500) · **Source Sans 3** (body: 400, 600, true italic; min 16px on screen) · **Caveat Brush** (accent only: max one short phrase (≤4 words) per page, large, Gold or White on Navy; never body text). All SIL OFL, free; self-hosted WOFF2 subset Latin + Latin-Ext, so §3 (free fonts only) is still met. **Inter/Manrope/Archivo are not used.** |
+| Navy | `#153240` | `#153240` (unchanged) |
+| Deep navy | `#0D242E` | **Navy Deep `#0C1F28`** |
+| Mid navy | `#1F4A5E` (navy-600) | **Navy 700 `#1D4152`** (also the watermark crown colour) |
+| Accent | Gold `#C8A24A` (provisional) | **Gold `#E0A93B`** (≤10% of any composition) · **Gold Deep `#8C6418`** for any gold-coloured text/lines on white. **Never Gold text on White** (2.1:1). |
+| Neutrals | Ink 900/700/500, line, surface (non-brand greys) | **Slate `#4E6B78`** (secondary text, 5.7:1 on white; also form-control borders) · **Haze `#9DB3BD`** (text on navy 6.2:1; decorative borders only on light) · **Mist `#E9EFF1`** (light section background) · **White `#FFFFFF`**. Body text on light = **Navy** (13.4:1). Non-brand greys dropped. |
+| Link colour | `#1F5F7A` | **Navy 700 `#1D4152`, underlined** on light; **White/Haze, underlined** on navy |
+| Paper `#FCFCFC` | text on dark | **White `#FFFFFF`** |
+| Radius | 10px signature | **12px for cards and buttons**; square corners for full-width banners |
+| Headings | uppercase allowed for eyebrows | **Sentence case only** ("Títulos só com maiúscula inicial"). The only spaced capitals are the region label: Outfit Medium 14px, letter-spacing 0.24em ("EUROPE"). |
+| Alignment | not specified | **Left-aligned** text; centre only short stacked compositions |
+| Graphic device | none | **Watermark crown**: one very large Navy 700 crown on Navy, bleeding off one edge, behind content, never behind the logo; one per view |
+| Photos | documentary | Real people, natural light, **darkened with Navy** where text sits on top (people-in-photos consent still open, Q4) |
+| Logo | PNG (old site) | **SVG from `brand/Logos`**: `lfae-horizontal-reversed.svg` on navy header/footer (gold "EUROPE"), `lfae-horizontal-navy.svg` on light. Min width 120px (horizontal), 80px (stacked); below 32px use the favicon. Clear space = cap height of "LIFE FOR ALL". Never recolour, rebuild or add effects. |
+| Favicon / icons | to be produced | Provided: `brand/Icons/favicon.svg`, `favicon.ico`, `favicon-512.png`, `app-icon.svg` (white crown on rounded navy). PNG sizes and `apple-touch-icon` (180px) are exported from these SVGs at build-tooling time. |
+
+**Functional colours** (error/success for forms) are not in the palette. **(derived)** Not needed in Phase 1; when forms arrive (Phase 4), propose them here before use.
+
+## 15. Phase 1 implementation decisions (added 2026-11-27) — Proposed
+
+Made while building Phase 1; confirm or correct.
+
+1. **Routing:** Astro's built-in i18n routing is not used (it can't localize slugs). One route map (`src/i18n/routes.ts`) + one catch-all route generates every page. Adding EN/DE = config + strings + slugs + content (see README).
+2. **Untranslated content:** an entry without a slug in a locale has no page in that locale and is **not listed** there (e.g. a PT-only event doesn't appear on `/es/eventos/`). The switcher on its PT page links to `/es/` and says the page isn't translated.
+3. **Past events disappear entirely**, including their detail pages (§5: no archive). This needs a **daily rebuild** once real events exist: free option = Cloudflare Pages deploy hook called by a scheduled GitHub Action (or Cloudflare Cron Trigger). To set up before launch.
+4. **Samples:** placeholder entries carry `sample: true`; `HIDE_SAMPLES=true` at build time hides them. Phase 1 has one sample per collection, plus **two** program placeholders (CEAPE and Immersion) because the navigation must show both (§7).
+5. **410 Gone:** Cloudflare `_redirects` can only do 301/302/303/307/308. The 301s from §11 are in `public/_redirects`; the 410s (`/frota-code/`, author archive, old `sitemap-N.xml`) need a small Pages Function (free tier: 100k requests/day) — pre-launch task.
+6. **Linting:** `eslint-plugin-jsx-a11y` is **not** used: it doesn't support ESLint 10, which `eslint-plugin-astro` requires. Accessibility is enforced by axe tests (zero violations on every route, both locales) plus Lighthouse accessibility = 100.
+7. **CI:** GitHub Actions (free minutes) runs lint, type check, build, Playwright/axe and Lighthouse CI on every push/PR.
+8. **Header on small screens:** logo at 148px wide below 480px (brand minimum 120px); below 380px the menu button shows the icon only (its accessible name "Menu" is kept).
+9. **Language switcher labels:** header shows codes (PT/ES) with full accessible names ("ES — Ver esta página em Español"); mobile menu and footer show full names ("Português", "Español"). No flags.
+10. **Home hero without photo** until the people-in-photos question (Open question 4) is answered.
+11. **Watermark crown** colour: the guide specifies Navy 700; generated from the official crown master by changing only the fill (`scripts/build-assets.mjs`).
+
+---
+
+## Launch scope summary
+
+**In:** Home · About (+ What we believe) · Churches (directory + 5 detail pages, no contact persons) · Events (framework, empty state, no past events) · Programs (CEAPE, Immersion short page) · Resources (Drive links) · Give · Contact (form + general email) · Privacy Policy · Terms · 404. All in PT and ES.
+
+**Out (for now):** English, German, photo albums, Youth / Connected Woman / Teenage House pages, past-events archive, per-church contacts, search, members area.
+
+---
+
+## Open questions (still to answer)
+
+1. ~~**Fonts:** Are there existing webfont licenses for Helixa or Portico?~~ **Resolved by §14:** the brand kit specifies Outfit, Source Sans 3 and Caveat Brush (all OFL).
+2. **English:** Is dropping English at launch intended (old EN URLs → PT)? Does any audience (international visitors, partner organizations) still need EN soon?
+3. **Google Forms:** keep for registrations, or replace? Not blocking (see §4).
+4. **People in photos:** Can photos of identifiable people, including minors, be used in hero images and on the CEAPE page? Or should launch use photos of places, buildings and crowds from a distance only?
+5. **Portuguese review:** Who will review the PT translation, and the ES corrections?
+6. **Immersion:** Who will write the full content, and when?
+7. **Old media links:** Are old `wp-content/uploads` image/video URLs used in social posts, QR codes or printed materials?
+8. **Privacy Policy:** Who at ACIP approves the updated policy (new processors: Cloudflare, Sanity, form service)?
+9. **Recurring giving and donation receipts:** later, or not at all?

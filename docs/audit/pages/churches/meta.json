@@ -1,0 +1,1202 @@
+{
+  "url": "https://lifeforall-europe.org/churches/",
+  "title": "Churches – Life for All Europe",
+  "lang": "en-GB",
+  "meta_description": null,
+  "robots": "max-image-preview:large",
+  "canonical": "https://lifeforall-europe.org/churches/",
+  "generator": "WordPress 6.8.13",
+  "viewport": "width=device-width, initial-scale=1",
+  "theme_color": null,
+  "favicon": [
+    "https://lifeforall-europe.org/wp-content/uploads/2025/07/LFAE-site-icon-150x150.png",
+    "https://lifeforall-europe.org/wp-content/uploads/2025/07/LFAE-site-icon-300x300.png"
+  ],
+  "hreflang": [
+    {
+      "lang": "en-GB",
+      "href": "https://lifeforall-europe.org/churches/"
+    },
+    {
+      "lang": "es-ES",
+      "href": "https://lifeforall-europe.org/es/churches/"
+    },
+    {
+      "lang": "en",
+      "href": "https://lifeforall-europe.org/churches/"
+    },
+    {
+      "lang": "es",
+      "href": "https://lifeforall-europe.org/es/churches/"
+    }
+  ],
+  "og": {},
+  "twitter": {},
+  "jsonld": [],
+  "body_classes": "wp-singular page-template-default page page-id-8241 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor translatepress-en_GB manage-default theme-default elementor-default elementor-kit-5 elementor-page elementor-page-8241 e--ua-blink e--ua-webkit",
+  "outline": [
+    {
+      "level": 2,
+      "text": "Church in Madrid",
+      "visible": true,
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Church in Lisbon",
+      "visible": true,
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Church in Porto",
+      "visible": true,
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Centro de Obra | Life for All Europe",
+      "visible": true,
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Church in Kleinglattbach",
+      "visible": true,
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "LINKS &",
+      "visible": true,
+      "region": "footer"
+    },
+    {
+      "level": 2,
+      "text": "Categories",
+      "visible": true,
+      "region": "footer"
+    },
+    {
+      "level": 2,
+      "text": "INFORMATION",
+      "visible": true,
+      "region": "footer"
+    },
+    {
+      "level": 2,
+      "text": "of the Ministry",
+      "visible": true,
+      "region": "footer"
+    },
+    {
+      "level": 2,
+      "text": "SOCIAL MEDIA",
+      "visible": true,
+      "region": "footer"
+    },
+    {
+      "level": 2,
+      "text": "Follow us :)",
+      "visible": true,
+      "region": "footer"
+    }
+  ],
+  "h1_count": 0,
+  "word_count_main": 97,
+  "word_count_total": 136,
+  "ctas": [
+    {
+      "text": "Open More",
+      "href": null,
+      "region": "header"
+    },
+    {
+      "text": "Donate",
+      "href": "https://lifeforall-europe.org/offers/",
+      "region": "header"
+    },
+    {
+      "text": "+",
+      "href": "https://lifeforall-europe.org/churches/#",
+      "region": "main"
+    },
+    {
+      "text": "−",
+      "href": "https://lifeforall-europe.org/churches/#",
+      "region": "main"
+    },
+    {
+      "text": "Offers",
+      "href": "https://lifeforall-europe.org/offers/",
+      "region": "footer"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+      "alt": "Life For All Europe",
+      "natural": [
+        953,
+        240
+      ],
+      "rendered": [
+        155,
+        39
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "header",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/galeria-de-imagenes.png",
+      "alt": "",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        0,
+        0
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/07/Resources-Icon-1024x1024.png",
+      "alt": "",
+      "natural": [
+        800,
+        800
+      ],
+      "rendered": [
+        0,
+        0
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "alt": "EN",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "alt": "EN",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/espana.png",
+      "alt": "ES",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/portugal-1.png",
+      "alt": "PT",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+      "alt": "Life For All Europe",
+      "natural": [
+        953,
+        240
+      ],
+      "rendered": [
+        155,
+        39
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/galeria-de-imagenes.png",
+      "alt": "",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        0,
+        0
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/07/Resources-Icon-1024x1024.png",
+      "alt": "",
+      "natural": [
+        800,
+        800
+      ],
+      "rendered": [
+        0,
+        0
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "alt": "EN",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "alt": "EN",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/espana.png",
+      "alt": "ES",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/portugal-1.png",
+      "alt": "PT",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "header",
+      "visible": false
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/4/8/5.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/4/8/4.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/4/7/5.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/4/9/5.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/4/8/6.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/4/7/4.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/4/9/4.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/4/7/6.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/4/9/6.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/4/10/5.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/4/10/4.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/4/10/6.png",
+      "alt": "",
+      "natural": [
+        256,
+        256
+      ],
+      "rendered": [
+        338,
+        338
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "main",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Icono-LFAE.png",
+      "alt": "Life For All Europe",
+      "natural": [
+        953,
+        240
+      ],
+      "rendered": [
+        241,
+        61
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "alt": "EN",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/reino-unido.png",
+      "alt": "EN",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "footer",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/espana.png",
+      "alt": "ES",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "footer",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/portugal-1.png",
+      "alt": "PT",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        24,
+        24
+      ],
+      "loading": "auto",
+      "srcset": false,
+      "region": "footer",
+      "visible": false
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/youtube.png",
+      "alt": "",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        33,
+        33
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/spotify.png",
+      "alt": "",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        33,
+        33
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/instagram.png",
+      "alt": "",
+      "natural": [
+        512,
+        512
+      ],
+      "rendered": [
+        33,
+        33
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Corona-LFAE-Blanco-1-1536x1536.png",
+      "alt": "",
+      "natural": [
+        1439,
+        1439
+      ],
+      "rendered": [
+        65,
+        65
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Editora-Arvore-da-Vida-Logo.png",
+      "alt": "",
+      "natural": [
+        586,
+        175
+      ],
+      "rendered": [
+        165,
+        54
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    },
+    {
+      "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Logo-IVPT.png",
+      "alt": "",
+      "natural": [
+        850,
+        268
+      ],
+      "rendered": [
+        137,
+        48
+      ],
+      "loading": "auto",
+      "srcset": true,
+      "region": "footer",
+      "visible": true
+    }
+  ],
+  "background_images": [],
+  "forms": [],
+  "iframes": [],
+  "media": [],
+  "scripts": [
+    "https://lifeforall-europe.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://lifeforall-europe.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+    "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.3.8",
+    "https://lifeforall-europe.org/wp-includes/js/wp-emoji-release.min.js?ver=6.8.13",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/js/chunks/text-editor.min.js?ver=4.3.3",
+    "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
+    "https://lifeforall-europe.org/wp-content/themes/hello-elementor/assets/js/hello-frontend.min.js?ver=3.3.0",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6",
+    "https://lifeforall-europe.org/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.9.3"
+  ],
+  "stylesheets": [
+    "https://lifeforall-europe.org/wp-content/themes/hello-elementor/style.min.css?ver=3.3.0",
+    "https://lifeforall-europe.org/wp-content/themes/hello-elementor/theme.min.css?ver=3.3.0",
+    "https://lifeforall-europe.org/wp-content/themes/hello-elementor/header-footer.min.css?ver=3.3.0",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/post-5.css?ver=1793456493",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/css/widget-mega-menu.min.css?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor/assets/lib/animations/styles/slideInRight.min.css?ver=4.3.3",
+    "https://lifeforall-europe.org/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=4.0.3",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/post-8241.css?ver=1793456590",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/base-desktop.css?ver=6ae5f96dea0cd",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/base-mobile.css?ver=6ae5f96dea0cd",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/post-62.css?ver=1793456494",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/post-140.css?ver=1793456494",
+    "https://lifeforall-europe.org/wp-content/uploads/elementor/css/post-1578.css?ver=1793456494",
+    "https://lifeforall-europe.org/wp-content/plugins/translatepress-multilingual/assets/css/trp-language-switcher-v2.css?ver=3.3.8",
+    "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  ],
+  "page_height": 1191,
+  "template": "landing / program page",
+  "http": {
+    "status": 200,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "content-encoding": "br",
+      "content-security-policy": "upgrade-insecure-requests",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Fri, 27 Nov 2026 01:26:57 GMT",
+      "link": "<https://lifeforall-europe.org/wp-json/>; rel=\"https://api.w.org/\"\n<https://lifeforall-europe.org/wp-json/wp/v2/pages/8241>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"\n<https://lifeforall-europe.org/?p=8241>; rel=shortlink",
+      "panel": "hpanel",
+      "platform": "hostinger",
+      "server": "hcdn",
+      "vary": "Accept-Encoding",
+      "x-hcdn-cache-status": "DYNAMIC",
+      "x-hcdn-request-id": "bb11b04fc2fa1e2b9b17f1485c8d10fd-int-edge10",
+      "x-hcdn-upstream-rt": "0.505",
+      "x-powered-by": "PHP/8.2.36"
+    },
+    "load_event_s": 2.04
+  },
+  "mobile": {
+    "horizontal_overflow_px": 0,
+    "small_tap_targets": 1,
+    "menu": {
+      "toggle_found": false
+    }
+  },
+  "console_errors": [],
+  "internal_links": [
+    {
+      "href": "https://lifeforall-europe.org/churches/#content",
+      "text": "Skip to content",
+      "region": "main",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/",
+      "text": "Life For All Europe",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/events/",
+      "text": "Events",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches",
+      "text": "Churches",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/ceape",
+      "text": "CEAPE",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/about-us/",
+      "text": "About Us",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/photo-gallery/",
+      "text": "PHOTO GALLERY",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/resources/",
+      "text": "RESOURCES",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE1NzgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/offers/",
+      "text": "Donate",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/",
+      "text": "Life For All Europe",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/events/",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/ceape",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/about-us/",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/photo-gallery/",
+      "text": "PHOTO GALLERY",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/resources/",
+      "text": "RESOURCES",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE1NzgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/offers/",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches/#",
+      "text": "+",
+      "region": "main",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches/#",
+      "text": "−",
+      "region": "main",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/",
+      "text": "Life For All Europe",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/events/",
+      "text": "Events",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/churches",
+      "text": "Churches",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/ceape",
+      "text": "CEAPE",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/photo-gallery/",
+      "text": "Photo Gallery",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/privacy-policy",
+      "text": "Privacy Policy",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/terms-of-service",
+      "text": "Terms of Service",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/about-us/",
+      "text": "About Us",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/",
+      "text": "",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/offers/",
+      "text": "Offers",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://lifeforall-europe.org/frota-code/",
+      "text": "Frota CODE",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": false
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "text": "Immersion",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "text": "",
+      "region": "header",
+      "target": null,
+      "rel": null,
+      "visible": false
+    },
+    {
+      "href": "https://www.google.com/maps?q=40.461296,-3.702508",
+      "text": "See in Google Maps",
+      "region": "main",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.google.com/maps?q=38.724395,-9.140555",
+      "text": "See in Google Maps",
+      "region": "main",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.google.com/maps?q=41.167453,-8.610805",
+      "text": "See in Google Maps",
+      "region": "main",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.google.com/maps?q=39.13016,-9.319465",
+      "text": "See in Google Maps",
+      "region": "main",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.google.com/maps?q=48.953545,8.983454",
+      "text": "See in Google Maps",
+      "region": "main",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "text": "Immersion",
+      "region": "footer",
+      "target": null,
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+      "text": "Instagram",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba",
+      "text": "Spotify",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.youtube.com/@lifeforall-europe",
+      "text": "Youtube",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.youtube.com/@lifeforall-europe",
+      "text": "",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba",
+      "text": "",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+      "text": "",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://arvoredavida.org.br/",
+      "text": "",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    },
+    {
+      "href": "https://institutovidaparatodos.org.br/",
+      "text": "",
+      "region": "footer",
+      "target": "_blank",
+      "rel": null,
+      "visible": true
+    }
+  ],
+  "other_links": [],
+  "third_party_scripts": [
+    "unpkg.com"
+  ]
+}

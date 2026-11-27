@@ -1,0 +1,19 @@
+---
+/** Renders plain-text content (paragraphs separated by blank lines). */
+import { paragraphs } from '@/lib/content';
+
+interface Props {
+  text: string | undefined;
+  lang?: string | undefined;
+}
+const { text, lang } = Astro.props;
+const items = paragraphs(text);
+---
+
+{items.length > 0 && (
+  <div class="prose" lang={lang}>
+    {items.map((p) => (
+      <p>{p}</p>
+    ))}
+  </div>
+)}

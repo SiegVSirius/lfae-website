@@ -1,0 +1,195 @@
+{
+  "violations": [
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodes": 6,
+      "examples": [
+        {
+          "target": ".elementor-element-f7a8405 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-02d5198 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-2214b07 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-a2dfa4a > .elementor-widget-container > a",
+          "html": "<a href=\"https://lifeforall-europe.org/es/\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": "a[href$=\"arvoredavida.org.br\"]",
+          "html": "<a href=\"https://arvoredavida.org.br\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-51587db > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://institutovidaparatodos.org.br\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "html",
+          "html": "<html lang=\"es-ES\">",
+          "summary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "nav[data-touch-mode=\"false\"] > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix all of the following:\n  aria-labelledby attribute is not well supported on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(1) > .e-n-menu-title.elementor-animation-shrink > .e-link.e-n-menu-title-container[data-focus-index=\"1\"] > .e-n-menu-title-text",
+          "html": "<span class=\"e-n-menu-title-text\">\n\t\t\t\t\t\t\tEventos\t\t\t\t\t\t</span>",
+          "summary": "Fix all of the following:\n  Axe encountered an error; test the page for this type of problem manually"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": "critical",
+      "help": "IDs used in ARIA and labels must be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/duplicate-id-aria?application=axeAPI",
+      "tags": [
+        "cat.parsing",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-8.2.1"
+      ],
+      "nodes": 4,
+      "examples": [
+        {
+          "target": "nav[data-touch-mode=\"false\"] > .e-n-menu-toggle[aria-controls=\"menubar-136\"][aria-label=\"Cambiar el menú\"]",
+          "html": "<button class=\"e-n-menu-toggle\" id=\"menu-toggle-136\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"menubar-136\" aria-label=\"Cambiar el menú\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menu-toggle-136"
+        },
+        {
+          "target": "nav[data-touch-mode=\"false\"] > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menubar-136"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-click.e-n-menu-title.elementor-animation-shrink > .e-n-menu-dropdown-icon[aria-controls=\"e-n-menu-content-1366\"][data-focus-index=\"6\"]",
+          "html": "<button id=\"e-n-menu-dropdown-icon-1366\" class=\"e-n-menu-dropdown-icon e-focus\" data-tab-index=\"6\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"e-n-menu-content-1366\" data-focus-index=\"6\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-dropdown-icon-1366"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-n-menu-content > .elementor-element-ea68596[aria-labelledby=\"e-n-menu-dropdown-icon-1366\"][data-id=\"ea68596\"]",
+          "html": "<div id=\"e-n-menu-content-136...\" data-tab-index=\"6\" aria-labelledby=\"e-n-menu-dropdown-ic...\" class=\"elementor-element el...\" data-id=\"ea68596\" data-element_type=\"container\" data-e-type=\"container\" style=\"position: var(--posi...\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-content-1366"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "nodes": 2,
+      "examples": [
+        {
+          "target": ".leaflet-control-zoom-in",
+          "html": "<a class=\"leaflet-control-zoom-in\" href=\"#\" title=\"Zoom in\" role=\"button\" aria-label=\"Zoom in\" aria-disabled=\"false\"><span aria-hidden=\"true\">+</span></a>",
+          "summary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name"
+        },
+        {
+          "target": ".leaflet-control-zoom-out",
+          "html": "<a class=\"leaflet-control-zoom-out leaflet-disabled\" href=\"#\" title=\"Zoom out\" role=\"button\" aria-label=\"Zoom out\" aria-disabled=\"true\"><span aria-hidden=\"true\">−</span></a>",
+          "summary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name"
+        }
+      ]
+    }
+  ],
+  "passes": 40
+}

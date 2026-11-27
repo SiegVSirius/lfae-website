@@ -1,0 +1,102 @@
+---
+/**
+ * Every page of the site is generated here from the route map (src/i18n/routes.ts) and content.
+ * Adding a locale or a page = data change (routes.ts / content), not a new route file.
+ */
+import type { GetStaticPaths } from 'astro';
+import type { CollectionEntry } from 'astro:content';
+import { locales, type Locale } from '@/i18n/config';
+import { staticRoutes, type StaticRouteKey } from '@/i18n/routes';
+import { localizePath } from '@/i18n/utils';
+import { getChurches, getPrograms, getUpcomingEvents } from '@/lib/content';
+import ChurchDetailTemplate from '@/templates/ChurchDetailTemplate.astro';
+import ChurchesTemplate from '@/templates/ChurchesTemplate.astro';
+import ContactTemplate from '@/templates/ContactTemplate.astro';
+import ContentPageTemplate from '@/templates/ContentPageTemplate.astro';
+import EventDetailTemplate from '@/templates/EventDetailTemplate.astro';
+import EventsTemplate from '@/templates/EventsTemplate.astro';
+import GiveTemplate from '@/templates/GiveTemplate.astro';
+import HomeTemplate from '@/templates/HomeTemplate.astro';
+import ProgramDetailTemplate from '@/templates/ProgramDetailTemplate.astro';
+import ProgramsTemplate from '@/templates/ProgramsTemplate.astro';
+import ResourcesTemplate from '@/templates/ResourcesTemplate.astro';
+
+type Props =
+  | { locale: Locale; kind: 'static'; key: StaticRouteKey }
+  | { locale: Locale; kind: 'church'; church: CollectionEntry<'churches'> }
+  | { locale: Locale; kind: 'event'; event: CollectionEntry<'events'> }
+  | { locale: Locale; kind: 'program'; program: CollectionEntry<'programs'> };
+
+export const getStaticPaths = (async () => {
+  /** '/es/eventos/' → 'es/eventos'; '/' → undefined (rest param for the root). */
+  const toParam = (path: string) => path.replace(/^\/|\/$/g, '') || undefined;
+  const paths: { params: { path: string | undefined }; props: Props }[] = [];
+  for (const locale of locales) {
+    for (const key of Object.keys(staticRoutes) as StaticRouteKey[]) {
+      const path = localizePath({ key }, locale);
+      if (path)
+        paths.push({ params: { path: toParam(path) }, props: { locale, kind: 'static', key } });
+    }
+    for (const church of await getChurches(locale)) {
+      const path = localizePath(
+        { key: 'churchDetail', slugs: church.data.slug, id: church.id },
+        locale,
+      );
+      if (path)
+        paths.push({ params: { path: toParam(path) }, props: { locale, kind: 'church', church } });
+    }
+    // Only upcoming events get pages: past events disappear entirely (DECISIONS §5).
+    for (const event of await getUpcomingEvents(locale)) {
+      const path = localizePath(
+        { key: 'eventDetail', slugs: event.data.slug, id: event.id },
+        locale,
+      );
+      if (path)
+        paths.push({ params: { path: toParam(path) }, props: { locale, kind: 'event', event } });
+    }
+    for (const program of await getPrograms(locale)) {
+      const path = localizePath(
+        { key: 'programDetail', slugs: program.data.slug, id: program.id },
+        locale,
+      );
+      if (path)
+        paths.push({
+          params: { path: toParam(path) },
+          props: { locale, kind: 'program', program },
+        });
+    }
+  }
+  const seen = new Set<string | undefined>();
+  for (const p of paths) {
+    if (seen.has(p.params.path)) throw new Error(`Duplicate route: /${p.params.path ?? ''}`);
+    seen.add(p.params.path);
+  }
+  return paths;
+}) satisfies GetStaticPaths;
+
+const props = Astro.props as Props;
+---
+
+{props.kind === 'church' ? (
+  <ChurchDetailTemplate locale={props.locale} church={props.church} />
+) : props.kind === 'event' ? (
+  <EventDetailTemplate locale={props.locale} event={props.event} />
+) : props.kind === 'program' ? (
+  <ProgramDetailTemplate locale={props.locale} program={props.program} />
+) : props.key === 'home' ? (
+  <HomeTemplate locale={props.locale} />
+) : props.key === 'churches' ? (
+  <ChurchesTemplate locale={props.locale} />
+) : props.key === 'events' ? (
+  <EventsTemplate locale={props.locale} />
+) : props.key === 'programs' ? (
+  <ProgramsTemplate locale={props.locale} />
+) : props.key === 'resources' ? (
+  <ResourcesTemplate locale={props.locale} />
+) : props.key === 'give' ? (
+  <GiveTemplate locale={props.locale} />
+) : props.key === 'contact' ? (
+  <ContactTemplate locale={props.locale} />
+) : (
+  <ContentPageTemplate locale={props.locale} routeKey={props.key} />
+)}

@@ -1,0 +1,255 @@
+{
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": ".elementor-element-8fd3570 > .elementor-widget-container > h4",
+          "html": "<h4 class=\"elementor-heading-title elementor-size-default\">¡Queremos conocerte!</h4>",
+          "summary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodes": 9,
+      "examples": [
+        {
+          "target": ".elementor-element-fce9990 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-2149a69 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-af937ee > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-f7a8405 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-02d5198 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-2214b07 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-a2dfa4a > .elementor-widget-container > a",
+          "html": "<a href=\"https://lifeforall-europe.org/es/\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": "a[href$=\"arvoredavida.org.br\"]",
+          "html": "<a href=\"https://arvoredavida.org.br\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "html",
+          "html": "<html lang=\"es-ES\">",
+          "summary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix all of the following:\n  aria-labelledby attribute is not well supported on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": 25,
+      "examples": [
+        {
+          "target": ".elementor-element-8c1ad94 > .elementor-widget-container > h2",
+          "html": "<h2 class=\"elementor-heading-title elementor-size-default\">Sobre nosotros</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": ".elementor-element-a3f4fc5 > .elementor-widget-container > h3",
+          "html": "<h3 class=\"elementor-heading-title elementor-size-default\">Nuestra misión</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": ".elementor-element-c46c96b > .elementor-widget-container > p[data-start=\"119\"][data-end=\"356\"]",
+          "html": "<p data-start=\"119\" data-end=\"356\">Es cumplir lo que el Señor Jesús estableció en Su Palabra: <strong><em>“Preguense el evangelio del reino en todo el mundo como testimonio para todas las naciones” (Mateo 24:14).</em></strong></p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": "em",
+          "html": "<em>“Preguense el evangelio del reino en todo el mundo como testimonio para todas las naciones” (Mateo 24:14).</em>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": ".elementor-element-4f442be > .elementor-widget-container > h3",
+          "html": "<h3 class=\"elementor-heading-title elementor-size-default\">Nuestra visión</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": ".elementor-element-f28b2e5 > .elementor-widget-container > p[data-start=\"119\"][data-end=\"356\"]",
+          "html": "<p data-start=\"119\" data-end=\"356\">Ser un canal de comunicación eficaz, difundiendo lo puro <strong>La Palabra de Dios</strong> a través de las redes sociales.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": ".elementor-element-f28b2e5 > .elementor-widget-container > p[data-start=\"119\"][data-end=\"356\"] > strong",
+          "html": "<strong>La Palabra de Dios</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": ".elementor-element-86e3805 > .elementor-widget-container > h3",
+          "html": "<h3 class=\"elementor-heading-title elementor-size-default\">Nuestros valores</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": "critical",
+      "help": "IDs used in ARIA and labels must be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/duplicate-id-aria?application=axeAPI",
+      "tags": [
+        "cat.parsing",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-8.2.1"
+      ],
+      "nodes": 4,
+      "examples": [
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-toggle[aria-controls=\"menubar-136\"][aria-label=\"Cambiar el menú\"]",
+          "html": "<button class=\"e-n-menu-toggle\" id=\"menu-toggle-136\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"menubar-136\" aria-label=\"Cambiar el menú\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menu-toggle-136"
+        },
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menubar-136"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-click.e-n-menu-title.elementor-animation-shrink > .e-n-menu-dropdown-icon[aria-controls=\"e-n-menu-content-1366\"][data-focus-index=\"6\"]",
+          "html": "<button id=\"e-n-menu-dropdown-icon-1366\" class=\"e-n-menu-dropdown-icon e-focus\" data-tab-index=\"6\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"e-n-menu-content-1366\" data-focus-index=\"6\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-dropdown-icon-1366"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-n-menu-content > .elementor-element-ea68596[aria-labelledby=\"e-n-menu-dropdown-icon-1366\"][data-id=\"ea68596\"]",
+          "html": "<div id=\"e-n-menu-content-136...\" data-tab-index=\"6\" aria-labelledby=\"e-n-menu-dropdown-ic...\" class=\"elementor-element el...\" data-id=\"ea68596\" data-element_type=\"container\" data-e-type=\"container\" style=\"position: var(--posi...\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-content-1366"
+        }
+      ]
+    },
+    {
+      "id": "link-in-text-block",
+      "impact": "serious",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "p[data-start=\"119\"][data-end=\"356\"] > a",
+          "html": "<a href=\"mailto:staff@lifeforall-europe.org\"><b>staff@lifeforall-europe.org</b></a>",
+          "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined due to a background image"
+        }
+      ]
+    }
+  ],
+  "passes": 35
+}

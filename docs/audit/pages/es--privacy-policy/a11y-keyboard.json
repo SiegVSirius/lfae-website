@@ -1,0 +1,204 @@
+{
+  "tab_stops": [
+    {
+      "tag": "a",
+      "text": "",
+      "href": "https://lifeforall-europe.org/es",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Eventos",
+      "href": "https://lifeforall-europe.org/es/events/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Iglesias",
+      "href": "https://lifeforall-europe.org/es/churches/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Inmersión",
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "CEAPE",
+      "href": "https://lifeforall-europe.org/es/ceape/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Sobre nosotros",
+      "href": "https://lifeforall-europe.org/es/about-us/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "button",
+      "text": "Abrir Más",
+      "href": null,
+      "outline": "auto 2px rgb(141, 141, 141)",
+      "boxShadow": "rgba(0, 0, 0, 0.5) 2px 2px 15px -6px",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "Donear",
+      "href": "https://lifeforall-europe.org/es/offers/",
+      "outline": "auto 2px rgb(118, 124, 128)",
+      "boxShadow": "rgba(0, 0, 0, 0.5) 2px 2px 15px -6px",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "staff@lifeforall-europe.org",
+      "href": "mailto:staff@lifeforall-europe.org",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": true
+    },
+    {
+      "tag": "a",
+      "text": "https://policies.google.com/privacy",
+      "href": "https://policies.google.com/privacy",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "https://cloud.google.com/security/gdpr",
+      "href": "https://cloud.google.com/security/gdpr",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "https://www.whatsapp.com/legal/privacy-policy-eea",
+      "href": "https://www.whatsapp.com/legal/privacy-policy-eea",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "staff@lifeforall-europe.org",
+      "href": "mailto:staff@lifeforall-europe.org",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "staff@lifeforall-europe.org",
+      "href": "mailto:staff@lifeforall-europe.org",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "staff@lifeforall-europe.org",
+      "href": "mailto:staff@lifeforall-europe.org",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "www.cnpd.pt",
+      "href": "http://www.cnpd.pt/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "staff@lifeforall-europe.org",
+      "href": "mailto:staff@lifeforall-europe.org",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "https://policies.google.com/privacy",
+      "href": "https://policies.google.com/privacy",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "href": "https://lifeforall-europe.org/es",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "Eventos",
+      "href": "https://lifeforall-europe.org/es/events/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "Iglesias",
+      "href": "https://lifeforall-europe.org/es/churches/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "CEAPE",
+      "href": "https://lifeforall-europe.org/es/ceape/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "Galería de fotos",
+      "href": "https://lifeforall-europe.org/es/photo-gallery/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "Inmersión",
+      "href": "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    },
+    {
+      "tag": "a",
+      "text": "Política de privacidad",
+      "href": "https://lifeforall-europe.org/es/privacy-policy/",
+      "outline": "auto 1px rgb(16, 16, 16)",
+      "boxShadow": "none",
+      "in_viewport": false
+    }
+  ]
+}

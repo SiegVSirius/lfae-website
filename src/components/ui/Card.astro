@@ -1,0 +1,79 @@
+---
+/**
+ * Generic content card (events, churches, programs, resources). The title link covers the whole
+ * card via a pseudo-element, so there is a single tab stop and a large click target.
+ */
+interface Props {
+  href: string;
+  title: string;
+  headingLevel?: 2 | 3;
+  external?: boolean;
+  externalLabel?: string;
+}
+const { href, title, headingLevel = 2, external = false, externalLabel } = Astro.props;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+---
+
+<article class="card">
+  <div class="card__meta">
+    <slot name="meta" />
+  </div>
+  <Heading class="card__title">
+    <a class="card__link" href={href} rel={external ? 'noopener' : undefined}>
+      {title}
+      {external && <span aria-hidden="true"> ↗</span>}
+      {external && externalLabel && <span class="sr-only"> {externalLabel}</span>}
+    </a>
+  </Heading>
+  <div class="card__body">
+    <slot />
+  </div>
+</article>
+
+<style>
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-5);
+    border: var(--border-thin) solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow var(--dur-fast) var(--ease-out);
+  }
+  .card:hover {
+    box-shadow: var(--shadow-md);
+  }
+  .card__title {
+    margin: 0;
+    font-size: var(--text-xl);
+  }
+  .card__link {
+    color: var(--color-navy);
+    text-decoration: none;
+  }
+  .card__link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-md);
+  }
+  .card__link:hover {
+    text-decoration: underline;
+  }
+  .card__link:focus-visible {
+    outline: none;
+  }
+  .card__link:focus-visible::after {
+    outline: var(--focus-width) solid var(--focus-color);
+    outline-offset: var(--focus-offset);
+  }
+  .card__body :global(p:last-child) {
+    margin-bottom: 0;
+  }
+  .card__meta:empty {
+    display: none;
+  }
+</style>

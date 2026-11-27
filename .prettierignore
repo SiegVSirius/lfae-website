@@ -1,0 +1,11 @@
+dist/
+.astro/
+node_modules/
+docs/
+brand/
+public/fonts/
+package-lock.json
+test-results/
+playwright-report/
+.lighthouseci/
+DECISIONS.md

@@ -1,0 +1,37 @@
+---
+/** Friendly empty state (e.g. no upcoming events), with optional actions in the slot. */
+interface Props {
+  title: string;
+  text?: string | undefined;
+  headingLevel?: 2 | 3;
+}
+const { title, text, headingLevel = 2 } = Astro.props;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+---
+
+<div class="empty" data-empty-state>
+  <Heading class="empty__title">{title}</Heading>
+  {text && <p class="empty__text">{text}</p>}
+  <div class="empty__actions">
+    <slot />
+  </div>
+</div>
+
+<style>
+  .empty {
+    max-width: var(--container-narrow);
+    padding: var(--space-6);
+    border: var(--border-thin) solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-alt);
+  }
+  .empty__title {
+    margin-top: 0;
+    font-size: var(--text-xl);
+  }
+  .empty__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+</style>

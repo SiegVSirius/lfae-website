@@ -1,0 +1,51 @@
+---
+/** 404 page (one per locale; Cloudflare Pages serves the nearest 404.html up the path). */
+import PageHeader from '@/components/sections/PageHeader.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import { homePath, pathTo, useTranslations } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const links = [
+  { href: homePath(locale), label: t('notFound.home') },
+  { href: pathTo('churches', locale), label: t('nav.churches') },
+  { href: pathTo('events', locale), label: t('nav.events') },
+  { href: pathTo('contact', locale), label: t('nav.contact') },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={{ key: 'home' }}
+  title={t('notFound.title')}
+  description={t('notFound.description')}
+  noindex
+  canonical={false}
+>
+  <PageHeader locale={locale} title={t('notFound.title')} intro={t('notFound.description')} />
+  <div class="container section" data-not-found>
+    <p>{t('notFound.text')}</p>
+    <ul class="links">
+      {links.map((l) => (
+        <li>
+          <a href={l.href}>{l.label}</a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--size-target);
+  }
+</style>

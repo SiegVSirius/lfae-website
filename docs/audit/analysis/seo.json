@@ -1,0 +1,2930 @@
+[
+  {
+    "page": "about-us",
+    "url": "https://lifeforall-europe.org/about-us/",
+    "lang": "en-GB",
+    "template": "about",
+    "title": "About Us – Life for All Europe",
+    "title_len": 30,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/about-us/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 About Us",
+      "  h2 We welcome to Life For All Europe",
+      "      h4 We want to meet you!",
+      "  h2 We welcome to Life For All Europe (hidden)",
+      "      h4 We want to meet you! (hidden)",
+      "    h3 Our mission",
+      "    h3 Our vision",
+      "    h3 Our values",
+      "  h2 Get Connected",
+      "  h2 OUR STATEMENT OF FAITH",
+      "  h2 Contact us",
+      "  h2 May God bless you and supply you with His LIFE!"
+    ],
+    "heading_skips": [
+      "h2->h4",
+      "h2->h4"
+    ],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/about-us/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/about-us/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/about-us/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/about-us/"
+      }
+    ],
+    "words": 509,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "Contact Us",
+        "https://lifeforall-europe.org/about-us/#contact-section"
+      ],
+      [
+        "INSTAGRAM",
+        "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+      ],
+      [
+        "YOUTUBE",
+        "https://www.youtube.com/@lifeforall-europe"
+      ],
+      [
+        "SPOTIFY",
+        "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba"
+      ]
+    ],
+    "external_main": [
+      [
+        "",
+        "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+      ],
+      [
+        "INSTAGRAM",
+        "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+      ],
+      [
+        "",
+        "https://www.youtube.com/@lifeforall-europe"
+      ],
+      [
+        "YOUTUBE",
+        "https://www.youtube.com/@lifeforall-europe"
+      ],
+      [
+        "",
+        "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba"
+      ],
+      [
+        "SPOTIFY",
+        "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/about-us/#content"
+      ],
+      [
+        "Contact Us",
+        "https://lifeforall-europe.org/about-us/#contact-section"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 2,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "author--ivenyyqszj66",
+    "url": "https://lifeforall-europe.org/author/ivenyyqszj66/",
+    "lang": "en-GB",
+    "template": "author-archive",
+    "title": "LFAE-ADM – Life for All Europe",
+    "title_len": 30,
+    "description": null,
+    "canonical": null,
+    "robots": "max-image-preview:large",
+    "h1_count": 1,
+    "h1": [
+      "Author: LFAE-ADM"
+    ],
+    "outline": [
+      "h1 Author: LFAE-ADM"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/author/ivenyyqszj66/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/author/ivenyyqszj66/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/author/ivenyyqszj66/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/author/ivenyyqszj66/"
+      }
+    ],
+    "words": 5,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/author/ivenyyqszj66/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "ceape",
+    "url": "https://lifeforall-europe.org/ceape/",
+    "lang": "en-GB",
+    "template": "landing / program page",
+    "title": "CEAPE – Life for All Europe",
+    "title_len": 27,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/ceape/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 VISION AND PURPOSE",
+      "  h2 WHERE ARE WE?",
+      "    h3 Our routine",
+      "  h2 CALLING ON THE NAME OF THE LORD",
+      "  h2 DAILY PRAYER",
+      "  h2 CONTINUOUS BIBLE READING",
+      "  h2 SPIRITUAL WAR CRIES",
+      "  h2 Calling on the name of the Lord (hidden)",
+      "  h2 Daily prayer (hidden)",
+      "  h2 Continuous Bible reading (hidden)",
+      "  h2 Spiritual war cries (hidden)",
+      "  h2 DEEP IMMERSION IN THE WORD",
+      "  h2 CONNECTION WITH LOCAL CHURCHES",
+      "  h2 VISITS FOR CARE AND SHEPHERDING",
+      "  h2 PREACHING THE GOSPEL USING “CAN I PRAY FOR YOU?”",
+      "  h2 Deep immersion in the Word (hidden)",
+      "  h2 Connection with local churches (hidden)",
+      "  h2 Visits for care and shepherding (hidden)",
+      "  h2 Preaching the gospel using “Can I pray for you?” (hidden)",
+      "  h2 FACILITIES AND ACCOMMODATIONS",
+      "  h2 COORDINATION TEAM",
+      "  h2 JOIN US",
+      "  h2 Any doubts? (hidden)"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/ceape/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/ceape/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/ceape/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/ceape/"
+      }
+    ],
+    "words": 452,
+    "forms": [],
+    "iframes": [
+      {
+        "src": "https://maps.google.com/maps?q=R.%20Sim%C3%A3o%2020%2C%202560-044%20A%20dos%20Cunhados%20Torres%20Vedras%2C%20Portugal.&t=m&z=15&output=embed&iwloc=near",
+        "title": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal.",
+        "w": "",
+        "h": ""
+      }
+    ],
+    "media": [
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_initial_video.mp4",
+        "autoplay": true,
+        "controls": false
+      },
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2026/04/edit_introduction_video_of_ceape.mp4",
+        "autoplay": false,
+        "controls": true
+      }
+    ],
+    "ctas": [],
+    "external_main": [
+      [
+        "ceapecoe@gmail.com",
+        "https://mail.google.com/mail/?view=cm&fs=1&to=ceapecoe@gmail.com&su=Estoy%20interesado%20en%20el%20CEAPE"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/1rKfxmY6FDHbqLODvTfakoO17XNHlSjXw/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1Xf04fk60GUFQd4Pi2FQJl-An2cX_3c68/view"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1HgQh_rQe3i8w58N8LUMwEmr5BA_Rk2u0/view"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/ceape/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 4,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "churches",
+    "url": "https://lifeforall-europe.org/churches/",
+    "lang": "en-GB",
+    "template": "landing / program page",
+    "title": "Churches – Life for All Europe",
+    "title_len": 30,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/churches/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Church in Madrid",
+      "  h2 Church in Lisbon",
+      "  h2 Church in Porto",
+      "  h2 Centro de Obra | Life for All Europe",
+      "  h2 Church in Kleinglattbach"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/churches/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/churches/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/churches/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/churches/"
+      }
+    ],
+    "words": 97,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "+",
+        "https://lifeforall-europe.org/churches/#"
+      ],
+      [
+        "−",
+        "https://lifeforall-europe.org/churches/#"
+      ]
+    ],
+    "external_main": [
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=40.461296,-3.702508"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=38.724395,-9.140555"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=41.167453,-8.610805"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=39.13016,-9.319465"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=48.953545,8.983454"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/churches/#content"
+      ],
+      [
+        "+",
+        "https://lifeforall-europe.org/churches/#"
+      ],
+      [
+        "−",
+        "https://lifeforall-europe.org/churches/#"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es",
+    "url": "https://lifeforall-europe.org/es/",
+    "lang": "es-ES",
+    "template": "home",
+    "title": "Life for All Europe",
+    "title_len": 19,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 EL LUGAR PARA ENCONTRAR LAS PALABRAS QUE TE HACEN SENTIR LA PRESENCIA DE DIOS",
+      "  h2 Consulte nuestras actividades destacadas",
+      "  h2 Únete a nosotros para compartir el amor de Dios y transformar vidas en toda Europa.",
+      "  h2 EVENTOS (hidden)",
+      "  h2 CONFERENCIA EUROPEA (hidden)",
+      "  h2 AGENDA POSITIVA - ESPAÑA (hidden)",
+      "  h2 CONFERENCIA EUROPEA (hidden)",
+      "  h2 AGENDA POSITIVA - ESPAÑA (hidden)"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/"
+      }
+    ],
+    "words": 138,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "Sobre nosotros",
+        "https://lifeforall-europe.org/es/about-us/"
+      ]
+    ],
+    "external_main": [
+      [
+        "IMERSIÓN",
+        "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/#content"
+      ],
+      [
+        "LFAE logo with shadows",
+        "https://lifeforall-europe.org/es/"
+      ],
+      [
+        "EVENTOS",
+        "https://lifeforall-europe.org/es/events/"
+      ],
+      [
+        "FOTOS",
+        "https://lifeforall-europe.org/es/photo-gallery/"
+      ],
+      [
+        "Ofertas",
+        "https://lifeforall-europe.org/es/offers/"
+      ],
+      [
+        "RECURSOS",
+        "https://lifeforall-europe.org/es/resources/"
+      ],
+      [
+        "Sobre nosotros",
+        "https://lifeforall-europe.org/es/about-us/"
+      ],
+      [
+        "EVENTOS",
+        "https://lifeforall-europe.org/es/events/"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#connected-women-conference-event"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#german-conference-event"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#connected-women-conference-event"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#german-conference-event"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--about-us",
+    "url": "https://lifeforall-europe.org/es/about-us/",
+    "lang": "es-ES",
+    "template": "about",
+    "title": "About Us – Life for All Europe",
+    "title_len": 30,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/about-us/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Sobre nosotros",
+      "  h2 Somos bienvenidos a Life For All Europe",
+      "      h4 ¡Queremos conocerte!",
+      "  h2 Somos bienvenidos a Life For All Europe (hidden)",
+      "      h4 ¡Queremos conocerte! (hidden)",
+      "    h3 Nuestra misión",
+      "    h3 Nuestra visión",
+      "    h3 Nuestros valores",
+      "  h2 Conéctate",
+      "  h2 NUESTRA DECLARACIÓN DE FE",
+      "  h2 Contacto",
+      "  h2 May God bless you and supply you with His LIFE!"
+    ],
+    "heading_skips": [
+      "h2->h4",
+      "h2->h4"
+    ],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/about-us/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/about-us/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/about-us/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/about-us/"
+      }
+    ],
+    "words": 514,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "Contacto",
+        "https://lifeforall-europe.org/es/about-us/#contact-section"
+      ],
+      [
+        "INSTAGRAM",
+        "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+      ],
+      [
+        "YOUTUBE",
+        "https://www.youtube.com/@lifeforall-europe"
+      ],
+      [
+        "SPOTIFY",
+        "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba"
+      ]
+    ],
+    "external_main": [
+      [
+        "",
+        "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+      ],
+      [
+        "INSTAGRAM",
+        "https://www.instagram.com/life.for.all.europe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+      ],
+      [
+        "",
+        "https://www.youtube.com/@lifeforall-europe"
+      ],
+      [
+        "YOUTUBE",
+        "https://www.youtube.com/@lifeforall-europe"
+      ],
+      [
+        "",
+        "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba"
+      ],
+      [
+        "SPOTIFY",
+        "https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/about-us/#content"
+      ],
+      [
+        "Contacto",
+        "https://lifeforall-europe.org/es/about-us/#contact-section"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 2,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--author--ivenyyqszj66",
+    "url": "https://lifeforall-europe.org/es/author/ivenyyqszj66/",
+    "lang": "es-ES",
+    "template": "author-archive",
+    "title": "LFAE-ADM – Life for All Europe",
+    "title_len": 30,
+    "description": null,
+    "canonical": null,
+    "robots": "max-image-preview:large",
+    "h1_count": 1,
+    "h1": [
+      "Autor: LFAE-ADM"
+    ],
+    "outline": [
+      "h1 Autor: LFAE-ADM"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/author/ivenyyqszj66/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/author/ivenyyqszj66/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/author/ivenyyqszj66/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/author/ivenyyqszj66/"
+      }
+    ],
+    "words": 5,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/author/ivenyyqszj66/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--ceape",
+    "url": "https://lifeforall-europe.org/es/ceape/",
+    "lang": "es-ES",
+    "template": "landing / program page",
+    "title": "CEAPE – Life for All Europe",
+    "title_len": 27,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/ceape/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 VISION AND PURPOSE",
+      "  h2 WHERE ARE WE?",
+      "    h3 Our routine",
+      "  h2 CALLING ON THE NAME OF THE LORD",
+      "  h2 DAILY PRAYER",
+      "  h2 CONTINUOUS BIBLE READING",
+      "  h2 SPIRITUAL WAR CRIES",
+      "  h2 Calling on the name of the Lord (hidden)",
+      "  h2 Daily prayer (hidden)",
+      "  h2 Continuous Bible reading (hidden)",
+      "  h2 Spiritual war cries (hidden)",
+      "  h2 DEEP IMMERSION IN THE WORD",
+      "  h2 CONNECTION WITH LOCAL CHURCHES",
+      "  h2 VISITS FOR CARE AND SHEPHERDING",
+      "  h2 PREACHING THE GOSPEL USING “CAN I PRAY FOR YOU?”",
+      "  h2 Deep immersion in the Word (hidden)",
+      "  h2 Connection with local churches (hidden)",
+      "  h2 Visits for care and shepherding (hidden)",
+      "  h2 Preaching the gospel using “Can I pray for you?” (hidden)",
+      "  h2 FACILITIES AND ACCOMMODATIONS",
+      "  h2 COORDINATION TEAM",
+      "  h2 JOIN US",
+      "  h2 Any doubts? (hidden)"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/ceape/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/ceape/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/ceape/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/ceape/"
+      }
+    ],
+    "words": 452,
+    "forms": [],
+    "iframes": [
+      {
+        "src": "https://maps.google.com/maps?q=R.%20Sim%C3%A3o%2020%2C%202560-044%20A%20dos%20Cunhados%20Torres%20Vedras%2C%20Portugal.&t=m&z=15&output=embed&iwloc=near",
+        "title": "R. Simão 20, 2560-044 A dos Cunhados Torres Vedras, Portugal.",
+        "w": "",
+        "h": ""
+      }
+    ],
+    "media": [
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2026/04/ceape_initial_video.mp4",
+        "autoplay": true,
+        "controls": false
+      },
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2026/04/edit_introduction_video_of_ceape.mp4",
+        "autoplay": false,
+        "controls": true
+      }
+    ],
+    "ctas": [],
+    "external_main": [
+      [
+        "ceapecoe@gmail.com",
+        "https://mail.google.com/mail/?view=cm&fs=1&to=ceapecoe@gmail.com&su=Estoy%20interesado%20en%20el%20CEAPE"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/1rKfxmY6FDHbqLODvTfakoO17XNHlSjXw/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1Xf04fk60GUFQd4Pi2FQJl-An2cX_3c68/view"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1HgQh_rQe3i8w58N8LUMwEmr5BA_Rk2u0/view"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/ceape/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 4,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--churches",
+    "url": "https://lifeforall-europe.org/es/churches/",
+    "lang": "es-ES",
+    "template": "landing / program page",
+    "title": "Churches – Life for All Europe",
+    "title_len": 30,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/churches/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Church in Madrid",
+      "  h2 Church in Lisbon",
+      "  h2 Church in Porto",
+      "  h2 Centro de Obra | Life for All Europe",
+      "  h2 Church in Kleinglattbach"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/churches/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/churches/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/churches/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/churches/"
+      }
+    ],
+    "words": 97,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "+",
+        "https://lifeforall-europe.org/es/churches/#"
+      ],
+      [
+        "−",
+        "https://lifeforall-europe.org/es/churches/#"
+      ]
+    ],
+    "external_main": [
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=40.461296,-3.702508"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=38.724395,-9.140555"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=41.167453,-8.610805"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=39.13016,-9.319465"
+      ],
+      [
+        "See in Google Maps",
+        "https://www.google.com/maps?q=48.953545,8.983454"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/churches/#content"
+      ],
+      [
+        "+",
+        "https://lifeforall-europe.org/es/churches/#"
+      ],
+      [
+        "−",
+        "https://lifeforall-europe.org/es/churches/#"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--events",
+    "url": "https://lifeforall-europe.org/es/events/",
+    "lang": "es-ES",
+    "template": "events-listing",
+    "title": "Events – Life for All Europe",
+    "title_len": 28,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/events/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 CONFERENCIA EUROPEA",
+      "  h2 2026",
+      "  h2 EVENTOS",
+      "  h2 ESPANA CONFERENCIA",
+      "  h2 2025",
+      "  h2 ITALIA CONFERENCIA",
+      "  h2 2025",
+      "  h2 CONFERENCIA EUROPEA",
+      "  h2 2026",
+      "  h2  (hidden)",
+      "  h2 Mujeres conectadas | España (hidden)",
+      "  h2 Tropas y capitanes (hidden)",
+      "  h2 Conferencia del Norte de Portugal (hidden)",
+      "  h2 CONFERENCIA ALEMANA (hidden)",
+      "  h2 Centro de Formación para Servidores (hidden)",
+      "  h2 Mujeres conectadas (hidden)",
+      "  h2 ESTANCIA EN VALENCIA",
+      "  h2 CONFERENCIA DE SPANISH",
+      "  h2 CONFERENCIA ITALIANA (hidden)",
+      "  h2 AGENDA POSITIVA - ESPAÑA (hidden)",
+      "  h2 CONFERENCIA EUROPEA (hidden)"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/events/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/events/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/events/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/events/"
+      }
+    ],
+    "words": 43,
+    "forms": [],
+    "iframes": [],
+    "media": [
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Video-Banner-Events.mp4#t=0,5",
+        "autoplay": true,
+        "controls": false
+      },
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Video-Banner-Events.mp4#t=0,5",
+        "autoplay": true,
+        "controls": false
+      }
+    ],
+    "ctas": [
+      [
+        "REGISTRARSE",
+        "https://forms.gle/2rwjqw1zPJisb1xt5"
+      ]
+    ],
+    "external_main": [
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1O1F23dPU2dGz5W45nfpePWuLR8WlT2ok/view?usp=sharing"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1xgFcAvxsEjiw2bF9pLhtdf08X-Yopt9N/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/19TFkfNXvjDyJXlJyTYYx1C_E2a4cSSZ5/view?usp=sharing"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/1v5KSHqKAA5UrrJ5I2jz8u-G5MvAjdyYf/view?usp=sharing"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSc_-1P2zzS4b8BNBGS8f6p4dBBYY3eRL9TJle-8M4X-Ii6tqA/viewform?usp=sharing&ouid=112329134223526560285"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeG_KgptpC9RRMCo7KeYTc8_xgor7KIK01lLzqqmPfxuRWuOw/viewform"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/1GwhrQLd5A4oFiiDjijKHVUpUD0OKoNte/view?usp=sharing"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/1rAuGIsHU0sWkhVzz2Pxv-FHLE-K2Rg9L/view?usp=sharing"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeG_KgptpC9RRMCo7KeYTc8_xgor7KIK01lLzqqmPfxuRWuOw/viewform"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1YH8VnwAWfk8pxf8MfvU3VX_YZdp8cJAI/view?usp=sharing"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1cQc8bnFcBD4SEoctquiVxuwyH7qgZOkc/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/1qjFQs_AUQDbpYtIme_wGbEsOeQzP2m75/view?usp=sharing"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://forms.gle/2rwjqw1zPJisb1xt5"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1YH8VnwAWfk8pxf8MfvU3VX_YZdp8cJAI/view?usp=sharing"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1cQc8bnFcBD4SEoctquiVxuwyH7qgZOkc/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/1qjFQs_AUQDbpYtIme_wGbEsOeQzP2m75/view?usp=sharing"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://forms.gle/LNNot81isHKGJANZ9"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "Alemania",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTRARSE",
+        "https://forms.gle/A98cv8v9vczi3U7d7"
+      ],
+      [
+        "Inglés",
+        "https://drive.google.com/file/d/1P9FtK55zOnudZS5q49LJj0qk0wU-zlpJ/view?usp=sharing"
+      ],
+      [
+        "Español",
+        "https://drive.google.com/file/d/1NW0dj1KC99xJhXBqORaCclKFKP-Ecte7/view?usp=sharing"
+      ],
+      [
+        "Portugalés",
+        "https://drive.google.com/file/d/1QRO0QNP38kTlo2TQs7CwnVLZ_Q57RR15/view?usp=sharing"
+      ],
+      [
+        "Italiano",
+        "https://drive.google.com/file/d/1JI-kH0mW0qFgt0S3LvgAa5cqcFAmcwTU/view?usp=sharing"
+      ],
+      [
+        "REGISTRARSE",
+        "https://forms.gle/pkRrgSnYZ6YN1FsZ9"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/events/#content"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/events/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#european-conference-event"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/events/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#spanish-conference-event"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/events/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#italian-conference-event"
+      ],
+      [
+        "REGISTRARSE",
+        "https://lifeforall-europe.org/es/events/#"
+      ],
+      [
+        "MÁS",
+        "https://lifeforall-europe.org/es/events/#european-conference-event"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--frota-code",
+    "url": "https://lifeforall-europe.org/es/frota-code/",
+    "lang": "es-ES",
+    "template": "landing / program page",
+    "title": "Frota CODE – Life for All Europe",
+    "title_len": 32,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/frota-code/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Frota CODE (hidden)",
+      "  h2 PAGE INACCESSIBLE"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/frota-code/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/frota-code/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/frota-code/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/frota-code/"
+      }
+    ],
+    "words": 5,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [
+      [
+        "Controle de Saídas",
+        "https://forms.gle/KxcGJ3T8Fa7C6d6d6"
+      ],
+      [
+        "Controle de Chegadas",
+        "https://forms.gle/ea1KKtGnPphTqcHJ7"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/frota-code/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--offers",
+    "url": "https://lifeforall-europe.org/es/offers/",
+    "lang": "es-ES",
+    "template": "landing / program page",
+    "title": "Offers – Life for All Europe",
+    "title_len": 28,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/offers/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Your support make us grow"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/offers/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/offers/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/offers/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/offers/"
+      }
+    ],
+    "words": 42,
+    "forms": [],
+    "iframes": [],
+    "media": [
+      {
+        "tag": "video",
+        "src": "http://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=0,8",
+        "autoplay": true,
+        "controls": false
+      },
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=8",
+        "autoplay": true,
+        "controls": false
+      }
+    ],
+    "ctas": [
+      [
+        "DONATE",
+        "https://donate.stripe.com/8wM7vp3YEa8XaDC144"
+      ]
+    ],
+    "external_main": [
+      [
+        "DONATE",
+        "https://donate.stripe.com/8wM7vp3YEa8XaDC144"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/offers/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--photo-gallery",
+    "url": "https://lifeforall-europe.org/es/photo-gallery/",
+    "lang": "es-ES",
+    "template": "gallery",
+    "title": "Photo Gallery – Life for All Europe",
+    "title_len": 35,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/photo-gallery/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 pHOTO gALLERY"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/photo-gallery/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/photo-gallery/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/photo-gallery/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/photo-gallery/"
+      }
+    ],
+    "words": 5,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ]
+    ],
+    "external_main": [],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/photo-gallery/#content"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/es/photo-gallery/#gallery-container"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--privacy-policy",
+    "url": "https://lifeforall-europe.org/es/privacy-policy/",
+    "lang": "es-ES",
+    "template": "legal",
+    "title": "Privacy Policy​ – Life for All Europe",
+    "title_len": 37,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/privacy-policy/",
+    "robots": "max-image-preview:large",
+    "h1_count": 1,
+    "h1": [
+      "Privacy Policy​"
+    ],
+    "outline": [
+      "h1 Privacy Policy​",
+      "  h2 POLÍTICA DE PRIVACIDAD",
+      "  h2 1. Organization Details",
+      "  h2 2. What Personal Data We Collect",
+      "  h2 3. How We Collect Your Data",
+      "  h2 4. Why We Collect Your Data",
+      "  h2 5. Legal Basis for Processing",
+      "  h2 6. How Your Data Is Stored",
+      "  h2 7. How Long We Keep Your Data",
+      "  h2 8. Use of Cookies and Trackers",
+      "  h2 9. Photos and Videos",
+      "  h2 10. Consent on Registration Forms",
+      "  h2 11. Children’s Data and Parental Consent",
+      "  h2 12. Your Data Rights",
+      "  h2 13. Third Parties",
+      "  h2 14. Transparency",
+      "  h2 15. Changes to This Policy"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/privacy-policy/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/privacy-policy/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/privacy-policy/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/privacy-policy/"
+      }
+    ],
+    "words": 2006,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [
+      [
+        "https://policies.google.com/privacy",
+        "https://policies.google.com/privacy"
+      ],
+      [
+        "https://cloud.google.com/security/gdpr",
+        "https://cloud.google.com/security/gdpr"
+      ],
+      [
+        "https://www.whatsapp.com/legal/privacy-policy-eea",
+        "https://www.whatsapp.com/legal/privacy-policy-eea"
+      ],
+      [
+        "www.cnpd.pt",
+        "http://www.cnpd.pt/"
+      ],
+      [
+        "https://policies.google.com/privacy",
+        "https://policies.google.com/privacy"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/privacy-policy/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 10,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--resources",
+    "url": "https://lifeforall-europe.org/es/resources/",
+    "lang": "es-ES",
+    "template": "resource-library",
+    "title": "Resources – Life for All Europe",
+    "title_len": 31,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/resources/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Recursos",
+      "  h2 UTILITIES",
+      "  h2 CONFERENCES"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/resources/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/resources/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/resources/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/resources/"
+      }
+    ],
+    "words": 41,
+    "forms": [],
+    "iframes": [],
+    "media": [
+      {
+        "tag": "video",
+        "src": "http://lifeforall-europe.org/wp-content/uploads/2025/05/Banner-Video-Resources.mp4#t=0,5",
+        "autoplay": true,
+        "controls": false
+      }
+    ],
+    "ctas": [],
+    "external_main": [
+      [
+        "",
+        "https://drive.google.com/drive/folders/1fm5QTZPWMV5PvDTIJEfTAUZPEMXe6h9r?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1HFslWtzgLRHGx6-CoZcf8Z77XHKlhmBe?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1cnYFsXP4rSJZOo5Mz9vLhFweQ9h2jCFS"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1S5HD7RXpoXYyuI6PTSxLsu2-oEtUO5yO"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1Y7NFWScMO4j3PLHeIPpx_ACWNB40KoYn?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1rcJC-4G7dqSFuE5WLB-FfHL-aKhX0-yi?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1LgPvVf1RfeX77ParL2i5WtTvctoQ4Aa7?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/14_x5Hm2PurMXYwMUE48cX0d6BoTdsvxP?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/13rEq7ULXjjeb3RHu7SjFLyaROVMAJXhe?usp=drive_link"
+      ],
+      [
+        "Éxodo banner",
+        "https://drive.google.com/drive/folders/12EPiMLrkFw5lPLqCEQoFcywaye4SSipc"
+      ],
+      [
+        "Genesis banner",
+        "https://drive.google.com/drive/folders/1O3lCIgcixXRK_WSqUud4bznUt91wDer8"
+      ],
+      [
+        "Buscadores photo banner",
+        "https://drive.google.com/drive/folders/1W75AiCEf09jugafxbGab9pTVc47_FMT8?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1V12ysdj7Se7B20wLP3YjRWNd8I1OCgxD?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1qLBv5fot-8-S0Qrcc5GrzDHBYMSdZNT-?usp=drive_link"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/resources/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "es--terms-of-service",
+    "url": "https://lifeforall-europe.org/es/terms-of-service/",
+    "lang": "es-ES",
+    "template": "legal",
+    "title": "Terms of Service – Life for All Europe",
+    "title_len": 38,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/es/terms-of-service/",
+    "robots": "max-image-preview:large",
+    "h1_count": 1,
+    "h1": [
+      "Condiciones de uso"
+    ],
+    "outline": [
+      "h1 Condiciones de uso",
+      "  h2 CONDICIONES DE USO",
+      "  h2 1. Quiénes somos",
+      "  h2 2. Servicios que ofrecemos",
+      "  h2 3. Elegibilidad y menores",
+      "  h2 4. Responsabilidades del usuario",
+      "  h2 5. Registro de eventos y pago",
+      "  h2 6. Registro de varios participantes",
+      "  h2 7. Derecho de revocación (Derechos de los Consumidores de la UE)",
+      "  h2 8. Cancelaciones y devoluciones",
+      "  h2 9. Limitación de la responsabilidad",
+      "  h2 10. Intellectual Property",
+      "  h2 11. Personal Data and Privacy",
+      "  h2 12. Modifications to These Terms",
+      "  h2 13. Governing Law and Jurisdiction",
+      "  h2 14. Disclaimers",
+      "  h2 15. Contact Information"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/terms-of-service/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/terms-of-service/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/terms-of-service/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/terms-of-service/"
+      }
+    ],
+    "words": 1511,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [],
+    "internal_main": [
+      [
+        "Ir al contenido",
+        "https://lifeforall-europe.org/es/terms-of-service/#content"
+      ],
+      [
+        "Política de privacidad",
+        "https://lifeforall-europe.org/es/privacy-policy/"
+      ],
+      [
+        "Política de privacidad",
+        "https://lifeforall-europe.org/es/privacy-policy/"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "events",
+    "url": "https://lifeforall-europe.org/events/",
+    "lang": "en-GB",
+    "template": "events-listing",
+    "title": "Events – Life for All Europe",
+    "title_len": 28,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/events/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 EUROPEAN CONFERENCE",
+      "  h2 2026",
+      "  h2 EVENTS",
+      "  h2 SPAIN CONFERENCE",
+      "  h2 2025",
+      "  h2 ITALY CONFERENCE",
+      "  h2 2025",
+      "  h2 EUROPEAN CONFERENCE",
+      "  h2 2026",
+      "  h2  (hidden)",
+      "  h2 Connected Women​ | Spain (hidden)",
+      "  h2 TROOPS & CAPTAINS (hidden)",
+      "  h2 Northern Portugal Conference (hidden)",
+      "  h2 GERMAN CONFERENCE (hidden)",
+      "  h2 Training Center for Servants (hidden)",
+      "  h2 Connected Women (hidden)",
+      "  h2 FELLOWSHIP IN VALENCIA",
+      "  h2 SPANISH CONFERENCE",
+      "  h2 ITALIAN CONFERENCE (hidden)",
+      "  h2 POSITIVE AGENDA - SPAIN​ (hidden)",
+      "  h2 EUROPEAN CONFERENCE (hidden)"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/events/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/events/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/events/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/events/"
+      }
+    ],
+    "words": 37,
+    "forms": [],
+    "iframes": [],
+    "media": [
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Video-Banner-Events.mp4#t=0,5",
+        "autoplay": true,
+        "controls": false
+      },
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/04/Video-Banner-Events.mp4#t=0,5",
+        "autoplay": true,
+        "controls": false
+      }
+    ],
+    "ctas": [
+      [
+        "REGISTER",
+        "https://forms.gle/2rwjqw1zPJisb1xt5"
+      ]
+    ],
+    "external_main": [
+      [
+        "English",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1O1F23dPU2dGz5W45nfpePWuLR8WlT2ok/view?usp=sharing"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1xgFcAvxsEjiw2bF9pLhtdf08X-Yopt9N/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/19TFkfNXvjDyJXlJyTYYx1C_E2a4cSSZ5/view?usp=sharing"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/1v5KSHqKAA5UrrJ5I2jz8u-G5MvAjdyYf/view?usp=sharing"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSc_-1P2zzS4b8BNBGS8f6p4dBBYY3eRL9TJle-8M4X-Ii6tqA/viewform?usp=sharing&ouid=112329134223526560285"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeG_KgptpC9RRMCo7KeYTc8_xgor7KIK01lLzqqmPfxuRWuOw/viewform"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/1GwhrQLd5A4oFiiDjijKHVUpUD0OKoNte/view?usp=sharing"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/1rAuGIsHU0sWkhVzz2Pxv-FHLE-K2Rg9L/view?usp=sharing"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeG_KgptpC9RRMCo7KeYTc8_xgor7KIK01lLzqqmPfxuRWuOw/viewform"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1YH8VnwAWfk8pxf8MfvU3VX_YZdp8cJAI/view?usp=sharing"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1cQc8bnFcBD4SEoctquiVxuwyH7qgZOkc/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/1qjFQs_AUQDbpYtIme_wGbEsOeQzP2m75/view?usp=sharing"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://forms.gle/2rwjqw1zPJisb1xt5"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1YH8VnwAWfk8pxf8MfvU3VX_YZdp8cJAI/view?usp=sharing"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1cQc8bnFcBD4SEoctquiVxuwyH7qgZOkc/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/1qjFQs_AUQDbpYtIme_wGbEsOeQzP2m75/view?usp=sharing"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://forms.gle/LNNot81isHKGJANZ9"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfE1KSy0R5IEew92g2AoGq7kxfVNVDc6TkbFzs1vN-MMbkmQA/viewform"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1rBjlhqC8qZYj7tY8Kov6WwOH8mLKBH5t/view"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1LB3-iskeYEMWhAByDfdwQdmbzpVUeGmD/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "German",
+        "https://drive.google.com/file/d/141EHrDV8G_b2q-wGWAN-9NecQVqwCUWx/view"
+      ],
+      [
+        "REGISTER",
+        "https://forms.gle/A98cv8v9vczi3U7d7"
+      ],
+      [
+        "English",
+        "https://drive.google.com/file/d/1P9FtK55zOnudZS5q49LJj0qk0wU-zlpJ/view?usp=sharing"
+      ],
+      [
+        "Spanish",
+        "https://drive.google.com/file/d/1NW0dj1KC99xJhXBqORaCclKFKP-Ecte7/view?usp=sharing"
+      ],
+      [
+        "Portuguese",
+        "https://drive.google.com/file/d/1QRO0QNP38kTlo2TQs7CwnVLZ_Q57RR15/view?usp=sharing"
+      ],
+      [
+        "Italian",
+        "https://drive.google.com/file/d/1JI-kH0mW0qFgt0S3LvgAa5cqcFAmcwTU/view?usp=sharing"
+      ],
+      [
+        "REGISTER",
+        "https://forms.gle/pkRrgSnYZ6YN1FsZ9"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/events/#content"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/events/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#european-conference-event"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/events/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#spanish-conference-event"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/events/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#italian-conference-event"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/events/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#european-conference-event"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "frota-code",
+    "url": "https://lifeforall-europe.org/frota-code/",
+    "lang": "en-GB",
+    "template": "landing / program page",
+    "title": "Frota CODE – Life for All Europe",
+    "title_len": 32,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/frota-code/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Frota CODE (hidden)",
+      "  h2 PAGE INACCESSIBLE"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/frota-code/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/frota-code/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/frota-code/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/frota-code/"
+      }
+    ],
+    "words": 5,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [
+      [
+        "Controle de Saídas",
+        "https://forms.gle/KxcGJ3T8Fa7C6d6d6"
+      ],
+      [
+        "Controle de Chegadas",
+        "https://forms.gle/ea1KKtGnPphTqcHJ7"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/frota-code/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "home",
+    "url": "https://lifeforall-europe.org/",
+    "lang": "en-GB",
+    "template": "home",
+    "title": "Life for All Europe",
+    "title_len": 19,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 THE PLACE TO FIND THE WORDS THAT MAKE YOU FEEL THE PRESENCE OF GOD",
+      "  h2 Check out our prominent activities",
+      "  h2 Join us in sharing God’s love and transforming lives across Europe.",
+      "  h2 EVENTS (hidden)",
+      "  h2 EUROPEAN CONFERENCE (hidden)",
+      "  h2 POSITIVE AGENDA - SPAIN​ (hidden)",
+      "  h2 EUROPEAN CONFERENCE (hidden)",
+      "  h2 POSITIVE AGENDA - SPAIN​ (hidden)"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/"
+      }
+    ],
+    "words": 141,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "About Us",
+        "https://lifeforall-europe.org/about-us/"
+      ]
+    ],
+    "external_main": [
+      [
+        "IMMERSION",
+        "https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/#content"
+      ],
+      [
+        "LFAE logo with shadows",
+        "https://lifeforall-europe.org/"
+      ],
+      [
+        "EVENTS",
+        "https://lifeforall-europe.org/events/"
+      ],
+      [
+        "PHOTOS",
+        "https://lifeforall-europe.org/photo-gallery"
+      ],
+      [
+        "OFFERS",
+        "https://lifeforall-europe.org/offers/"
+      ],
+      [
+        "RESOURCES",
+        "https://lifeforall-europe.org/resources/"
+      ],
+      [
+        "About Us",
+        "https://lifeforall-europe.org/about-us/"
+      ],
+      [
+        "EVENTS",
+        "https://lifeforall-europe.org/events/"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#connected-women-conference-event"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#german-conference-event"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#connected-women-conference-event"
+      ],
+      [
+        "REGISTER",
+        "https://lifeforall-europe.org/#"
+      ],
+      [
+        "MORE",
+        "https://lifeforall-europe.org/events/#german-conference-event"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "offers",
+    "url": "https://lifeforall-europe.org/offers/",
+    "lang": "en-GB",
+    "template": "landing / program page",
+    "title": "Offers – Life for All Europe",
+    "title_len": 28,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/offers/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Your support make us grow"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/offers/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/offers/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/offers/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/offers/"
+      }
+    ],
+    "words": 42,
+    "forms": [],
+    "iframes": [],
+    "media": [
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=0,8",
+        "autoplay": true,
+        "controls": false
+      },
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/05/Offers-Banner-Video.mp4#t=8",
+        "autoplay": true,
+        "controls": false
+      }
+    ],
+    "ctas": [
+      [
+        "DONATE",
+        "https://donate.stripe.com/8wM7vp3YEa8XaDC144"
+      ]
+    ],
+    "external_main": [
+      [
+        "DONATE",
+        "https://donate.stripe.com/8wM7vp3YEa8XaDC144"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/offers/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "photo-gallery",
+    "url": "https://lifeforall-europe.org/photo-gallery/",
+    "lang": "en-GB",
+    "template": "gallery",
+    "title": "Photo Gallery – Life for All Europe",
+    "title_len": 35,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/photo-gallery/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 pHOTO gALLERY"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/photo-gallery/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/photo-gallery/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/photo-gallery/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/photo-gallery/"
+      }
+    ],
+    "words": 5,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ]
+    ],
+    "external_main": [],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/photo-gallery/#content"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ],
+      [
+        "",
+        "https://lifeforall-europe.org/photo-gallery/#gallery-container"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "privacy-policy",
+    "url": "https://lifeforall-europe.org/privacy-policy/",
+    "lang": "en-GB",
+    "template": "legal",
+    "title": "Privacy Policy​ – Life for All Europe",
+    "title_len": 37,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/privacy-policy/",
+    "robots": "max-image-preview:large",
+    "h1_count": 1,
+    "h1": [
+      "Privacy Policy​"
+    ],
+    "outline": [
+      "h1 Privacy Policy​",
+      "  h2 PRIVACY POLICY",
+      "  h2 1. Organization Details",
+      "  h2 2. What Personal Data We Collect",
+      "  h2 3. How We Collect Your Data",
+      "  h2 4. Why We Collect Your Data",
+      "  h2 5. Legal Basis for Processing",
+      "  h2 6. How Your Data Is Stored",
+      "  h2 7. How Long We Keep Your Data",
+      "  h2 8. Use of Cookies and Trackers",
+      "  h2 9. Photos and Videos",
+      "  h2 10. Consent on Registration Forms",
+      "  h2 11. Children’s Data and Parental Consent",
+      "  h2 12. Your Data Rights",
+      "  h2 13. Third Parties",
+      "  h2 14. Transparency",
+      "  h2 15. Changes to This Policy"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/privacy-policy/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/privacy-policy/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/privacy-policy/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/privacy-policy/"
+      }
+    ],
+    "words": 2002,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [
+      [
+        "https://policies.google.com/privacy",
+        "https://policies.google.com/privacy"
+      ],
+      [
+        "https://cloud.google.com/security/gdpr",
+        "https://cloud.google.com/security/gdpr"
+      ],
+      [
+        "https://www.whatsapp.com/legal/privacy-policy-eea",
+        "https://www.whatsapp.com/legal/privacy-policy-eea"
+      ],
+      [
+        "www.cnpd.pt",
+        "http://www.cnpd.pt/"
+      ],
+      [
+        "https://policies.google.com/privacy",
+        "https://policies.google.com/privacy"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/privacy-policy/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 10,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "resources",
+    "url": "https://lifeforall-europe.org/resources/",
+    "lang": "en-GB",
+    "template": "resource-library",
+    "title": "Resources – Life for All Europe",
+    "title_len": 31,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/resources/",
+    "robots": "max-image-preview:large",
+    "h1_count": 0,
+    "h1": [],
+    "outline": [
+      "  h2 Resources",
+      "  h2 UTILITIES",
+      "  h2 CONFERENCES"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/resources/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/resources/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/resources/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/resources/"
+      }
+    ],
+    "words": 41,
+    "forms": [],
+    "iframes": [],
+    "media": [
+      {
+        "tag": "video",
+        "src": "https://lifeforall-europe.org/wp-content/uploads/2025/05/Banner-Video-Resources.mp4#t=0,5",
+        "autoplay": true,
+        "controls": false
+      }
+    ],
+    "ctas": [],
+    "external_main": [
+      [
+        "",
+        "https://drive.google.com/drive/folders/1fm5QTZPWMV5PvDTIJEfTAUZPEMXe6h9r?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1HFslWtzgLRHGx6-CoZcf8Z77XHKlhmBe?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1cnYFsXP4rSJZOo5Mz9vLhFweQ9h2jCFS"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1S5HD7RXpoXYyuI6PTSxLsu2-oEtUO5yO"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1Y7NFWScMO4j3PLHeIPpx_ACWNB40KoYn?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1rcJC-4G7dqSFuE5WLB-FfHL-aKhX0-yi?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1LgPvVf1RfeX77ParL2i5WtTvctoQ4Aa7?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/14_x5Hm2PurMXYwMUE48cX0d6BoTdsvxP?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/13rEq7ULXjjeb3RHu7SjFLyaROVMAJXhe?usp=drive_link"
+      ],
+      [
+        "Éxodo banner",
+        "https://drive.google.com/drive/folders/12EPiMLrkFw5lPLqCEQoFcywaye4SSipc"
+      ],
+      [
+        "Genesis banner",
+        "https://drive.google.com/drive/folders/1O3lCIgcixXRK_WSqUud4bznUt91wDer8"
+      ],
+      [
+        "Buscadores photo banner",
+        "https://drive.google.com/drive/folders/1W75AiCEf09jugafxbGab9pTVc47_FMT8?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1V12ysdj7Se7B20wLP3YjRWNd8I1OCgxD?usp=drive_link"
+      ],
+      [
+        "",
+        "https://drive.google.com/drive/folders/1qLBv5fot-8-S0Qrcc5GrzDHBYMSdZNT-?usp=drive_link"
+      ]
+    ],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/resources/#content"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 1,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  },
+  {
+    "page": "terms-of-service",
+    "url": "https://lifeforall-europe.org/terms-of-service/",
+    "lang": "en-GB",
+    "template": "legal",
+    "title": "Terms of Service – Life for All Europe",
+    "title_len": 38,
+    "description": null,
+    "canonical": "https://lifeforall-europe.org/terms-of-service/",
+    "robots": "max-image-preview:large",
+    "h1_count": 1,
+    "h1": [
+      "Terms of Service"
+    ],
+    "outline": [
+      "h1 Terms of Service",
+      "  h2 TERMS OF SERVICE",
+      "  h2 1. Who We Are",
+      "  h2 2. Services We Provide",
+      "  h2 3. Eligibility & Minors",
+      "  h2 4. User Responsibilities",
+      "  h2 5. Event Registration and Payment",
+      "  h2 6. Registration of Multiple Participants",
+      "  h2 7. Right of Withdrawal (EU Consumer Rights)",
+      "  h2 8. Cancellation and Refunds",
+      "  h2 9. Limitation of Liability",
+      "  h2 10. Intellectual Property",
+      "  h2 11. Personal Data and Privacy",
+      "  h2 12. Modifications to These Terms",
+      "  h2 13. Governing Law and Jurisdiction",
+      "  h2 14. Disclaimers",
+      "  h2 15. Contact Information"
+    ],
+    "heading_skips": [],
+    "og": false,
+    "og_image": null,
+    "twitter": false,
+    "jsonld_types": [],
+    "hreflang": [
+      {
+        "lang": "en-GB",
+        "href": "https://lifeforall-europe.org/terms-of-service/"
+      },
+      {
+        "lang": "es-ES",
+        "href": "https://lifeforall-europe.org/es/terms-of-service/"
+      },
+      {
+        "lang": "en",
+        "href": "https://lifeforall-europe.org/terms-of-service/"
+      },
+      {
+        "lang": "es",
+        "href": "https://lifeforall-europe.org/es/terms-of-service/"
+      }
+    ],
+    "words": 1377,
+    "forms": [],
+    "iframes": [],
+    "media": [],
+    "ctas": [],
+    "external_main": [],
+    "internal_main": [
+      [
+        "Skip to content",
+        "https://lifeforall-europe.org/terms-of-service/#content"
+      ],
+      [
+        "Privacy Policy",
+        "https://lifeforall-europe.org/privacy-policy"
+      ],
+      [
+        "Privacy Policy",
+        "https://lifeforall-europe.org/privacy-policy"
+      ]
+    ],
+    "mobile": {
+      "horizontal_overflow_px": 0,
+      "small_tap_targets": 3,
+      "menu": {
+        "toggle_found": false
+      }
+    },
+    "dup_title": true,
+    "dup_description": false
+  }
+]

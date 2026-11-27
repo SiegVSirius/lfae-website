@@ -1,0 +1,72 @@
+---
+/** Resource library: links to Google Drive folders, grouped by category (DECISIONS §12). */
+import PageHeader from '@/components/sections/PageHeader.astro';
+import Badge from '@/components/ui/Badge.astro';
+import Card from '@/components/ui/Card.astro';
+import CardGrid from '@/components/ui/CardGrid.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+import { getResources } from '@/lib/content';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const resources = await getResources(locale);
+const categories = ['utilities', 'music', 'conferences', 'programs'] as const;
+const groups = categories
+  .map((category) => ({ category, items: resources.filter((r) => r.data.category === category) }))
+  .filter((g) => g.items.length > 0);
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={{ key: 'resources' }}
+  title={t('page.resources.title')}
+  description={t('page.resources.description')}
+>
+  <PageHeader
+    locale={locale}
+    title={t('page.resources.title')}
+    intro={t('page.resources.intro')}
+    placeholder
+  />
+  <div class="container section">
+    {groups.length === 0 && <p>{t('page.resources.empty')}</p>}
+    {groups.map((g) => (
+      <section aria-labelledby={`cat-${g.category}`}>
+        <h2 id={`cat-${g.category}`}>{t(`resources.category.${g.category}`)}</h2>
+        <CardGrid>
+          {g.items.map((r) => (
+            <li>
+              <Card
+                href={r.data.url}
+                title={r.data.title[locale] ?? r.data.title.pt}
+                headingLevel={3}
+                external
+                externalLabel={t('a11y.externalSite')}
+              >
+                <Fragment slot="meta">
+                  {r.data.sample && <Badge tone="muted">{t('sample.badge')}</Badge>}
+                </Fragment>
+                {r.data.description?.[locale] && <p>{r.data.description[locale]}</p>}
+                <p class="resource__hint">{t('resources.open')}</p>
+              </Card>
+            </li>
+          ))}
+        </CardGrid>
+      </section>
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-5) var(--space-7);
+  }
+  .resource__hint {
+    color: var(--color-text-muted);
+  }
+</style>

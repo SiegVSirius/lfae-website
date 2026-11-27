@@ -1,0 +1,106 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import PageHeader from '@/components/sections/PageHeader.astro';
+import ExternalLink from '@/components/ui/ExternalLink.astro';
+import Prose from '@/components/ui/Prose.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import type { Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { localizePath, useTranslations } from '@/i18n/utils';
+import { mapsUrl, serviceLabel } from '@/lib/churches';
+import { churchLd } from '@/lib/jsonld';
+import { site } from '@/lib/site';
+
+interface Props {
+  locale: Locale;
+  church: CollectionEntry<'churches'>;
+}
+const { locale, church } = Astro.props;
+const t = useTranslations(locale);
+const d = church.data;
+const routeRef: RouteRef = { key: 'churchDetail', slugs: d.slug, id: church.id };
+const name = d.name[locale] ?? d.name.pt;
+const url = new URL(localizePath(routeRef, locale) ?? '/', Astro.site ?? Astro.url.origin).href;
+const hasContact = Boolean(d.contact?.name || d.contact?.phone || d.contact?.email);
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={routeRef}
+  title={name}
+  description={`${name} — ${d.address}`}
+  jsonLd={churchLd(church, locale, url)}
+>
+  <PageHeader
+    locale={locale}
+    title={name}
+    intro={d.country[locale] ?? d.country.pt}
+    placeholder={d.sample}
+    sample={d.sample}
+  />
+  <div class="container section">
+    <dl class="facts">
+      <div>
+        <dt>{t('church.address')}</dt>
+        <dd>
+          {d.address}
+          <br />
+          <ExternalLink href={mapsUrl(d.address, d.coordinates)} locale={locale}>
+            {t('church.directions')}
+          </ExternalLink>
+        </dd>
+      </div>
+      {d.services.length > 0 && (
+        <div>
+          <dt>{t('church.services')}</dt>
+          {d.services.map((s) => (
+            <dd>{serviceLabel(s, t)}</dd>
+          ))}
+        </div>
+      )}
+      <div>
+        <dt>{t('church.contact')}</dt>
+        {hasContact ? (
+          <dd>
+            {d.contact?.name}
+            {d.contact?.phone && (
+              <>
+                <br />
+                <a href={`tel:${d.contact.phone.replace(/\s+/g, '')}`}>{d.contact.phone}</a>
+              </>
+            )}
+            {d.contact?.email && (
+              <>
+                <br />
+                <a href={`mailto:${d.contact.email}`}>{d.contact.email}</a>
+              </>
+            )}
+          </dd>
+        ) : (
+          <dd>
+            {t('church.contactFallback')} <a href={`mailto:${site.email}`}>{site.email}</a>
+          </dd>
+        )}
+      </div>
+    </dl>
+    <Prose text={d.description?.[locale]} />
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+  .facts {
+    display: grid;
+    gap: var(--space-5);
+    max-width: var(--measure);
+  }
+  .facts dt {
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .facts dd {
+    margin: 0;
+  }
+</style>

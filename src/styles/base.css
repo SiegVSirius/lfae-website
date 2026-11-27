@@ -1,0 +1,171 @@
+/* Reset, base typography, focus and motion. Values come from tokens.css only. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--size-header) + var(--space-4));
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  font-weight: var(--weight-regular);
+  color: var(--color-text);
+  background: var(--color-bg);
+  text-rendering: optimizeLegibility;
+}
+
+main {
+  flex: 1 0 auto;
+  padding-bottom: var(--space-9);
+}
+/* A full-bleed navy band at the end of a page meets the (navy) footer directly. */
+main:has(> .surface-inverse:last-child) {
+  padding-bottom: 0;
+}
+
+main:focus {
+  outline: none; /* programmatic focus target of the skip link only */
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: var(--leading-tight);
+  margin: 0 0 var(--space-4);
+  /* Brand: sentence case only — never text-transform headings. */
+}
+h1 {
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+}
+h2 {
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  margin-top: var(--space-7);
+}
+h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  margin-top: var(--space-6);
+}
+h4 {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+}
+
+p,
+ul,
+ol,
+dl,
+blockquote {
+  margin: 0 0 var(--space-4);
+}
+
+strong,
+b {
+  font-weight: var(--weight-semibold);
+}
+
+a {
+  color: var(--color-link);
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--border-thin);
+  text-underline-offset: var(--underline-offset);
+}
+a:hover {
+  color: var(--color-link-hover);
+  text-decoration-thickness: var(--border-thick);
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Visible focus everywhere (WCAG 2.4.7 / 2.4.11). Dark surfaces set `.surface-inverse`. */
+:focus-visible {
+  outline: var(--focus-width) solid var(--focus-color);
+  outline-offset: var(--focus-offset);
+}
+.surface-inverse :focus-visible {
+  outline-color: var(--focus-color-inverse);
+}
+
+.surface-inverse {
+  background: var(--color-bg-inverse);
+  color: var(--color-text-inverse);
+}
+.surface-inverse a {
+  color: var(--color-link-inverse);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+@media (min-width: 48rem) {
+  .container {
+    padding-inline: var(--gutter-wide);
+  }
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+/* Reduced motion: disable animations, transitions and smooth scrolling. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

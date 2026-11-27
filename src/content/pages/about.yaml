@@ -1,0 +1,20 @@
+# SAMPLE ENTRY (Phase 1) — fills the `about` route. Real text is migrated in Phase 2.
+sample: true
+title:
+  pt: Quem somos
+  es: Quiénes somos
+intro:
+  pt: '[Exemplo] Texto de abertura provisório da página "Quem somos".'
+  es: '[Ejemplo] Texto de apertura provisional de la página "Quiénes somos".'
+body:
+  pt: |-
+    Este texto é um exemplo e mostra como uma página editável é apresentada.
+
+    O conteúdo real (missão, visão, valores) será migrado na Fase 2 e revisto por um falante nativo.
+  es: |-
+    Este texto es un ejemplo y muestra cómo se presenta una página editable.
+
+    El contenido real (misión, visión, valores) se migrará en la Fase 2.
+seoDescription:
+  pt: 'Quem somos: a missão, a visão e os valores da Life for All Europe.'
+  es: 'Quiénes somos: la misión, la visión y los valores de Life for All Europe.'

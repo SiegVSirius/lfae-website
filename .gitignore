@@ -1,0 +1,38 @@
+# dependencies & build output
+node_modules/
+dist/
+.astro/
+
+# test & audit tooling output
+test-results/
+playwright-report/
+blob-report/
+.lighthouseci/
+
+# generated from brand/ and font packages by scripts/build-assets.mjs
+src/assets/brand/
+public/fonts/
+public/favicon.svg
+public/favicon.ico
+public/favicon-*.png
+public/apple-touch-icon.png
+public/site.webmanifest
+public/og-default.png
+
+# environment
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Heavy, regenerable audit artefacts (kept locally only; see docs/audit/README.md)
+docs/audit/**/*.png
+docs/audit/**/rendered.html
+docs/audit/lighthouse/*.html
+docs/audit/assets/**
+!docs/audit/assets/manifest.json

@@ -1,0 +1,22 @@
+# SAMPLE ENTRY (Phase 1) — not real content.
+# Only Portuguese on purpose: shows that an untranslated event is hidden from the Spanish list
+# (Spanish events page shows the empty state) and that the language switcher falls back.
+sample: true
+title:
+  pt: '[Exemplo] Conferência Europeia 2027'
+slug:
+  pt: exemplo-conferencia-europeia-2027
+summary:
+  pt: 'Evento de exemplo para testar a lista, a página de detalhe e as inscrições.'
+description:
+  pt: |-
+    Este é um evento de exemplo. Não é real.
+
+    Serve para mostrar como aparecem a data, o local, o estado das inscrições e o botão de inscrição.
+startDate: 2027-08-20
+endDate: 2027-08-22
+location:
+  pt: 'Torres Vedras, Portugal'
+church: sample-church
+status: open
+registrationUrl: 'https://example.org/inscricao-exemplo'

@@ -1,0 +1,151 @@
+{
+  "violations": [
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodes": 12,
+      "examples": [
+        {
+          "target": ".elementor-element-b5d42c5",
+          "html": "<a class=\"elementor-element el...\" data-id=\"b5d42c5\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_backgro...\" data-folderid=\"1DbzGZiBn_KmsH87JIwa...\" href=\"#gallery-container\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-5b2e263",
+          "html": "<a class=\"elementor-element el...\" data-id=\"5b2e263\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_backgro...\" data-folderid=\"1lfFwf285p7pXh-raBYD...\" href=\"#gallery-container\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-9924d95",
+          "html": "<a class=\"elementor-element el...\" data-id=\"9924d95\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_backgro...\" data-folderid=\"1Z1ZH9_rHF0IJnySePFs...\" href=\"#gallery-container\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-4cc362e",
+          "html": "<a class=\"elementor-element el...\" data-id=\"4cc362e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_backgro...\" data-folderid=\"18E1pG-xsPMV6YSC7fA7...\" href=\"#gallery-container\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-97e5f3f",
+          "html": "<a class=\"elementor-element el...\" data-id=\"97e5f3f\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_backgro...\" data-folderid=\"1_sgI0VSZVnLO4qE9zAQ...\" href=\"#gallery-container\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-ea4367f",
+          "html": "<a class=\"elementor-element el...\" data-id=\"ea4367f\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_backgro...\" data-folderid=\"1oEIdOaDjg7oe6ghc0iz...\" href=\"#gallery-container\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-f7a8405 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://www.youtube.com/@lifeforall-europe\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        },
+        {
+          "target": ".elementor-element-02d5198 > .elementor-widget-container > a[target=\"_blank\"]",
+          "html": "<a href=\"https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV?si=e917c9db1d3649ba\" target=\"_blank\">",
+          "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": "html",
+          "html": "<html lang=\"en-GB\">",
+          "summary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": 1,
+      "examples": [
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix all of the following:\n  aria-labelledby attribute is not well supported on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": "critical",
+      "help": "IDs used in ARIA and labels must be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/duplicate-id-aria?application=axeAPI",
+      "tags": [
+        "cat.parsing",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-8.2.1"
+      ],
+      "nodes": 4,
+      "examples": [
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-toggle[aria-controls=\"menubar-136\"][aria-label=\"Menu Toggle\"]",
+          "html": "<button class=\"e-n-menu-toggle\" id=\"menu-toggle-136\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"menubar-136\" aria-label=\"Menu Toggle\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menu-toggle-136"
+        },
+        {
+          "target": ".elementor-sticky--active > .e-con-inner > .elementor-element-463c9be.header-menu[data-id=\"463c9be\"] > .elementor-element-8258e4a.menu-desp.e-n-menu-none > .elementor-widget-container > nav > .e-n-menu-wrapper[aria-labelledby=\"menu-toggle-136\"]",
+          "html": "<div class=\"e-n-menu-wrapper\" id=\"menubar-136\" aria-labelledby=\"menu-toggle-136\" style=\"--n-menu-dropdown-content-box-height: 0; --stretch-width: 1440px; --stretch-left: -195.8125px;\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: menubar-136"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-click.e-n-menu-title.elementor-animation-shrink > .e-n-menu-dropdown-icon[aria-controls=\"e-n-menu-content-1366\"][data-focus-index=\"6\"]",
+          "html": "<button id=\"e-n-menu-dropdown-icon-1366\" class=\"e-n-menu-dropdown-icon e-focus\" data-tab-index=\"6\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"e-n-menu-content-1366\" data-focus-index=\"6\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-dropdown-icon-1366"
+        },
+        {
+          "target": "ul[data-page-x=\"\"] > .e-n-menu-item:nth-child(6) > .e-n-menu-content > .elementor-element-ea68596[aria-labelledby=\"e-n-menu-dropdown-icon-1366\"][data-id=\"ea68596\"]",
+          "html": "<div id=\"e-n-menu-content-136...\" data-tab-index=\"6\" aria-labelledby=\"e-n-menu-dropdown-ic...\" class=\"elementor-element el...\" data-id=\"ea68596\" data-element_type=\"container\" data-e-type=\"container\" style=\"position: var(--posi...\">",
+          "summary": "Fix any of the following:\n  Document has multiple elements referenced with ARIA with the same id attribute: e-n-menu-content-1366"
+        }
+      ]
+    }
+  ],
+  "passes": 36
+}

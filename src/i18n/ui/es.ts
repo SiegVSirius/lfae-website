@@ -1,0 +1,159 @@
+import type { UiStrings } from './pt';
+
+/** UI strings — Spanish (Spain). Must define every key of the Portuguese set. */
+export const es = {
+  'site.name': 'Life for All Europe',
+  'site.tagline': 'Iglesias y comunidad cristiana en Europa',
+  'site.description':
+    'Life for All Europe: iglesias en Portugal, España y Alemania, conferencias, formación misionera y recursos para la vida cristiana.',
+  'site.legalLine': 'Un ministerio de ACIP',
+  'site.region': 'Europe',
+
+  'a11y.skipToContent': 'Saltar al contenido',
+  'a11y.mainNav': 'Navegación principal',
+  'a11y.footerNav': 'Navegación del pie de página',
+  'a11y.homeLink': 'Life for All Europe, página de inicio',
+  'a11y.externalSite': '(abre otro sitio)',
+  'a11y.breadcrumb': 'Ubicación',
+
+  'nav.home': 'Inicio',
+  'nav.churches': 'Iglesias',
+  'nav.events': 'Eventos',
+  'nav.programs': 'Programas',
+  'nav.programsAll': 'Todos los programas',
+  'nav.resources': 'Recursos',
+  'nav.about': 'Sobre nosotros',
+  'nav.aboutUs': 'Quiénes somos',
+  'nav.beliefs': 'Lo que creemos',
+  'nav.contact': 'Contacto',
+  'nav.give': 'Donar',
+  'nav.privacy': 'Política de privacidad',
+  'nav.terms': 'Términos de servicio',
+
+  'menu.open': 'Abrir menú',
+  'menu.close': 'Cerrar menú',
+  'menu.title': 'Menú',
+
+  'lang.label': 'Idioma',
+  'lang.labelFooter': 'Idioma del sitio',
+  'lang.current': 'idioma actual',
+  'lang.switchTo': 'Ver esta página en {language}',
+  'lang.notTranslated':
+    'Esta página aún no está traducida. Ir a la página de inicio en {language}.',
+  'lang.notTranslatedShort': '(página de inicio; falta la traducción)',
+  'lang.fallbackHint': '(inicio)',
+
+  'footer.about':
+    'Iglesias y comunidad cristiana en Portugal, España y Alemania, anunciando el evangelio del reino.',
+  'footer.visit': 'Visitar',
+  'footer.explore': 'Explorar',
+  'footer.aboutHeading': 'Sobre',
+  'footer.follow': 'Seguir',
+  'footer.partners': 'Socios',
+  'footer.allChurches': 'Todas las iglesias',
+  'footer.copyright': '© {year} Life for All Europe',
+
+  'social.youtube': 'YouTube',
+  'social.spotify': 'Spotify',
+  'social.instagram': 'Instagram',
+  'partner.arvore': 'Editora Árvore da Vida',
+  'partner.ivpt': 'Instituto Vida Para Todos',
+
+  'placeholder.notice':
+    'Página provisional (Fase 1). El contenido definitivo se añadirá en una fase posterior.',
+  'placeholder.body':
+    'Esta página muestra la plantilla y la navegación. Los textos e imágenes definitivos aún no se han migrado.',
+  'sample.badge': 'Ejemplo',
+
+  'page.home.title': 'Life for All Europe',
+  'page.home.description':
+    'Iglesias, eventos y formación misionera de Life for All Europe en Portugal, España y Alemania.',
+  'page.home.heroTitle': 'Una comunidad cristiana para toda Europa',
+  'page.home.heroIntro':
+    'Iglesias en Portugal, España y Alemania, conferencias y formación para anunciar el evangelio del reino.',
+  'page.home.ctaChurches': 'Encontrar una iglesia',
+  'page.home.ctaEvents': 'Próximos eventos',
+  'page.home.quickLinks': 'Explorar',
+  'page.home.nextEvents': 'Próximos eventos',
+  'page.home.allEvents': 'Ver todos los eventos',
+  'page.home.giveTitle': 'Apoya esta obra',
+  'page.home.giveText':
+    'Tu ofrenda nos ayuda a anunciar el evangelio y a cuidar de las iglesias en Europa.',
+  'page.home.accent': 'Juntos',
+
+  'page.about.title': 'Quiénes somos',
+  'page.about.description':
+    'Quiénes somos: la historia, la misión, la visión y los valores de Life for All Europe.',
+  'page.beliefs.title': 'Lo que creemos',
+  'page.beliefs.description': 'La declaración de fe de Life for All Europe.',
+  'page.churches.title': 'Iglesias',
+  'page.churches.description':
+    'Encuentra una iglesia de Life for All Europe cerca de ti: direcciones y horarios de los cultos.',
+  'page.churches.intro': 'Direcciones y horarios de nuestras iglesias en Europa.',
+  'page.churches.empty': 'Todavía no hay iglesias publicadas.',
+  'page.events.title': 'Eventos',
+  'page.events.description': 'Conferencias y encuentros de Life for All Europe.',
+  'page.events.intro': 'Conferencias, encuentros y otras actividades.',
+  'page.programs.title': 'Programas',
+  'page.programs.description': 'Programas de formación y misión de Life for All Europe.',
+  'page.programs.intro': 'Formación misionera y programas para crecer en la vida cristiana.',
+  'page.resources.title': 'Recursos',
+  'page.resources.description':
+    'Materiales de las conferencias, himnos, identidad visual y otros recursos.',
+  'page.resources.intro': 'Materiales para descargar y usar en las iglesias.',
+  'page.resources.empty': 'Todavía no hay recursos publicados.',
+  'page.give.title': 'Donar',
+  'page.give.description': 'Cómo apoyar a Life for All Europe con una ofrenda.',
+  'page.give.intro': 'Formas de contribuir a la obra de Life for All Europe.',
+  'page.contact.title': 'Contacto',
+  'page.contact.description': 'Escríbenos. Respondemos por correo electrónico.',
+  'page.contact.intro': '¿Tienes una pregunta o quieres visitar una iglesia? Escríbenos.',
+  'page.contact.emailLabel': 'Correo general',
+  'page.contact.formPending': 'El formulario de contacto se añadirá en una fase posterior.',
+  'page.privacy.title': 'Política de privacidad',
+  'page.privacy.description': 'Cómo ACIP trata tus datos personales.',
+  'page.terms.title': 'Términos de servicio',
+  'page.terms.description': 'Condiciones de uso del sitio de Life for All Europe.',
+
+  'events.emptyTitle': 'Por ahora no hay eventos programados',
+  'events.emptyText':
+    'Síguenos en Instagram y YouTube para enterarte en cuanto anunciemos el próximo.',
+  'events.status.open': 'Inscripciones abiertas',
+  'events.status.coming-soon': 'Inscripciones próximamente',
+  'events.status.closed': 'Inscripciones cerradas',
+  'events.register': 'Inscribirme',
+  'events.details': 'Ver detalles',
+  'events.when': 'Cuándo',
+  'events.where': 'Dónde',
+  'events.registration': 'Inscripción',
+
+  'church.address': 'Dirección',
+  'church.services': 'Cultos',
+  'church.directions': 'Cómo llegar (Google Maps)',
+  'church.contact': 'Contacto',
+  'church.contactFallback': 'Para más información, escribe a',
+  'church.details': 'Ver iglesia',
+  'church.day.sunday': 'Domingo',
+  'church.day.monday': 'Lunes',
+  'church.day.tuesday': 'Martes',
+  'church.day.wednesday': 'Miércoles',
+  'church.day.thursday': 'Jueves',
+  'church.day.friday': 'Viernes',
+  'church.day.saturday': 'Sábado',
+  'church.at': 'a las',
+
+  'program.learnMore': 'Saber más',
+  'program.externalLink': 'Visitar el sitio del programa',
+  'program.keyFacts': 'En resumen',
+
+  'resources.open': 'Abrir en Google Drive',
+  'resources.category.utilities': 'Utilidades',
+  'resources.category.music': 'Música e himnos',
+  'resources.category.conferences': 'Conferencias',
+  'resources.category.programs': 'Programas',
+
+  'notFound.title': 'Página no encontrada',
+  'notFound.description': 'La página que buscas no existe o ha cambiado de dirección.',
+  'notFound.text': 'Puede que se haya movido o que la dirección tenga un error. Prueba:',
+  'notFound.home': 'Volver a la página de inicio',
+} as const satisfies UiStrings;

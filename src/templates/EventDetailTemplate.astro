@@ -1,0 +1,105 @@
+---
+import { getEntry, type CollectionEntry } from 'astro:content';
+import PageHeader from '@/components/sections/PageHeader.astro';
+import Badge from '@/components/ui/Badge.astro';
+import Button from '@/components/ui/Button.astro';
+import Prose from '@/components/ui/Prose.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { localeMeta, type Locale } from '@/i18n/config';
+import type { RouteRef } from '@/i18n/routes';
+import { localizePath, useTranslations } from '@/i18n/utils';
+import { formatDateRange } from '@/lib/events';
+import { eventLd } from '@/lib/jsonld';
+
+interface Props {
+  locale: Locale;
+  event: CollectionEntry<'events'>;
+}
+const { locale, event } = Astro.props;
+const t = useTranslations(locale);
+const d = event.data;
+const routeRef: RouteRef = { key: 'eventDetail', slugs: d.slug, id: event.id };
+const title = d.title[locale] ?? d.title.pt;
+const url = new URL(localizePath(routeRef, locale) ?? '/', Astro.site ?? Astro.url.origin).href;
+const church = d.church ? await getEntry(d.church) : undefined;
+const churchHref =
+  church && localizePath({ key: 'churchDetail', slugs: church.data.slug, id: church.id }, locale);
+const showRegister = d.status === 'open' && d.registrationUrl;
+---
+
+<BaseLayout
+  locale={locale}
+  routeRef={routeRef}
+  title={title}
+  description={d.summary?.[locale] ?? title}
+  jsonLd={eventLd(event, locale, url)}
+>
+  <PageHeader
+    locale={locale}
+    title={title}
+    intro={d.summary?.[locale]}
+    placeholder={d.sample}
+    sample={d.sample}
+  />
+  <div class="container section">
+    <dl class="facts">
+      <div>
+        <dt>{t('events.when')}</dt>
+        <dd>{formatDateRange(d, localeMeta[locale].intl)}</dd>
+      </div>
+      <div>
+        <dt>{t('events.where')}</dt>
+        <dd>
+          {d.location[locale] ?? d.location.pt}
+          {d.venue && (
+            <>
+              <br />
+              {d.venue}
+            </>
+          )}
+          {church && churchHref && (
+            <>
+              <br />
+              <a href={churchHref}>{church.data.name[locale] ?? church.data.name.pt}</a>
+            </>
+          )}
+        </dd>
+      </div>
+      <div>
+        <dt>{t('events.registration')}</dt>
+        <dd>
+          <Badge tone={d.status === 'open' ? 'positive' : 'muted'}>
+            {t(`events.status.${d.status}`)}
+          </Badge>
+        </dd>
+      </div>
+    </dl>
+    {showRegister && (
+      <p>
+        <Button href={d.registrationUrl} external externalLabel={t('a11y.externalSite')}>
+          {t('events.register')}
+        </Button>
+      </p>
+    )}
+    <Prose text={d.description?.[locale]} />
+  </div>
+</BaseLayout>
+
+<style>
+  .section {
+    padding-block: var(--space-7);
+  }
+  .facts {
+    display: grid;
+    gap: var(--space-5);
+    max-width: var(--measure);
+    margin-bottom: var(--space-6);
+  }
+  .facts dt {
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .facts dd {
+    margin: 0;
+  }
+</style>
