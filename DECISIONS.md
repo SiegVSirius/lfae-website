@@ -209,6 +209,13 @@ Made while building Phase 1; confirm or correct.
 10. **Legal pages** were translated without changing their meaning; outdated parts (WordPress cookies, missing request form, processors, dates) are listed in REVIEW.md for ACIP instead of being rewritten.
 11. **Resources:** titles kept as published (programme names like «Troops and Captains» and «Teenage House» stay in English; «Connected Woman» shown as «Mulheres Conectadas», its banner name); short descriptions are NEW; «Investors» has no description until its purpose is confirmed.
 
+## 17. Daily rebuild (added 2026-11-27) — Decided
+
+- **What:** a scheduled GitHub Actions workflow (`.github/workflows/daily-deploy.yml`) builds the site and deploys it with `wrangler deploy` every night at 02:10 UTC (after midnight Lisbon, winter and summer), plus a manual «Run workflow» button. This makes past events disappear on time (§5, §15.3).
+- **Why this option:** free (≈3 min/day of the 2,000 free GitHub Actions minutes for private repos), no empty commits, same build as Workers Builds, and no extra Cloudflare product. Workers Builds keeps deploying on every push to `main`.
+- **Needs (owner, once):** repository secrets `CLOUDFLARE_API_TOKEN` (template «Edit Cloudflare Workers») and `CLOUDFLARE_ACCOUNT_ID` — click-by-click steps in README → Deploy → step 3. Claude Code never sees the token.
+- **Deadline:** must be working before **7 Dec 2026** (end of the Spanish Conference).
+
 ---
 
 ## Launch scope summary

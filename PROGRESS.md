@@ -70,6 +70,11 @@
 - **Deployed and verified live** (commit `aef4cb7`, https://lfae-website.jvcm1598.workers.dev/): e2e + axe suite against the live site **216 passed, 6 skipped**; the sample event URL returns 404.
 - Unchanged from Phase 1: 410 Worker script, daily rebuild (now relevant: the Spanish Conference expires on 7 Dec 2026), CSP header, GitHub Actions run not checked.
 
+## Daily rebuild (2026-11-27)
+
+- ✅ `.github/workflows/daily-deploy.yml`: nightly build + `wrangler deploy` (02:10 UTC) and manual run (DECISIONS §17). README → Deploy → step 3 has the owner's steps.
+- ⏳ **Owner:** add the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets and run the workflow once by hand. **Not verified yet** (no secrets). Deadline: before 7 Dec 2026.
+
 ## Next: Phase 3 — needs (proposed; confirm the scope)
 
 1. **Owner input from `REVIEW.md`:** answers to the UNCLEAR items (values/vision wording, the «Génesis/Éxodo» folder, «Investors», LFAE vs ACIP beneficiary, leaders' names), native-speaker corrections, treasurer and ACIP sign-off, decision on photos (open question 4) and CEAPE facility photos.

@@ -84,7 +84,20 @@ Test the deployed site with the same e2e/axe suite (build the same commit first;
 $env:PLAYWRIGHT_BASE_URL='https://lfae-website.jvcm1598.workers.dev'; npx playwright test --project=desktop --project=mobile
 ```
 
-### 3. Custom domain (later, before launch — owner + Claude Code)
+### 3. Daily rebuild (owner, once)
+
+Past events disappear only when the site is rebuilt, so [`.github/workflows/daily-deploy.yml`](.github/workflows/daily-deploy.yml) rebuilds and deploys every night (02:10 UTC, i.e. after midnight in Lisbon). It needs a Cloudflare API token and the account ID as GitHub secrets:
+
+1. **Create the token:** https://dash.cloudflare.com → top-right profile icon → **My Profile** → **API Tokens** → **Create Token** → template **Edit Cloudflare Workers** → **Use template**. Under _Account Resources_ choose **Include → your account**; under _Zone Resources_ choose **Include → All zones** → **Continue to summary** → **Create Token**. Copy the token (it's shown only once). Don't paste it anywhere else.
+2. **Find the account ID:** dashboard home → **Workers & Pages** → the **Account ID** is in the right-hand column (copy icon).
+3. **Add both to GitHub:** https://github.com/SiegVSirius/lfae-website → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**:
+   - Name `CLOUDFLARE_API_TOKEN`, value: the token
+   - Name `CLOUDFLARE_ACCOUNT_ID`, value: the account ID
+4. **Test it:** repository → **Actions** → **Daily deploy** → **Run workflow** → **Run workflow**. The run should end green in about 3 minutes.
+
+Cost: about 3 minutes of GitHub Actions per day (free plan includes 2,000 min/month for private repositories). Pushes to `main` still deploy through Workers Builds as before.
+
+### 4. Custom domain (later, before launch — owner + Claude Code)
 
 **Do not change DNS yet.** DECISIONS §13: first list every DNS record on Hostinger (especially MX/SPF/DKIM/DMARC for `staff@lifeforall-europe.org`) so email keeps working. Domain cut-over is a pre-launch phase with its own checklist.
 
