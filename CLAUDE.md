@@ -18,7 +18,7 @@ Rebuild of lifeforall-europe.org. **Spec:** `docs/audit/REBUILD-BRIEF.md` (+ `do
 - **Astro** (latest stable), **TypeScript strict** (`astro/tsconfigs/strictest`), static output.
 - **No UI framework** (React/Vue/Svelte/etc.). Use `.astro` components and a small, typed vanilla `<script>` only where interaction is truly needed (mobile menu, language switcher). If a framework ever seems necessary, record the reason in `DECISIONS.md` first.
 - Content: **Astro content collections** with Zod schemas, shaped so a **Sanity** loader can replace the file loader later (see "Content").
-- Hosting: **Cloudflare Pages** (static). Config in `wrangler.toml` / `public/_headers` / `public/_redirects`.
+- Hosting: **Cloudflare Workers with static assets** (static `dist/`, no Worker script; DECISIONS §15.12). Config in `wrangler.toml` / `public/_headers` / `public/_redirects`. Deploys on push to `main` (Workers Builds: `npm run build` then `npx wrangler deploy`). Check Cloudflare behaviour locally with `npx wrangler dev` after a build.
 - Tooling: Prettier, ESLint (`eslint-plugin-astro`, `typescript-eslint`; `jsx-a11y` not compatible with ESLint 10 — see DECISIONS §15.6), Playwright + `@axe-core/playwright`, Lighthouse CI (`@lhci/cli`, run through `scripts/lhci.mjs`).
 - Local tooling on the owner's Windows machine: portable Node and MinGit in `%LOCALAPPDATA%\Programs` (on the user PATH). Chromium can only be started through Playwright there (chrome-launcher fails with `spawn UNKNOWN`), which is why `scripts/lhci.mjs` exists.
 - **Free tiers only.** No paid service, font, plugin or plan. Any new dependency or service must have a free tier that covers the site; note it in `DECISIONS.md`.

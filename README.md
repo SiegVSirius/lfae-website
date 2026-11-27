@@ -56,25 +56,27 @@ Open http://localhost:4321. `npm run dev` first regenerates logos, favicons, the
 
 No templates or components change. Pages without an English translation simply aren't generated in English, and the switcher falls back to the English home page.
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare Workers, static assets)
 
-The site is static (`dist/`). Production deploys happen automatically when `main` changes on GitHub. **These steps need the owner's accounts — Claude Code never handles passwords or tokens.**
+The site is static (`dist/`), served by a Cloudflare Worker with static assets (free plan; no Worker script — see [`wrangler.toml`](wrangler.toml)). `_headers`, `_redirects` and per-locale `404.html` work as on Pages. Production deploys happen automatically when `main` changes on GitHub (Workers Builds). **These steps need the owner's accounts — Claude Code never handles passwords or tokens.**
 
 ### 1. Code on GitHub ✅
 
 Repository: https://github.com/SiegVSirius/lfae-website (`origin`, branch `main`). Git authenticates through the Git Credential Manager bundled with Git for Windows/MinGit: the first push opens a browser sign-in, and Windows stores the credential (never shared in chat).
 
-### 2. Create the Cloudflare Pages project (owner)
+### 2. Cloudflare Worker connected to GitHub ✅ (owner)
 
-1. Sign in at https://dash.cloudflare.com (create a free account if needed).
-2. **Workers & Pages** → **Create** → **Pages** tab → **Connect to Git** → authorise GitHub and pick `lfae-website`.
-3. Build settings:
-   - Framework preset: **Astro**
-   - Build command: `npm run build`
-   - Build output directory: `dist`
-   - Environment variables (Production _and_ Preview): `NODE_VERSION` = `26`
-4. **Save and Deploy.** The site appears at `https://<project>.pages.dev` (preview URLs send `X-Robots-Tag: noindex`, see `public/_headers`).
-5. **Analytics** (DECISIONS §3): project → **Metrics** → enable **Web Analytics** (free, cookieless).
+Created in the dashboard: **Workers & Pages** → **Create** → **Import a repository** → `SiegVSirius/lfae-website`. Settings (project → **Settings** → **Build**):
+
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy` (reads `wrangler.toml`; the Worker name there, `lfae-website`, must match the Worker's name in the dashboard)
+- Node version: from `.nvmrc` (26)
+
+The site is served at `https://lfae-website.<account>.workers.dev` (all `*.workers.dev` URLs send `X-Robots-Tag: noindex`, see `public/_headers`).
+
+**Analytics** (DECISIONS §3): Worker → **Settings** → **Observability**/**Metrics**, or Cloudflare **Web Analytics** for the custom domain once it's connected (free, cookieless).
+
+Local check of the Cloudflare behaviour (redirects, headers, 404s): `npm run build`, then `npx wrangler dev`.
 
 ### 3. Custom domain (later, before launch — owner + Claude Code)
 

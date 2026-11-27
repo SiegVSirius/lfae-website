@@ -1,6 +1,6 @@
-# Old site → new site (DECISIONS.md §11). Only 301s here: Cloudflare `_redirects` cannot return
-# 410 Gone — the 410s (/frota-code/, /author/…, old /sitemap-N.xml) need a Pages Function and are
-# a pre-launch task (see PROGRESS.md). Both trailing-slash forms are listed.
+# Old site → new site (DECISIONS.md §11). Only 301s here: `_redirects` cannot return 410 Gone —
+# the 410s (/frota-code/, /author/…, old /sitemap-N.xml) need a small Worker script in front of
+# the assets and are a pre-launch task (see PROGRESS.md). Both trailing-slash forms are listed.
 
 # English (old root) → Portuguese
 /about-us                 /sobre-nos/                     301

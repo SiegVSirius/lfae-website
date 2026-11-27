@@ -31,8 +31,8 @@
 ### Not done / not verified
 
 - **Code is on GitHub:** https://github.com/SiegVSirius/lfae-website (`main`; the repo's own "Initial commit" was merged, keeping the project README). The first GitHub Actions CI run has **not been checked** yet.
-- **Not deployed.** The Cloudflare Pages project needs the owner's account (README → Deploy, step 2). Headers/redirects are therefore **not verified on Cloudflare** yet.
-- **410 Gone** responses (frota-code, author archives, old `sitemap-N.xml`) need a Pages Function (DECISIONS §15.5).
+- **Cloudflare:** the owner connected the repo as a **Worker** (Workers Builds). First deploy built fine but failed at `wrangler deploy` because `wrangler.toml` was written for Pages; fixed with `[assets]` config (DECISIONS §15.12). Verified locally with `wrangler deploy --dry-run` (89 files) and `wrangler dev`: pages 200, old URLs 301, `/eventos` → `/eventos/`, unknown `/es/*` → Spanish 404, unknown `/*` → Portuguese 404, security headers present. **Live deploy and the `*.workers.dev` noindex header not verified yet.**
+- **410 Gone** responses (frota-code, author archives, old `sitemap-N.xml`) need a small Worker script in front of the assets (DECISIONS §15.5, §15.12).
 - **Daily rebuild** for auto-expiring events not set up (DECISIONS §15.3).
 - CSP header not added yet (decide once Sanity images/forms/analytics are known).
 - Visual check done on screenshots (home desktop/mobile, menus); no review on real devices or by the owner yet.

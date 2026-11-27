@@ -1,4 +1,4 @@
-# Cloudflare Pages response headers.
+# Response headers (Cloudflare Workers static assets; same format as Pages).
 
 /*
   X-Content-Type-Options: nosniff
@@ -7,11 +7,9 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
-# Preview deployments (*.pages.dev) must never be indexed.
-https://:project.pages.dev/*
-  X-Robots-Tag: noindex
-
-https://:version.:project.pages.dev/*
+# workers.dev URLs (production preview `<worker>.<account>.workers.dev` and version previews
+# `<version>-<worker>.<account>.workers.dev`) must never be indexed.
+https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
 
 # Long-lived caching for fingerprinted and immutable assets.

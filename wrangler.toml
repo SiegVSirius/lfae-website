@@ -1,6 +1,13 @@
-# Cloudflare Pages project configuration (static site, free plan).
-# Build settings are set in the Cloudflare dashboard (see README.md):
-#   build command: npm run build   ·   output directory: dist   ·   Node version: from .nvmrc
+# Cloudflare Workers with static assets (free plan) — DECISIONS.md §15.12.
+# Cloudflare builds on every push to `main` (Workers Builds):
+#   build command: npm run build   ·   deploy command: npx wrangler deploy
+# No Worker script: the site is the static `dist/` folder.
 name = "lfae-website"
-pages_build_output_dir = "./dist"
 compatibility_date = "2026-11-27"
+
+[assets]
+directory = "./dist"
+# /eventos → /eventos/ (matches Astro's trailingSlash: 'always').
+html_handling = "auto-trailing-slash"
+# Unknown URLs get the nearest 404.html up the path: /es/* → es/404.html, else 404.html.
+not_found_handling = "404-page"

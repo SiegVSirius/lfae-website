@@ -193,6 +193,7 @@ Made while building Phase 1; confirm or correct.
 9. **Language switcher labels:** header shows codes (PT/ES) with full accessible names ("ES — Ver esta página em Español"); mobile menu and footer show full names ("Português", "Español"). No flags.
 10. **Home hero without photo** until the people-in-photos question (Open question 4) is answered.
 11. **Watermark crown** colour: the guide specifies Navy 700; generated from the official crown master by changing only the fill (`scripts/build-assets.mjs`).
+12. **Cloudflare Workers (static assets) instead of Cloudflare Pages** (added after the first deploy): the owner's Cloudflare project was created as a Worker connected to GitHub (Workers Builds, deploy command `npx wrangler deploy`). Same company, same free plan (static asset requests are free and unlimited), and Cloudflare's recommended option for new sites; `_headers`, `_redirects` and nested `404.html` behave as on Pages. `wrangler.toml` now uses `[assets] directory = "./dist"`, `html_handling = "auto-trailing-slash"`, `not_found_handling = "404-page"`. The 410s (item 5) will be a small Worker script in front of the assets instead of a Pages Function. Refines §3 / §13 "Hosting: Cloudflare Pages".
 
 ---
 
