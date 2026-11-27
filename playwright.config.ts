@@ -1,10 +1,13 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const PORT = 4321;
+/** Set to test a deployed site instead of the local build, e.g. the workers.dev URL. */
+const remote = process.env['PLAYWRIGHT_BASE_URL'];
 
 /**
  * E2E + accessibility smoke tests against the production build (`dist/`), served by
- * `astro preview`. Run `npm run build` first (CI does both).
+ * `astro preview`. Run `npm run build` first (CI does both). The route list always comes from
+ * the local `dist/` sitemaps, so build the same commit you test remotely.
  */
 export default defineConfig({
   testDir: './tests',
@@ -13,15 +16,19 @@ export default defineConfig({
   retries: process.env['CI'] ? 1 : 0,
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
-    baseURL: `http://localhost:${PORT}`,
+    baseURL: remote ?? `http://localhost:${PORT}`,
     trace: 'retain-on-failure',
   },
-  webServer: {
-    command: `npx astro preview --port ${PORT}`,
-    url: `http://localhost:${PORT}/`,
-    reuseExistingServer: !process.env['CI'],
-    timeout: 60_000,
-  },
+  ...(remote
+    ? {}
+    : {
+        webServer: {
+          command: `npx astro preview --port ${PORT}`,
+          url: `http://localhost:${PORT}/`,
+          reuseExistingServer: !process.env['CI'],
+          timeout: 60_000,
+        },
+      }),
   projects: [
     { name: 'unit', testMatch: /unit\/.*\.spec\.ts/ },
     {

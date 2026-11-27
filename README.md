@@ -78,6 +78,12 @@ The site is served at `https://lfae-website.<account>.workers.dev` (all `*.worke
 
 Local check of the Cloudflare behaviour (redirects, headers, 404s): `npm run build`, then `npx wrangler dev`.
 
+Test the deployed site with the same e2e/axe suite (build the same commit first; the route list comes from `dist/`):
+
+```powershell
+$env:PLAYWRIGHT_BASE_URL='https://lfae-website.jvcm1598.workers.dev'; npx playwright test --project=desktop --project=mobile
+```
+
 ### 3. Custom domain (later, before launch — owner + Claude Code)
 
 **Do not change DNS yet.** DECISIONS §13: first list every DNS record on Hostinger (especially MX/SPF/DKIM/DMARC for `staff@lifeforall-europe.org`) so email keeps working. Domain cut-over is a pre-launch phase with its own checklist.
