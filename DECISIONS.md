@@ -250,6 +250,18 @@ Made while building Phase 1; confirm or correct.
 9. **Animations (CSS only):** headers rise in on load; cards and maps settle into place on scroll (position only, no fading, so contrast never changes; `animation-timeline: view()` where supported); link cards lift on hover. All off under `prefers-reduced-motion`. Tests and screenshots run with reduced motion (final state). New tokens `--dur-enter`, `--motion-distance`, `--motion-stagger`.
 10. **Language menu:** the header switcher is a disclosure button («🌐 PT ▾») listing the languages by name, same pattern/script as the header submenus. Mobile menu and footer keep the full inline list.
 
+## 21. Migração para Angular (added 2026-11-27, Phase 0) — Decided unless marked otherwise
+
+Owner's request: migrate the site from Astro to Angular in phases 0–6, one per session, on branch `migracao-angular` (never pushed without a request). Inventory, risks and open questions: `MIGRATION.md`.
+
+1. **Owner's rules for the whole migration:** content (`src/content/**`) and UI strings (`src/i18n/ui/*`) unchanged; same URLs (trailing slash, `404.html`, `es/404.html`); 100 % static, served by the current Worker; `worker/`, `public/_headers`, `public/_redirects` only changed with a need and an explanation; no secrets, no `wrangler deploy`, no remote changes; small commits.
+2. **Acceptance:** the Angular build generates the same pages at the same URLs, and the current Playwright suite (e2e, axe zero violations, unit) and Lighthouse CI (performance ≥ 90, accessibility = 100) pass without changing assertions. Only test configuration (build folder, preview server) may change.
+3. **Target version: Angular 22.3.0** (latest stable on npm, 2026-11-27); it supports the local Node 26 and the repo's TypeScript 6.0.
+4. **Static output with `outputMode: "static"`** and build-time prerendering (`RenderMode.Prerender`); no server at runtime.
+5. **Framework-free modules stay where they are:** `src/i18n/{config,routes,utils,ui/*}.ts` and `src/lib/{events,video,contact,ics,markdown,jsonld}.ts` keep their paths and stay free of Astro/Angular imports, because the unit tests and the Worker import them directly.
+6. **The final static files are in `dist/`** at the same layout as today (tests read `dist/`, `wrangler.toml` serves `./dist`).
+7. **Open (owner):** how much browser JavaScript is acceptable (hydrated Angular app vs. build-only Angular); preview server for tests; `_headers` cache path for Angular's hashed files — see `MIGRATION.md` §6.
+
 ---
 
 ## Launch scope summary

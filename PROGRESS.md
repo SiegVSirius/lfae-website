@@ -147,6 +147,15 @@
 - CODE logo (event picture for CODE events) — owner to add the file in `brand/Logos/`.
 - Human review of the items in REVIEW.md → «Owner changes».
 
+## Migração para Angular (branch `migracao-angular`)
+
+### Phase 0 — inventory and risks ✅ (2026-11-27)
+
+- **Done:** branch `migracao-angular` created from `main` (`20401a7`), not pushed. Read the whole codebase (config, i18n, content schemas, lib, scripts, components, templates, layout, pages, Worker, headers/redirects, tests, CI, LHCI). Wrote `MIGRATION.md`: URL table, inventory of every page/template/component/client script/build feature with its proposed Angular equivalent, 19 risks, proposed phases, questions. DECISIONS §21 records what is decided.
+- **Verified:** `npm view @angular/core version` → **22.3.0** (also CLI/SSR/build 22.3.0); engines `^22.22.3 || ^24.15.0 || >=26.0.0` (local Node 26.13.1); `@angular/build` needs TS `>=6.0 <6.1`. angular.dev read: SSR/prerender (`outputMode: "static"`, `RenderMode.Prerender`, `getPrerenderParams`, `prerender.format`), hydration + incremental hydration (default with `provideClientHydration()`), zoneless (default since v21), security (`autoCsp`: scripts only, "not with server-side rendering"), workspace config (`outputPath`). `npm run build` (Astro) → **48 HTML files** (46 sitemap URLs + 2 404s), 2 `.ics`, 3 sitemaps; inline module scripts only.
+- **Not done:** no Angular code, no dependency added, tests and Lighthouse not run in this phase (nothing in the site changed).
+- **Next phase needs:** the owner's answers to `MIGRATION.md` §6 (especially question 1, JavaScript budget), then Phase 1 spike (zoneless hydration, trailing slash, 404 at unknown URLs, CSP, JS size/Lighthouse) with a go/no-go.
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.
