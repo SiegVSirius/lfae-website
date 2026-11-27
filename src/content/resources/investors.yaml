@@ -1,0 +1,8 @@
+# Source: resources page, "Investors". No description: the folder's purpose isn't stated in the
+# source (REVIEW.md). Drive sharing: launch blocker (DECISIONS §12).
+order: 5
+category: utilities
+title:
+  pt: Investidores
+  es: Inversores
+url: 'https://drive.google.com/drive/folders/1Y7NFWScMO4j3PLHeIPpx_ACWNB40KoYn?usp=drive_link'

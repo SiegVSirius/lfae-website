@@ -1,0 +1,10 @@
+# Source: resources page, "Hymns and Lyrics". Description: NEW.
+order: 3
+category: music
+title:
+  pt: Hinos e letras
+  es: Himnos y letras
+description:
+  pt: 'Hinos e respetivas letras.'
+  es: 'Himnos y sus letras.'
+url: 'https://drive.google.com/drive/folders/1cnYFsXP4rSJZOo5Mz9vLhFweQ9h2jCFS'

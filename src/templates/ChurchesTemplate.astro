@@ -24,12 +24,7 @@ const churches = await getChurches(locale);
   title={t('page.churches.title')}
   description={t('page.churches.description')}
 >
-  <PageHeader
-    locale={locale}
-    title={t('page.churches.title')}
-    intro={t('page.churches.intro')}
-    placeholder
-  />
+  <PageHeader locale={locale} title={t('page.churches.title')} intro={t('page.churches.intro')} />
   <div class="container section">
     {churches.length === 0 ? (
       <p>{t('page.churches.empty')}</p>

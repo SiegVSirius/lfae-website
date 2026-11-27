@@ -6,6 +6,7 @@
 import type { CollectionEntry } from 'astro:content';
 import PageHeader from '@/components/sections/PageHeader.astro';
 import Button from '@/components/ui/Button.astro';
+import ContentImage from '@/components/ui/ContentImage.astro';
 import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
@@ -33,6 +34,7 @@ const summary = d.summary[locale] ?? d.summary.pt;
     sample={d.sample}
   />
   <div class="container section">
+    <ContentImage image={d.image} alt={d.imageAlt} locale={locale} priority />
     {d.keyFacts.length > 0 && (
       <section aria-labelledby="key-facts">
         <h2 id="key-facts" class="key-facts__title">
@@ -48,7 +50,7 @@ const summary = d.summary[locale] ?? d.summary.pt;
         </dl>
       </section>
     )}
-    <Prose text={d.description?.[locale]} />
+    <Prose text={d.description?.[locale]} locale={locale} />
     {d.externalUrl && (
       <p>
         <Button

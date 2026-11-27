@@ -81,7 +81,7 @@ const showRegister = d.status === 'open' && d.registrationUrl;
         </Button>
       </p>
     )}
-    <Prose text={d.description?.[locale]} />
+    <Prose text={d.description?.[locale]} locale={locale} />
   </div>
 </BaseLayout>
 

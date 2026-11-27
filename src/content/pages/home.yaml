@@ -1,0 +1,49 @@
+# Home page text. Source: docs/audit/pages/home/content.md (EN) and es (ES).
+# Hero = the old site's tagline + "Follow the path of God". The values use the About page's list (the
+# old Home listed only three; see REVIEW.md). "Junte-se a nós" text from the old Home.
+title:
+  pt: 'O lugar para encontrar as palavras que nos fazem sentir a presença de Deus'
+  es: 'El lugar para encontrar las palabras que te hacen sentir la presencia de Dios'
+intro:
+  pt: 'Siga o caminho de Deus.'
+  es: 'Sigue el camino de Dios.'
+seoDescription:
+  pt: 'Life for All Europe: igrejas cristãs em Portugal, Espanha e Alemanha, conferências, formação missionária (CEAPE) e recursos.'
+  es: 'Life for All Europe: iglesias cristianas en Portugal, España y Alemania, conferencias, formación misionera (CEAPE) y recursos.'
+body:
+  pt: |-
+    ## A nossa missão
+
+    Cumprir o que Jesus estabeleceu na Sua Palavra:
+
+    > «E este evangelho do Reino será pregado em todo o mundo, em testemunho a todas as gentes, e então virá o fim.»
+    >
+    > — Mateus 24:14 (ARC)
+
+    ## A nossa visão
+
+    Divulgar a pura **Palavra de Deus** até aos confins da terra.
+
+    Os nossos valores são o amor, o entusiasmo, a excelência, a inclusão e o compromisso, no serviço a **Deus**.
+
+    ## Junte-se a nós para partilhar o amor de Deus e transformar vidas por toda a Europa
+
+    Quer saber mais sobre quem somos e aquilo em que acreditamos? Conheça a nossa história, os nossos valores e a visão que Deus pôs no nosso coração.
+  es: |-
+    ## Nuestra misión
+
+    Cumplir lo que Jesús estableció en Su Palabra:
+
+    > «Y será predicado este evangelio del reino en todo el mundo, para testimonio a todas las naciones; y entonces vendrá el fin.»
+    >
+    > — Mateo 24:14 (RVR1960)
+
+    ## Nuestra visión
+
+    Difundir la pura **Palabra de Dios** hasta el último rincón de la tierra.
+
+    Nuestros valores son el amor, el entusiasmo, la excelencia, la inclusión y el compromiso, en el servicio a **Dios**.
+
+    ## Únete a nosotros para compartir el amor de Dios y transformar vidas en toda Europa
+
+    ¿Quieres saber más sobre quiénes somos y lo que creemos? Descubre nuestra historia, nuestros valores y la visión que Dios ha puesto en nuestro corazón.

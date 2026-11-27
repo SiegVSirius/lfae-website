@@ -1,6 +1,5 @@
-# SAMPLE ENTRY (Phase 1) — not real content.
-# Only Portuguese on purpose: shows that an untranslated event is hidden from the Spanish list
-# (Spanish events page shows the empty state) and that the language switcher falls back.
+# SAMPLE ENTRY — not real content. `sample: true` entries never appear in production builds
+# (only in `npm run dev` or with SHOW_SAMPLES=true). Kept to preview the event templates.
 sample: true
 title:
   pt: '[Exemplo] Conferência Europeia 2027'
@@ -17,6 +16,5 @@ startDate: 2027-08-20
 endDate: 2027-08-22
 location:
   pt: 'Torres Vedras, Portugal'
-church: sample-church
 status: open
 registrationUrl: 'https://example.org/inscricao-exemplo'

@@ -5,7 +5,8 @@ import EventCard from '@/components/ui/EventCard.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
 import { pathTo, useTranslations } from '@/i18n/utils';
-import { getUpcomingEvents } from '@/lib/content';
+import Prose from '@/components/ui/Prose.astro';
+import { getPage, getUpcomingEvents } from '@/lib/content';
 import { organization } from '@/lib/jsonld';
 
 interface Props {
@@ -14,6 +15,9 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const nextEvents = (await getUpcomingEvents(locale)).slice(0, 3);
+// Editable hero + mission/vision text (`pages/home.yaml`); UI strings are the fallback.
+const entry = await getPage('home');
+const page = entry?.data.title[locale] ? entry.data : undefined;
 const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
 
 const quickLinks = [
@@ -30,14 +34,14 @@ const quickLinks = [
   locale={locale}
   routeRef={{ key: 'home' }}
   title={t('page.home.title')}
-  description={t('page.home.description')}
+  description={page?.seoDescription?.[locale] ?? t('page.home.description')}
   jsonLd={organization(origin)}
 >
   <section class="hero surface-inverse">
     <div class="container hero__inner">
       <p class="hero__region">{t('site.region')}</p>
-      <h1 class="hero__title">{t('page.home.heroTitle')}</h1>
-      <p class="hero__intro">{t('page.home.heroIntro')}</p>
+      <h1 class="hero__title">{page?.title[locale] ?? t('page.home.heroTitle')}</h1>
+      <p class="hero__intro">{page?.intro?.[locale] ?? t('page.home.heroIntro')}</p>
       <div class="hero__actions">
         <Button href={pathTo('churches', locale)} variant="inverse">
           {t('page.home.ctaChurches')}
@@ -50,10 +54,6 @@ const quickLinks = [
   </section>
 
   <div class="container">
-    <p class="home__notice" role="note">
-      {t('placeholder.notice')}
-    </p>
-
     <section aria-labelledby="quick-links">
       <h2 id="quick-links">{t('page.home.quickLinks')}</h2>
       <ul class="quick-links">
@@ -79,6 +79,15 @@ const quickLinks = [
         </CardGrid>
         <p class="home__more">
           <a href={pathTo('events', locale)}>{t('page.home.allEvents')}</a>
+        </p>
+      </section>
+    )}
+
+    {page?.body?.[locale] && (
+      <section class="home__mission">
+        <Prose text={page.body[locale]} locale={locale} />
+        <p>
+          <a href={pathTo('about', locale)}>{t('page.home.aboutLink')}</a>
         </p>
       </section>
     )}
@@ -133,9 +142,8 @@ const quickLinks = [
     gap: var(--space-3);
     margin-top: var(--space-3);
   }
-  .home__notice {
-    margin-top: var(--space-6);
-    color: var(--color-text-muted);
+  .home__mission {
+    margin-top: var(--space-7);
   }
   .quick-links {
     display: grid;

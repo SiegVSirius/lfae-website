@@ -37,12 +37,43 @@
 - CSP header not added yet (decide once Sanity images/forms/analytics are known).
 - Visual check done on screenshots (home desktop/mobile, menus); no review on real devices or by the owner yet.
 
-## Next: Phase 2 — Content migration (needs)
+## Phase 2 — Content migration ✅ (2026-11-27)
 
-1. **Owner decisions:** confirm DECISIONS §15 items; answer open questions 4 (people in photos), 5 (who reviews PT/ES), 7 (old media links).
-2. **Draft PT content** from `docs/audit/pages/*/content.md` (About, Beliefs/Statement of Faith, CEAPE, Churches ×5 with coordinates from brief §9, Give options + ACIP details as published, Privacy, Terms) and **correct ES** (titles, alts). Mark for native-speaker review.
-3. **Resources:** add the 14 Drive folders (brief §9) and keep the "review Drive permissions" launch blocker (DECISIONS §12).
-4. **Replace samples:** delete `sample: true` entries and build with `HIDE_SAMPLES=true` (or remove the flag logic once no samples remain).
-5. **Images:** pick photos per the answer to Q4; add via `astro:assets` (AVIF/WebP, alt text in both languages); hero image for Home.
-6. **Static map** for Churches (build-time image + Google/Apple Maps links — DECISIONS §3).
-7. Later phases: Sanity loader + Studio + editor guide (DECISIONS §1), contact form + analytics (Phase 4), 410 function, daily rebuild, DNS/email inventory and launch.
+### Done
+
+- **Real content in PT (pt-PT) and ES (es-ES)**, replacing all samples (DECISIONS §16):
+  - **Churches ×5** (`src/content/churches/`): Madrid, Lisboa, Porto, Torres Vedras (COE), Kleinglattbach — addresses, Sunday service times, coordinates (brief §9), Google Maps directions; contact empty (§9).
+  - **About** (mission, vision, values, network & partners, get connected), **What we believe** (10-point Statement of Faith, ES retranslated), **CEAPE** (vision, purpose, scripture, routine, facilities, team, location, published contacts), **Immersion** (short page + external link), **Contact**, **Home** (hero, mission/vision summary), **Give** (Stripe / MB WAY / IBAN exactly as published + ACIP identity), **Privacy Policy** and **Terms** (PT translated, ES completed; legal meaning unchanged).
+  - **Resources ×14**: all Google Drive links as published, PT/ES titles, short descriptions (NEW), 4 categories.
+  - **Event:** Spanish Conference 2026 (Madrid, 5–7 Dec, «coming soon»), kept because it's upcoming; disappears after 7 Dec.
+  - **UI strings and SEO:** every page has a title and a meta description ≤ 155 characters (tested).
+- **Minimal code to display content:** Markdown long text (`src/lib/markdown.ts`, `marked`; external links marked automatically), `giving` collection + Give template, optional image + localized alt on Church/Program/Event (`ContentImage` → `<Picture>` AVIF/WebP), Home/Give/Contact read their page entries, placeholder notices removed, `page.lastUpdated` on legal pages.
+- **Samples never ship:** production builds exclude `sample: true` (only `npm run dev` / `SHOW_SAMPLES=true` show them); the remaining sample event is excluded; a test scans `dist/` for sample/placeholder text.
+- **Images:** COE building photo (no identifiable people) on CEAPE and Torres Vedras; all photos with identifiable people skipped (REVIEW.md).
+- **`REVIEW.md`:** per-page checklist — NEW/CHANGED/UNCLEAR texts, native PT/ES review, scripture verses, payment details for the treasurer, legal sections for ACIP (processors, cookies, missing request form, dates), skipped images, source contradictions.
+- **Docs:** DECISIONS §16 (Phase 2 decisions), CLAUDE.md content rules (Markdown, samples, NEW marking, Bible versions), `lighthouserc.cjs` now lists only permanent URLs.
+
+### Verified (2026-11-27, local Windows)
+
+| Command         | Result                                                                                                                                                                                                                                                                                                             |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `npm run build` | ✅ 40 pages (38 content pages + 2 localized 404s); no sample event page                                                                                                                                                                                                                                            |
+| `npm run check` | ✅ 0 errors, 0 warnings, 0 hints (59 files)                                                                                                                                                                                                                                                                        |
+| `npm run lint`  | ✅ ESLint 0 problems, Prettier clean                                                                                                                                                                                                                                                                               |
+| `npm test`      | ✅ 224 passed, 6 skipped (viewport-specific menu tests; the «untranslated page» test skips because every page is now translated) — axe 0 violations on all 38 routes + 404s; no samples/placeholders in `dist/`; descriptions ≤ 155; 5 churches per locale; payment details exact; 14 Drive links; 10 faith points |
+| `npm run lhci`  | ✅ 14 URLs: Performance/Accessibility/Best Practices/SEO 100 (404: SEO 60 — expected). LCP 0.9 s (1.4 s on the two pages with the COE photo), CLS 0, TBT 0 ms                                                                                                                                                      |
+
+### Not done / not verified
+
+- **Human review** of everything in `REVIEW.md` (PT/ES native speakers, leadership, treasurer, ACIP). Until then the content is a draft.
+- Scripture quotes written from the ARC / RVR1960 texts — **verify word for word** (REVIEW.md).
+- **Not deployed yet** in this phase's commit until pushed; live check of the new content pending.
+- Unchanged from Phase 1: 410 Worker script, daily rebuild (now relevant: the Spanish Conference expires on 7 Dec 2026), CSP header, GitHub Actions run not checked.
+
+## Next: Phase 3 — needs (proposed; confirm the scope)
+
+1. **Owner input from `REVIEW.md`:** answers to the UNCLEAR items (values/vision wording, the «Génesis/Éxodo» folder, «Investors», LFAE vs ACIP beneficiary, leaders' names), native-speaker corrections, treasurer and ACIP sign-off, decision on photos (open question 4) and CEAPE facility photos.
+2. **Daily rebuild** before 7 Dec 2026 so the Spanish Conference disappears on time (free: Cloudflare deploy hook + scheduled GitHub Action, or a Cloudflare Cron Trigger).
+3. **410 Gone** Worker script (frota-code, author archives, old `sitemap-N.xml`).
+4. **Static map** for Churches (build-time image + «Como chegar» links — DECISIONS §3) and, if photos are approved, Home hero and CEAPE images.
+5. Then, per DECISIONS §1/§3: **Sanity** loader + Studio + PT editor guide, **contact form** + Cloudflare Web Analytics (Phase 4), legal updates for the new processors (ACIP), DNS/email inventory and launch.

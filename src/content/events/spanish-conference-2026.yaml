@@ -1,0 +1,16 @@
+# Source: events page (EN "SPANISH CONFERENCE · Madrid – Spain · December 5 to 7 | 2026 ·
+# Registration coming soon!"). Upcoming at migration time (2026-11-27), so kept (DECISIONS §5 only
+# removes past events). It disappears automatically after 2026-12-07. No venue or registration
+# link is published yet.
+title:
+  pt: Conferência de Espanha 2026
+  es: Conferencia de España 2026
+slug:
+  pt: conferencia-de-espanha-2026
+  es: conferencia-de-espana-2026
+startDate: 2026-12-05
+endDate: 2026-12-07
+location:
+  pt: 'Madrid, Espanha'
+  es: 'Madrid, España'
+status: coming-soon

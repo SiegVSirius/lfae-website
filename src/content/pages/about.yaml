@@ -1,20 +1,89 @@
-# SAMPLE ENTRY (Phase 1) — fills the `about` route. Real text is migrated in Phase 2.
-sample: true
+# Source: docs/audit/pages/about-us/content.md (EN) and es--about-us (ES, machine-translated:
+# rewritten). The Statement of Faith moved to `beliefs.yaml`. "A nossa rede / Nuestra red" is NEW
+# (facts from the legal pages and the churches page). No leaders are named in the source (REVIEW.md).
 title:
   pt: Quem somos
   es: Quiénes somos
 intro:
-  pt: '[Exemplo] Texto de abertura provisório da página "Quem somos".'
-  es: '[Ejemplo] Texto de apertura provisional de la página "Quiénes somos".'
+  pt: 'Boas-vindas à Life for All Europe. Gostávamos muito de conhecer quem nos visita!'
+  es: 'Te damos la bienvenida a Life for All Europe. ¡Queremos conocerte!'
+seoDescription:
+  pt: 'Quem somos: a missão, a visão e os valores da Life for All Europe, uma rede de igrejas cristãs em Portugal, Espanha e Alemanha.'
+  es: 'Quiénes somos: la misión, la visión y los valores de Life for All Europe, una red de iglesias cristianas en Portugal, España y Alemania.'
 body:
   pt: |-
-    Este texto é um exemplo e mostra como uma página editável é apresentada.
+    Somos um canal de comunicação que tem como objetivo divulgar a obra do evangelho do **reino de Deus** por toda a terra. A nossa missão é tornar conhecida a mensagem de **Cristo**, com clareza e propósito.
 
-    O conteúdo real (missão, visão, valores) será migrado na Fase 2 e revisto por um falante nativo.
+    **Gostávamos muito de nos encontrar consigo: visite-nos num dos nossos eventos ou reuniões da igreja!**
+
+    ## A nossa missão
+
+    Cumprir o que o Senhor Jesus estabeleceu na Sua Palavra:
+
+    > «E este evangelho do Reino será pregado em todo o mundo, em testemunho a todas as gentes, e então virá o fim.»
+    >
+    > — Mateus 24:14 (ARC)
+
+    ## A nossa visão
+
+    Ser um canal de comunicação eficaz, que divulga a pura **Palavra de Deus** através das redes sociais.
+
+    ## Os nossos valores
+
+    **Amor**, **entusiasmo**, **excelência**, **inclusão** e **compromisso**.
+
+    ## Aquilo em que cremos
+
+    Leia a nossa [declaração de fé](/sobre-nos/cremos/), em dez pontos.
+
+    ## A nossa rede
+
+    Life for All Europe é o nome público com que a **ACIP – Associação Cristã – As Igrejas em Portugal** desenvolve o seu trabalho. Reunimo-nos em [igrejas](/igrejas/) em Lisboa, no Porto, em Torres Vedras, em Madrid e em Kleinglattbach, e formamos missionários no [CEAPE](/programas/ceape/).
+
+    Trabalhamos em parceria com a [Editora Árvore da Vida](https://arvoredavida.org.br) e com o [Instituto Vida Para Todos](https://institutovidaparatodos.org.br).
+
+    ## Ligue-se a nós
+
+    Se quiser conhecer-nos melhor, envie-nos uma mensagem: faremos a ligação com os irmãos da sua cidade. Escreva para [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org) ou use a página de [contacto](/contacto/).
+
+    Subscreva os nossos canais digitais e receba diariamente conteúdo inspirado por Deus: [Instagram](https://www.instagram.com/life.for.all.europe), [YouTube](https://www.youtube.com/@lifeforall-europe) e [Spotify](https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV).
+
+    **Que Deus vos abençoe e vos supra com a Sua VIDA!**
   es: |-
-    Este texto es un ejemplo y muestra cómo se presenta una página editable.
+    Somos un canal de comunicación que tiene como objetivo difundir la obra del evangelio del **reino de Dios** por toda la tierra. Nuestra misión es dar a conocer el mensaje de **Cristo** con claridad y propósito.
 
-    El contenido real (misión, visión, valores) se migrará en la Fase 2.
-seoDescription:
-  pt: 'Quem somos: a missão, a visão e os valores da Life for All Europe.'
-  es: 'Quiénes somos: la misión, la visión y los valores de Life for All Europe.'
+    **¡Nos encantaría conocerte: ven a visitarnos en uno de nuestros eventos o reuniones de la iglesia!**
+
+    ## Nuestra misión
+
+    Cumplir lo que el Señor Jesús estableció en Su Palabra:
+
+    > «Y será predicado este evangelio del reino en todo el mundo, para testimonio a todas las naciones; y entonces vendrá el fin.»
+    >
+    > — Mateo 24:14 (RVR1960)
+
+    ## Nuestra visión
+
+    Ser un canal de comunicación eficaz, que difunde la pura **Palabra de Dios** a través de las redes sociales.
+
+    ## Nuestros valores
+
+    **Amor**, **entusiasmo**, **excelencia**, **inclusión** y **compromiso**.
+
+    ## Lo que creemos
+
+    Lee nuestra [declaración de fe](/es/sobre-nosotros/creencias/), en diez puntos.
+
+    ## Nuestra red
+
+    Life for All Europe es el nombre público con el que **ACIP – Associação Cristã – As Igrejas em Portugal** desarrolla su labor. Nos reunimos en [iglesias](/es/iglesias/) en Lisboa, Oporto, Torres Vedras, Madrid y Kleinglattbach, y formamos misioneros en el [CEAPE](/es/programas/ceape/).
+
+    Trabajamos junto a la [Editora Árvore da Vida](https://arvoredavida.org.br) y al [Instituto Vida Para Todos](https://institutovidaparatodos.org.br).
+
+    ## Conéctate
+
+    Si quieres conocernos mejor, envíanos un mensaje y te pondremos en contacto con los hermanos de tu ciudad. Escribe a [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org) o usa la página de [contacto](/es/contacto/).
+
+    Suscríbete a nuestros canales digitales y recibe cada día contenido inspirado por Dios: [Instagram](https://www.instagram.com/life.for.all.europe), [YouTube](https://www.youtube.com/@lifeforall-europe) y [Spotify](https://open.spotify.com/show/7omrpEfEN794JONo8jfQpV).
+
+    **¡Que Dios os bendiga y os supla con Su VIDA!**

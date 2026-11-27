@@ -41,7 +41,7 @@ _Last updated: 2026-11-27. These decisions override `docs/audit/REBUILD-BRIEF.md
 
 ## 4. Event registrations
 
-**Decision:** **TBD** whether to keep Google Forms.
+**Decision:** keep Google Forms.
 
 **Consequences:**
 - The Event model has a generic **registration URL** field plus a registration status (Open / Coming soon / Closed). This works with Google Forms or any future tool, so the build isn't blocked by this decision.
@@ -63,7 +63,7 @@ _Last updated: 2026-11-27. These decisions override `docs/audit/REBUILD-BRIEF.md
 ## 7. Programs
 
 **Decision:**
-- **Immersion:** hosted on this site, content developed in the future.
+- **Immersion:** keep link as the old website.
 - **Youth (Troops and Captains), Connected Woman, Teenage House:** skipped. No pages at launch.
 
 **Consequences:**
@@ -194,6 +194,20 @@ Made while building Phase 1; confirm or correct.
 10. **Home hero without photo** until the people-in-photos question (Open question 4) is answered.
 11. **Watermark crown** colour: the guide specifies Navy 700; generated from the official crown master by changing only the fill (`scripts/build-assets.mjs`).
 12. **Cloudflare Workers (static assets) instead of Cloudflare Pages** (added after the first deploy): the owner's Cloudflare project was created as a Worker connected to GitHub (Workers Builds, deploy command `npx wrangler deploy`). Same company, same free plan (static asset requests are free and unlimited), and Cloudflare's recommended option for new sites; `_headers`, `_redirects` and nested `404.html` behave as on Pages. `wrangler.toml` now uses `[assets] directory = "./dist"`, `html_handling = "auto-trailing-slash"`, `not_found_handling = "404-page"`. The 410s (item 5) will be a small Worker script in front of the assets instead of a Pages Function. Refines §3 / §13 "Hosting: Cloudflare Pages".
+
+## 16. Phase 2 content decisions (added 2026-11-27) — Decided unless marked Proposed
+
+1. **Spanish Conference 2026** (Madrid, 5–7 Dec 2026) is migrated as a real event (status «coming soon», no registration link yet), because §5 only removes *past* events. It disappears automatically after 7 Dec (requires the daily rebuild, §15.3). *(Owner-approved.)*
+2. **Immersion** stays a short page `/programas/imersao/` with a prominent link to the external programme (as the old site); the navigation points to this page. *(Owner-approved.)*
+3. **Bible versions:** PT = **Almeida Revista e Corrigida (ARC)**, ES = **Reina-Valera 1960 (RVR1960)**; references written as «— Mateus 24:14 (ARC)». Widely used in Portugal / Spain; short quotations with attribution are allowed by the publishers. Each verse is listed in REVIEW.md for word-for-word checking. *(Owner-approved.)*
+4. **CEAPE facility photos** are not in this phase (not in the audit kit); listed in REVIEW.md. *(Owner-approved.)*
+5. **Long text is Markdown** (headings, lists, bold, links, quotes) rendered by `src/lib/markdown.ts` with `marked` (MIT, free). Raw HTML in content is ignored; external links get «↗» + screen-reader text automatically. Replaced by Sanity Portable Text later.
+6. **Giving methods** are a small collection (`src/content/giving/`) so the treasurer can edit payment details without touching templates.
+7. **Images** in content use `astro:assets` (`<Picture>`, AVIF + WebP, responsive widths) with a localized `imageAlt`. Only photos without identifiable people are used until open question 4 is answered (only the COE building photo so far).
+8. **Samples never ship:** `sample: true` entries are shown only in `npm run dev` (or with `SHOW_SAMPLES=true`); production builds exclude them, and a test fails if any sample/placeholder text appears in `dist/`.
+9. **Register — Proposed:** PT uses the impersonal / «você» register usual on Portuguese institutional sites (no «tu»; gendered forms avoided where possible); ES uses «tú» (as most of the old ES site and Spanish church sites).
+10. **Legal pages** were translated without changing their meaning; outdated parts (WordPress cookies, missing request form, processors, dates) are listed in REVIEW.md for ACIP instead of being rewritten.
+11. **Resources:** titles kept as published (programme names like «Troops and Captains» and «Teenage House» stay in English; «Connected Woman» shown as «Mulheres Conectadas», its banner name); short descriptions are NEW; «Investors» has no description until its purpose is confirmed.
 
 ---
 

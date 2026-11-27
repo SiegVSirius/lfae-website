@@ -1,19 +1,43 @@
 ---
-/** Renders plain-text content (paragraphs separated by blank lines). */
-import { paragraphs } from '@/lib/content';
+/** Renders editable long text (Markdown) with readable typography. */
+import type { Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+import { renderMarkdown } from '@/lib/markdown';
 
 interface Props {
   text: string | undefined;
-  lang?: string | undefined;
+  locale: Locale;
+  class?: string;
 }
-const { text, lang } = Astro.props;
-const items = paragraphs(text);
+const { text, locale, class: className } = Astro.props;
+const t = useTranslations(locale);
+const html = renderMarkdown(text, t('a11y.externalSite'));
 ---
 
-{items.length > 0 && (
-  <div class="prose" lang={lang}>
-    {items.map((p) => (
-      <p>{p}</p>
-    ))}
-  </div>
-)}
+{html && <div class:list={['prose', className]} set:html={html} />}
+
+<style>
+  .prose :global(h2) {
+    margin-top: var(--space-7);
+  }
+  .prose :global(h2:first-child),
+  .prose :global(h3:first-child) {
+    margin-top: 0;
+  }
+  .prose :global(ul),
+  .prose :global(ol) {
+    padding-inline-start: var(--space-5);
+  }
+  .prose :global(li) {
+    margin-bottom: var(--space-2);
+  }
+  .prose :global(blockquote) {
+    margin: var(--space-5) 0;
+    padding: var(--space-3) var(--space-5);
+    border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+    background: var(--color-bg-alt);
+  }
+  .prose :global(blockquote p:last-child) {
+    margin-bottom: 0;
+  }
+</style>

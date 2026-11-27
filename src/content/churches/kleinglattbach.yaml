@@ -1,0 +1,19 @@
+# Source: churches page ("Sundays at 10:15"); coordinates: brief §9.
+order: 5
+name:
+  pt: Igreja em Kleinglattbach
+  es: Iglesia en Kleinglattbach
+slug:
+  pt: kleinglattbach
+  es: kleinglattbach
+city: Kleinglattbach
+country:
+  pt: Alemanha
+  es: Alemania
+address: 'Adenauerstraße 16, 71665 Kleinglattbach'
+services:
+  - day: sunday
+    time: '10:15'
+coordinates:
+  lat: 48.953545
+  lng: 8.983454

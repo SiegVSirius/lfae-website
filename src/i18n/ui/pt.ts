@@ -82,40 +82,52 @@ export const pt = {
   'page.home.giveText':
     'A sua oferta ajuda-nos a anunciar o evangelho e a cuidar das igrejas na Europa.',
   'page.home.accent': 'Juntos',
+  'page.home.aboutLink': 'Conheça-nos melhor',
+  'page.lastUpdated': 'Última atualização: {date}',
 
   'page.about.title': 'Quem somos',
   'page.about.description':
-    'Quem somos: a história, a missão, a visão e os valores da Life for All Europe.',
+    'Quem somos: a missão, a visão e os valores da Life for All Europe, uma rede de igrejas cristãs na Europa.',
   'page.beliefs.title': 'O que cremos',
-  'page.beliefs.description': 'A declaração de fé da Life for All Europe.',
+  'page.beliefs.description': 'A declaração de fé da Life for All Europe, em dez pontos.',
   'page.churches.title': 'Igrejas',
   'page.churches.description':
-    'Encontre uma igreja da Life for All Europe perto de si: moradas e horários dos cultos.',
-  'page.churches.intro': 'Moradas e horários das nossas igrejas na Europa.',
+    'Igrejas da Life for All Europe em Lisboa, Porto, Torres Vedras, Madrid e Kleinglattbach: moradas, horários dos cultos e como chegar.',
+  'page.churches.intro':
+    'Moradas e horários dos cultos das nossas igrejas. Visite-nos num domingo!',
   'page.churches.empty': 'Ainda não há igrejas publicadas.',
   'page.events.title': 'Eventos',
-  'page.events.description': 'Conferências e encontros da Life for All Europe.',
+  'page.events.description':
+    'Próximas conferências e encontros da Life for All Europe: datas, locais e inscrições.',
   'page.events.intro': 'Conferências, encontros e outras atividades.',
   'page.programs.title': 'Programas',
-  'page.programs.description': 'Programas de formação e missão da Life for All Europe.',
-  'page.programs.intro': 'Formação missionária e programas para crescer na vida cristã.',
+  'page.programs.description':
+    'Programas da Life for All Europe: o CEAPE, centro de formação missionária em Torres Vedras, e a Imersão em inglês.',
+  'page.programs.intro': 'Formação missionária e outros programas para crescer na vida cristã.',
   'page.resources.title': 'Recursos',
   'page.resources.description':
-    'Materiais das conferências, hinos, identidade visual e outros recursos.',
-  'page.resources.intro': 'Materiais para descarregar e usar nas igrejas.',
+    'Materiais da Life for All Europe no Google Drive: identidade visual, hinos e letras, gritos de guerra e materiais das conferências.',
+  'page.resources.intro': 'Materiais para descarregar e usar nas igrejas. Abrem no Google Drive.',
   'page.resources.empty': 'Ainda não há recursos publicados.',
   'page.give.title': 'Doar',
-  'page.give.description': 'Como apoiar a Life for All Europe com uma oferta.',
+  'page.give.description':
+    'Apoie a Life for All Europe com um donativo: cartão, Multibanco, MB WAY ou transferência bancária.',
   'page.give.intro': 'Formas de contribuir para a obra da Life for All Europe.',
   'page.contact.title': 'Contacto',
-  'page.contact.description': 'Fale connosco. Respondemos por email.',
+  'page.contact.description':
+    'Fale com a Life for All Europe: escreva para staff@lifeforall-europe.org ou visite uma das nossas igrejas.',
   'page.contact.intro': 'Tem uma pergunta ou quer visitar uma igreja? Escreva-nos.',
   'page.contact.emailLabel': 'Email geral',
+  'page.contact.followTitle': 'Siga-nos',
   'page.contact.formPending': 'O formulário de contacto será acrescentado numa fase seguinte.',
   'page.privacy.title': 'Política de privacidade',
-  'page.privacy.description': 'Como a ACIP trata os seus dados pessoais.',
+  'page.privacy.description':
+    'Como a ACIP (Life for All Europe) trata os seus dados pessoais e como exercer os seus direitos.',
   'page.terms.title': 'Termos de serviço',
-  'page.terms.description': 'Condições de utilização do site da Life for All Europe.',
+  'page.terms.description':
+    'Condições de utilização dos serviços e eventos da Life for All Europe.',
+
+  'give.methodsTitle': 'Formas de doar',
 
   'events.emptyTitle': 'De momento não há eventos agendados',
   'events.emptyText':
@@ -135,6 +147,7 @@ export const pt = {
   'church.contact': 'Contacto',
   'church.contactFallback': 'Para mais informações, escreva para',
   'church.details': 'Ver igreja',
+  'church.seoDescription': '{name}: {address}. Cultos: {services}.',
   'church.day.sunday': 'Domingo',
   'church.day.monday': 'Segunda-feira',
   'church.day.tuesday': 'Terça-feira',

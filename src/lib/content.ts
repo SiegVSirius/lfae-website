@@ -7,10 +7,10 @@ import type { Locale, Localized } from '@/i18n/config';
 import { byStartDate, isUpcoming } from './events';
 
 /**
- * Sample entries are shown while the site is being built (Phase 1). Set `HIDE_SAMPLES=true`
- * (build env var) once real content exists — see PROGRESS.md.
+ * Sample entries (`sample: true`) never appear in production builds. They are visible only in
+ * `npm run dev`, or in a build with `SHOW_SAMPLES=true` (e.g. to preview a template).
  */
-export const showSamples = import.meta.env['HIDE_SAMPLES'] !== 'true';
+export const showSamples = import.meta.env.DEV || import.meta.env['SHOW_SAMPLES'] === 'true';
 
 type WithSample = { data: { sample: boolean } };
 const visible = <T extends WithSample>(entry: T): boolean => showSamples || !entry.data.sample;
@@ -57,16 +57,15 @@ export async function getResources(locale?: Locale): Promise<CollectionEntry<'re
     .sort((a, b) => a.data.order - b.data.order);
 }
 
+export async function getGiving(locale?: Locale): Promise<CollectionEntry<'giving'>[]> {
+  const all = await getCollection('giving', visible);
+  return all
+    .filter((g) => !locale || hasLocale(g.data.title, locale))
+    .sort((a, b) => a.data.order - b.data.order);
+}
+
 /** Editable page content for a route key (e.g. `about`), if it exists and is visible. */
 export async function getPage(id: string): Promise<CollectionEntry<'pages'> | undefined> {
   const [entry] = await getCollection('pages', (p) => p.id === id && visible(p));
   return entry;
-}
-
-/** Splits plain text into paragraphs on blank lines. */
-export function paragraphs(text: string | undefined): string[] {
-  return (text ?? '')
-    .split(/\r?\n\s*\r?\n/)
-    .map((p) => p.trim())
-    .filter(Boolean);
 }

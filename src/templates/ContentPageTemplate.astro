@@ -1,7 +1,7 @@
 ---
 /**
- * Editable text page (About, Beliefs, Privacy, Terms). Uses the `pages` entry whose ID equals
- * the route key when it exists in this locale; otherwise shows the Phase 1 placeholder.
+ * Editable text page (About, Beliefs, Privacy, Terms): renders the `pages` entry whose ID equals
+ * the route key. Falls back to the UI title and a short notice if the entry is missing.
  */
 import PageHeader from '@/components/sections/PageHeader.astro';
 import Prose from '@/components/ui/Prose.astro';
@@ -38,8 +38,12 @@ const updated = page?.updatedAt
     sample={page?.sample ?? false}
   />
   <div class="container section">
-    {page ? <Prose text={page.body?.[locale]} /> : <p class="prose">{t('placeholder.body')}</p>}
-    {updated && <p class="updated">{updated}</p>}
+    {page ? (
+      <Prose text={page.body?.[locale]} locale={locale} />
+    ) : (
+      <p class="prose">{t('placeholder.body')}</p>
+    )}
+    {updated && <p class="updated">{t('page.lastUpdated', { date: updated })}</p>}
   </div>
 </BaseLayout>
 
@@ -48,6 +52,7 @@ const updated = page?.updatedAt
     padding-block: var(--space-7);
   }
   .updated {
+    margin-top: var(--space-6);
     color: var(--color-text-muted);
   }
 </style>

@@ -1,9 +1,12 @@
 ---
-/** Contact placeholder: general email now; the form arrives in Phase 4 (DECISIONS §3). */
+/** Contact: general email + text from the `contact` page entry. The form arrives in Phase 4. */
 import PageHeader from '@/components/sections/PageHeader.astro';
+import ExternalLink from '@/components/ui/ExternalLink.astro';
+import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
 import { useTranslations } from '@/i18n/utils';
+import { getPage } from '@/lib/content';
 import { site } from '@/lib/site';
 
 interface Props {
@@ -11,19 +14,19 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+const entry = await getPage('contact');
+const page = entry?.data.title[locale] ? entry.data : undefined;
+
+const title = page?.title[locale] ?? t('page.contact.title');
+const description = page?.seoDescription?.[locale] ?? t('page.contact.description');
 ---
 
-<BaseLayout
-  locale={locale}
-  routeRef={{ key: 'contact' }}
-  title={t('page.contact.title')}
-  description={t('page.contact.description')}
->
+<BaseLayout locale={locale} routeRef={{ key: 'contact' }} title={title} description={description}>
   <PageHeader
     locale={locale}
-    title={t('page.contact.title')}
-    intro={t('page.contact.intro')}
-    placeholder
+    title={title}
+    intro={page?.intro?.[locale] ?? t('page.contact.intro')}
+    placeholder={!page}
   />
   <div class="container section">
     <h2 class="contact__label">{t('page.contact.emailLabel')}</h2>
@@ -32,7 +35,25 @@ const t = useTranslations(locale);
         {site.email}
       </a>
     </p>
-    <p class="contact__pending">{t('page.contact.formPending')}</p>
+    <Prose text={page?.body?.[locale]} locale={locale} />
+    <h2 class="contact__label">{t('page.contact.followTitle')}</h2>
+    <ul class="contact__social">
+      <li>
+        <ExternalLink href={site.social.instagram} locale={locale}>
+          {t('social.instagram')}
+        </ExternalLink>
+      </li>
+      <li>
+        <ExternalLink href={site.social.youtube} locale={locale}>
+          {t('social.youtube')}
+        </ExternalLink>
+      </li>
+      <li>
+        <ExternalLink href={site.social.spotify} locale={locale}>
+          {t('social.spotify')}
+        </ExternalLink>
+      </li>
+    </ul>
   </div>
 </BaseLayout>
 
@@ -41,16 +62,22 @@ const t = useTranslations(locale);
     padding-block: var(--space-7);
   }
   .contact__label {
-    margin-top: 0;
+    margin-top: var(--space-6);
     font-size: var(--text-xl);
   }
-  .contact__email {
+  .contact__label:first-child {
+    margin-top: 0;
+  }
+  .contact__email,
+  .contact__social :global(a) {
     display: inline-flex;
     align-items: center;
     min-height: var(--size-target);
     font-size: var(--text-lg);
   }
-  .contact__pending {
-    color: var(--color-text-muted);
+  .contact__social {
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 </style>

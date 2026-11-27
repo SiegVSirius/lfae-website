@@ -106,7 +106,9 @@ docs/audit/        Site audit (read-only reference)
 - Collections: **Event, Church, Program, Resource, Page** (no Album).
 - Localized fields are objects keyed by locale (`title: { pt, es }`); `pt` is required, other locales optional (a missing locale = "not translated yet").
 - Keep **required fields minimal**; every field gets a `.describe()` written for non-technical volunteers.
-- Sample entries are marked `sample: true` and must never be shown in production builds once real content exists.
+- Sample entries are marked `sample: true`; they appear only in `npm run dev` (or with `SHOW_SAMPLES=true`) and never in production builds (enforced by `tests/e2e/content.spec.ts`).
+- Long text fields are **Markdown** (rendered by `src/lib/markdown.ts`; raw HTML ignored). Payment methods live in `src/content/giving/`. Content images live in `src/assets/images/` and go through `astro:assets` with a localized `imageAlt`; no photos of identifiable people until DECISIONS open question 4 is answered.
+- Every text written without a source is listed as NEW in `REVIEW.md`; never invent facts, dates, names or numbers. PT is pt-PT, ES is es-ES; scripture: ARC (PT) and RVR1960 (ES) — DECISIONS §16.
 - Events: `status` (`open` / `coming-soon` / `closed`), generic `registrationUrl`, `startDate`/`endDate`; events after their end date are **excluded automatically at build time** (rebuild daily to keep it current).
 
 ## Performance

@@ -1,0 +1,19 @@
+# Source: churches page. No postal code is published, so none is added (REVIEW.md).
+order: 3
+name:
+  pt: Igreja no Porto
+  es: Iglesia en Oporto
+slug:
+  pt: porto
+  es: oporto
+city: Porto
+country:
+  pt: Portugal
+  es: Portugal
+address: 'Rua Antero de Quental 1046, Porto'
+services:
+  - day: sunday
+    time: '10:00'
+coordinates:
+  lat: 41.167453
+  lng: -8.610805

@@ -1,14 +1,15 @@
 /**
- * Content collections (Phase 1: YAML files in src/content/; later: a Sanity loader).
+ * Content collections (YAML files in src/content/; later: a Sanity loader).
  *
  * Shape rules so Sanity can replace the `glob` loader without template changes:
  *  - entry IDs are stable, language-neutral (`church-madrid`), never localized;
  *  - every translatable field is an object keyed by locale (`{ pt, es }`), `pt` required;
- *  - long text is plain paragraphs separated by a blank line (later: Portable Text);
- *  - references use entry IDs (`reference('churches')`).
+ *  - long text is Markdown (later: Portable Text), rendered by src/lib/markdown.ts;
+ *  - references use entry IDs (`reference('churches')`);
+ *  - images live in src/assets/ and are referenced by relative path (later: Sanity assets).
  * Field descriptions are written for volunteer editors and will become Sanity help texts.
  */
-import { defineCollection, reference } from 'astro:content';
+import { defineCollection, reference, type SchemaContext } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
@@ -19,6 +20,9 @@ const localized = <T extends z.ZodType>(schema: T) =>
     es: schema.optional(),
   });
 
+const MARKDOWN_HELP =
+  'Pode usar formatação simples: "## Título", "- item de lista", "**negrito**", "[texto](endereço)". Separe parágrafos com uma linha em branco.';
+
 const slug = z
   .string()
   .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'Só letras minúsculas sem acentos, números e hífenes.');
@@ -26,13 +30,25 @@ const slug = z
 const sample = z
   .boolean()
   .default(false)
-  .describe('Entrada de exemplo usada durante a construção do site. Não marque em conteúdo real.');
+  .describe(
+    'Entrada de exemplo usada durante a construção do site. Nunca aparece no site publicado. Não marque em conteúdo real.',
+  );
 
 const order = z
   .number()
   .int()
   .default(100)
   .describe('Ordem na lista (números menores aparecem primeiro). Pode deixar em branco.');
+
+/** Optional image + localized alt text (no text inside images; CLAUDE.md i18n rules). */
+const imageFields = ({ image }: SchemaContext) => ({
+  image: image()
+    .optional()
+    .describe('Fotografia (sem texto na imagem; sem pessoas identificáveis sem autorização).'),
+  imageAlt: localized(z.string())
+    .optional()
+    .describe('Descrição curta da imagem para quem não a vê. Obrigatória se houver imagem.'),
+});
 
 /**
  * Entry ID = file name without extension (stable, language-neutral). `generateId` is required:
@@ -47,112 +63,114 @@ const yamlFiles = (dir: string) =>
 
 const events = defineCollection({
   loader: yamlFiles('events'),
-  schema: z.object({
-    sample,
-    title: localized(z.string().min(1)).describe(
-      'Nome do evento, por exemplo "Conferência Europeia 2027".',
-    ),
-    slug: localized(slug).describe(
-      'Parte final do endereço da página, por exemplo "conferencia-europeia-2027".',
-    ),
-    summary: localized(z.string())
-      .optional()
-      .describe('Uma ou duas frases que aparecem na lista de eventos.'),
-    description: localized(z.string())
-      .optional()
-      .describe('Texto completo. Separe parágrafos com uma linha em branco.'),
-    startDate: z.coerce.date().describe('Dia em que o evento começa (AAAA-MM-DD).'),
-    endDate: z.coerce
-      .date()
-      .optional()
-      .describe(
-        'Último dia do evento. Deixe em branco se dura só um dia. O evento desaparece do site depois deste dia.',
+  schema: (ctx) =>
+    z.object({
+      sample,
+      title: localized(z.string().min(1)).describe(
+        'Nome do evento, por exemplo "Conferência Europeia 2027".',
       ),
-    location: localized(z.string()).describe('Cidade e país, por exemplo "Madrid, Espanha".'),
-    venue: z.string().optional().describe('Nome do local e morada, se já forem conhecidos.'),
-    church: reference('churches').optional().describe('Igreja anfitriã, se houver.'),
-    status: z
-      .enum(['open', 'coming-soon', 'closed'])
-      .default('coming-soon')
-      .describe('Estado das inscrições: abertas, em breve ou fechadas.'),
-    registrationUrl: z
-      .url()
-      .optional()
-      .describe(
-        'Endereço do formulário de inscrição (Google Forms ou outro). Só aparece com inscrições abertas.',
+      slug: localized(slug).describe(
+        'Parte final do endereço da página, por exemplo "conferencia-europeia-2027".',
       ),
-    image: z.string().optional().describe('Imagem do evento (sem texto na imagem).'),
-    imageAlt: localized(z.string())
-      .optional()
-      .describe('Descrição curta da imagem para quem não a vê.'),
-  }),
+      summary: localized(z.string())
+        .optional()
+        .describe('Uma ou duas frases que aparecem na lista de eventos.'),
+      description: localized(z.string()).optional().describe(`Texto completo. ${MARKDOWN_HELP}`),
+      startDate: z.coerce.date().describe('Dia em que o evento começa (AAAA-MM-DD).'),
+      endDate: z.coerce
+        .date()
+        .optional()
+        .describe(
+          'Último dia do evento. Deixe em branco se dura só um dia. O evento desaparece do site depois deste dia.',
+        ),
+      location: localized(z.string()).describe('Cidade e país, por exemplo "Madrid, Espanha".'),
+      venue: z.string().optional().describe('Nome do local e morada, se já forem conhecidos.'),
+      church: reference('churches').optional().describe('Igreja anfitriã, se houver.'),
+      status: z
+        .enum(['open', 'coming-soon', 'closed'])
+        .default('coming-soon')
+        .describe('Estado das inscrições: abertas, em breve ou fechadas.'),
+      registrationUrl: z
+        .url()
+        .optional()
+        .describe(
+          'Endereço do formulário de inscrição (Google Forms ou outro). Só aparece com inscrições abertas.',
+        ),
+      ...imageFields(ctx),
+    }),
 });
 
 const churches = defineCollection({
   loader: yamlFiles('churches'),
-  schema: z.object({
-    sample,
-    order,
-    name: localized(z.string().min(1)).describe('Nome da igreja, por exemplo "Igreja em Madrid".'),
-    slug: localized(slug).describe('Parte final do endereço da página, por exemplo "madrid".'),
-    city: z.string().min(1).describe('Cidade.'),
-    country: localized(z.string().min(1)).describe('País, escrito em cada língua.'),
-    address: z.string().min(1).describe('Morada completa, como deve aparecer no site.'),
-    services: z
-      .array(
-        z.object({
-          day: z.enum([
-            'sunday',
-            'monday',
-            'tuesday',
-            'wednesday',
-            'thursday',
-            'friday',
-            'saturday',
-          ]),
-          time: z.string().regex(/^\d{2}:\d{2}$/, 'Use o formato HH:MM, por exemplo 10:30.'),
-        }),
-      )
-      .default([])
-      .describe('Dias e horas dos cultos.'),
-    coordinates: z
-      .object({ lat: z.number().min(-90).max(90), lng: z.number().min(-180).max(180) })
-      .optional()
-      .describe('Coordenadas para o mapa (copie do Google Maps).'),
-    contact: z
-      .object({
-        name: z.string().optional(),
-        phone: z.string().optional(),
-        email: z.email().optional(),
-      })
-      .optional()
-      .describe('Pessoa de contacto da igreja. Por agora fica vazio (DECISIONS §9).'),
-    description: localized(z.string()).optional().describe('Texto opcional sobre a igreja.'),
-  }),
+  schema: (ctx) =>
+    z.object({
+      sample,
+      order,
+      name: localized(z.string().min(1)).describe(
+        'Nome da igreja, por exemplo "Igreja em Madrid".',
+      ),
+      slug: localized(slug).describe('Parte final do endereço da página, por exemplo "madrid".'),
+      city: z.string().min(1).describe('Cidade.'),
+      country: localized(z.string().min(1)).describe('País, escrito em cada língua.'),
+      address: z.string().min(1).describe('Morada completa, como deve aparecer no site.'),
+      services: z
+        .array(
+          z.object({
+            day: z.enum([
+              'sunday',
+              'monday',
+              'tuesday',
+              'wednesday',
+              'thursday',
+              'friday',
+              'saturday',
+            ]),
+            time: z.string().regex(/^\d{2}:\d{2}$/, 'Use o formato HH:MM, por exemplo 10:30.'),
+          }),
+        )
+        .default([])
+        .describe('Dias e horas dos cultos.'),
+      coordinates: z
+        .object({ lat: z.number().min(-90).max(90), lng: z.number().min(-180).max(180) })
+        .optional()
+        .describe('Coordenadas para o mapa (copie do Google Maps).'),
+      contact: z
+        .object({
+          name: z.string().optional(),
+          phone: z.string().optional(),
+          email: z.email().optional(),
+        })
+        .optional()
+        .describe('Pessoa de contacto da igreja. Por agora fica vazio (DECISIONS §9).'),
+      description: localized(z.string())
+        .optional()
+        .describe(`Texto opcional sobre a igreja. ${MARKDOWN_HELP}`),
+      ...imageFields(ctx),
+    }),
 });
 
 const programs = defineCollection({
   loader: yamlFiles('programs'),
-  schema: z.object({
-    sample,
-    order,
-    title: localized(z.string().min(1)).describe('Nome do programa, por exemplo "CEAPE".'),
-    slug: localized(slug).describe('Parte final do endereço, por exemplo "ceape" ou "imersao".'),
-    summary: localized(z.string()).describe(
-      'Uma ou duas frases para a lista de programas e o menu.',
-    ),
-    description: localized(z.string())
-      .optional()
-      .describe('Texto completo. Separe parágrafos com uma linha em branco.'),
-    keyFacts: z
-      .array(z.object({ label: localized(z.string()), value: localized(z.string()) }))
-      .default([])
-      .describe('Factos rápidos, por exemplo "Duração: 1 ano".'),
-    externalUrl: z
-      .url()
-      .optional()
-      .describe('Site externo do programa, se existir (por exemplo, o programa de Imersão).'),
-  }),
+  schema: (ctx) =>
+    z.object({
+      sample,
+      order,
+      title: localized(z.string().min(1)).describe('Nome do programa, por exemplo "CEAPE".'),
+      slug: localized(slug).describe('Parte final do endereço, por exemplo "ceape" ou "imersao".'),
+      summary: localized(z.string()).describe(
+        'Uma ou duas frases para a lista de programas e o menu.',
+      ),
+      description: localized(z.string()).optional().describe(`Texto completo. ${MARKDOWN_HELP}`),
+      keyFacts: z
+        .array(z.object({ label: localized(z.string()), value: localized(z.string()) }))
+        .default([])
+        .describe('Factos rápidos, por exemplo "Desde: 1998".'),
+      externalUrl: z
+        .url()
+        .optional()
+        .describe('Site externo do programa, se existir (por exemplo, o programa de Imersão).'),
+      ...imageFields(ctx),
+    }),
 });
 
 const resources = defineCollection({
@@ -170,6 +188,27 @@ const resources = defineCollection({
   }),
 });
 
+/** Ways to give (Give page). Payment details must be checked by the treasurer (REVIEW.md). */
+const giving = defineCollection({
+  loader: yamlFiles('giving'),
+  schema: z.object({
+    sample,
+    order,
+    title: localized(z.string().min(1)).describe(
+      'Nome da forma de doar, por exemplo "Transferência bancária".',
+    ),
+    description: localized(z.string())
+      .optional()
+      .describe('Frase curta, por exemplo "Só em Portugal".'),
+    details: z
+      .array(z.object({ label: localized(z.string()), value: z.string() }))
+      .default([])
+      .describe('Dados a mostrar, por exemplo "IBAN: PT50 …". Copie exatamente.'),
+    url: z.url().optional().describe('Link para pagar online (por exemplo, o link do Stripe).'),
+    buttonLabel: localized(z.string()).optional().describe('Texto do botão do link, se houver.'),
+  }),
+});
+
 /** Editable text pages. The entry ID is the route key it fills (e.g. `about`, `privacy`). */
 const pages = defineCollection({
   loader: yamlFiles('pages'),
@@ -177,14 +216,12 @@ const pages = defineCollection({
     sample,
     title: localized(z.string().min(1)).describe('Título da página.'),
     intro: localized(z.string()).optional().describe('Parágrafo de abertura, em destaque.'),
-    body: localized(z.string())
+    body: localized(z.string()).optional().describe(`Texto da página. ${MARKDOWN_HELP}`),
+    seoDescription: localized(z.string().max(155))
       .optional()
-      .describe('Texto da página. Separe parágrafos com uma linha em branco.'),
-    seoDescription: localized(z.string().max(160))
-      .optional()
-      .describe('Resumo para o Google e as redes sociais (até 160 caracteres).'),
+      .describe('Resumo para o Google e as redes sociais (até 155 caracteres).'),
     updatedAt: z.coerce.date().optional().describe('Data da última atualização (páginas legais).'),
   }),
 });
 
-export const collections = { events, churches, programs, resources, pages };
+export const collections = { events, churches, programs, resources, giving, pages };

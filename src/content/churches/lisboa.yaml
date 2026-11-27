@@ -1,0 +1,20 @@
+# Source: churches page (address, service time); postal code from the Privacy Policy / Terms
+# (ACIP headquarters, same address); coordinates: brief §9.
+order: 2
+name:
+  pt: Igreja em Lisboa
+  es: Iglesia en Lisboa
+slug:
+  pt: lisboa
+  es: lisboa
+city: Lisboa
+country:
+  pt: Portugal
+  es: Portugal
+address: 'Rua Cruz da Carreira, 4B, 1150-119 Lisboa'
+services:
+  - day: sunday
+    time: '10:00'
+coordinates:
+  lat: 38.724395
+  lng: -9.140555

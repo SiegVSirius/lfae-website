@@ -1,0 +1,10 @@
+# Source: resources page, "Work Center" = Centro de Obra (COE). Description: NEW.
+order: 9
+category: programs
+title:
+  pt: Centro de Obra (COE)
+  es: Centro de Obra (COE)
+description:
+  pt: 'Materiais do Centro de Obra em Torres Vedras.'
+  es: 'Materiales del Centro de Obra en Torres Vedras.'
+url: 'https://drive.google.com/drive/folders/13rEq7ULXjjeb3RHu7SjFLyaROVMAJXhe?usp=drive_link'

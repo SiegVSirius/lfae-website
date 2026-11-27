@@ -1,0 +1,10 @@
+# Source: resources page, "CEAPE". Description: NEW.
+order: 6
+category: programs
+title:
+  pt: CEAPE
+  es: CEAPE
+description:
+  pt: 'Materiais do centro de formação missionária.'
+  es: 'Materiales del centro de formación misionera.'
+url: 'https://drive.google.com/drive/folders/1rcJC-4G7dqSFuE5WLB-FfHL-aKhX0-yi?usp=drive_link'

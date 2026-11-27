@@ -1,0 +1,14 @@
+# Source: offers page — MB WAY, "Exclusive to Portugal", Beneficiary LFAE, Number +351 912 575 548.
+# Copied exactly. To be verified by the treasurer (REVIEW.md).
+order: 2
+title:
+  pt: MB WAY
+  es: MB WAY
+description:
+  pt: 'Exclusivo para Portugal.'
+  es: 'Exclusivo para Portugal.'
+details:
+  - label: { pt: Beneficiário, es: Beneficiario }
+    value: 'LFAE'
+  - label: { pt: Número, es: Número }
+    value: '+351 912 575 548'

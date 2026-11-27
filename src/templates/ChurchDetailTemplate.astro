@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import PageHeader from '@/components/sections/PageHeader.astro';
+import ContentImage from '@/components/ui/ContentImage.astro';
 import ExternalLink from '@/components/ui/ExternalLink.astro';
 import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -28,7 +29,11 @@ const hasContact = Boolean(d.contact?.name || d.contact?.phone || d.contact?.ema
   locale={locale}
   routeRef={routeRef}
   title={name}
-  description={`${name} — ${d.address}`}
+  description={t('church.seoDescription', {
+    name,
+    address: d.address,
+    services: d.services.map((s) => serviceLabel(s, t)).join(', '),
+  })}
   jsonLd={churchLd(church, locale, url)}
 >
   <PageHeader
@@ -39,6 +44,7 @@ const hasContact = Boolean(d.contact?.name || d.contact?.phone || d.contact?.ema
     sample={d.sample}
   />
   <div class="container section">
+    <ContentImage image={d.image} alt={d.imageAlt} locale={locale} priority />
     <dl class="facts">
       <div>
         <dt>{t('church.address')}</dt>
@@ -83,7 +89,7 @@ const hasContact = Boolean(d.contact?.name || d.contact?.phone || d.contact?.ema
         )}
       </div>
     </dl>
-    <Prose text={d.description?.[locale]} />
+    <Prose text={d.description?.[locale]} locale={locale} />
   </div>
 </BaseLayout>
 

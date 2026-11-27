@@ -1,0 +1,29 @@
+# Source: churches page ("Centro de Obra | Life for All Europe", Sunday 10:30) and the CEAPE page
+# (full address "R. Simão 20, 2560-044 A dos Cunhados, Torres Vedras"); coordinates: brief §9.
+order: 4
+name:
+  pt: Centro de Obra (COE) – Torres Vedras
+  es: Centro de Obra (COE) – Torres Vedras
+slug:
+  pt: torres-vedras
+  es: torres-vedras
+city: Torres Vedras
+country:
+  pt: Portugal
+  es: Portugal
+address: 'Rua Simão 20, 2560-044 A dos Cunhados, Torres Vedras'
+services:
+  - day: sunday
+    time: '10:30'
+coordinates:
+  lat: 39.13016
+  lng: -9.319465
+description:
+  pt: |-
+    O Centro de Obra Life for All Europe (COE) é também a casa do [CEAPE](/programas/ceape/), o nosso centro de formação missionária.
+  es: |-
+    El Centro de Obra Life for All Europe (COE) es también la sede del [CEAPE](/es/programas/ceape/), nuestro centro de formación misionera.
+image: ../../assets/images/coe-building.jpeg
+imageAlt:
+  pt: 'Edifício do Centro de Obra em Torres Vedras, com uma escadaria larga à entrada.'
+  es: 'Edificio del Centro de Obra en Torres Vedras, con una amplia escalinata en la entrada.'

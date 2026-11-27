@@ -1,0 +1,20 @@
+# Source: docs/audit/pages/churches/content.md (address, service time); coordinates: brief §9.
+order: 1
+name:
+  pt: Igreja em Madrid
+  es: Iglesia en Madrid
+slug:
+  pt: madrid
+  es: madrid
+city: Madrid
+country:
+  pt: Espanha
+  es: España
+address: 'Calle de los Algodonales 40, Madrid'
+services:
+  - day: sunday
+    time: '11:00'
+coordinates:
+  lat: 40.461296
+  lng: -3.702508
+# contact: left empty on purpose (DECISIONS §9: per-church contacts later)

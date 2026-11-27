@@ -1,0 +1,11 @@
+# Source: resources page, "Connected Woman"; the programme's own name on its banners is
+# "Mulheres Conectadas". Description: NEW.
+order: 8
+category: programs
+title:
+  pt: Mulheres Conectadas
+  es: Mulheres Conectadas
+description:
+  pt: 'Materiais do programa para mulheres.'
+  es: 'Materiales del programa para mujeres.'
+url: 'https://drive.google.com/drive/folders/14_x5Hm2PurMXYwMUE48cX0d6BoTdsvxP?usp=drive_link'

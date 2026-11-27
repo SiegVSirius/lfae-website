@@ -1,0 +1,488 @@
+# Translation of the published EN Privacy Policy (docs/audit/pages/privacy-policy/content.md).
+# The published ES version was English apart from its title. Legal meaning unchanged: sections that
+# must be updated for the new site (cookies, processors, request form) are listed in REVIEW.md and
+# need ACIP approval before any change.
+title:
+  pt: Política de privacidade
+  es: Política de privacidad
+seoDescription:
+  pt: 'Como a ACIP (Life for All Europe) recolhe, utiliza e protege os seus dados pessoais, e como pode exercer os seus direitos (RGPD).'
+  es: 'Cómo ACIP (Life for All Europe) recoge, utiliza y protege tus datos personales, y cómo puedes ejercer tus derechos (RGPD).'
+updatedAt: 2025-06-18
+body:
+  pt: |-
+    **Data de entrada em vigor:** 27/06/2025
+
+    ## 1. Dados da organização
+
+    Esta Política de Privacidade aplica-se às atividades da **ASSOCIAÇÃO CRISTÃ – AS IGREJAS EM PORTUGAL**, doravante designada ACIP («nós» ou «nosso»), associação sem fins lucrativos com sede na Rua Cruz da Carreira, 4B, 1150-119 Lisboa, Portugal, que atua publicamente com o nome **Life for All – Europe**.
+
+    A ACIP é a **entidade jurídica e responsável pelo tratamento** de todos os dados relativos às atividades realizadas com o nome **Life for All – Europe**. Quando interage connosco através desta identidade pública (por exemplo, eventos, sites, transmissões em direto, redes sociais ou email), os seus dados são recolhidos e tratados pela ACIP nos termos desta Política de Privacidade.
+
+    Para questões sobre proteção de dados, contacte o nosso Encarregado da Proteção de Dados através de [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+
+    ## 2. Que dados pessoais recolhemos
+
+    A ACIP pode recolher e tratar os seguintes tipos de dados pessoais:
+
+    - Nome completo
+    - Endereço de email
+    - Número de telefone
+    - Data de nascimento, género, país de nascimento
+    - País e cidade de residência
+    - Línguas faladas
+    - Alergias (alimentares ou a medicamentos)
+    - Número de voo de chegada/partida e informações de viagem (quando necessário para coordenar transportes)
+    - Dados de participação em eventos
+    - Fotografias e gravações de vídeo durante os eventos
+    - Endereço IP, dados do dispositivo e do navegador
+    - Interações em transmissões em direto (através do YouTube)
+    - Comprovativos de pagamento (por exemplo, comprovativo de transferência bancária com os dados do ordenante e da transação, que podem incluir IBAN, nome do ordenante, ID da transação e dados bancários)
+
+    Quando os comprovativos de pagamento são enviados por WhatsApp, podemos recolher o número de telefone do remetente e quaisquer outros dados pessoais incluídos na mensagem ou nos ficheiros.
+
+    ## 3. Como recolhemos os seus dados
+
+    A ACIP recolhe os seus dados quando:
+
+    - Se inscreve em eventos através do Google Forms
+    - Nos contacta ou nos fornece informações diretamente
+    - Participa em transmissões em direto ou em eventos presenciais
+
+    ## 4. Porque recolhemos os seus dados
+
+    A ACIP trata os seus dados para:
+
+    - Inscrever e organizar os participantes dos eventos
+    - Coordenar a logística dos eventos (por exemplo, necessidades alimentares, recolha em viagens)
+    - Receber e gerir donativos
+    - Gerir voluntários e equipas de serviço
+    - Arquivar fotografias e vídeos para divulgação da igreja ou registo histórico
+    - Permitir transmissões em direto e a exibição de conteúdos durante os eventos
+    - Confirmar pagamentos de eventos e conciliar as transações com as inscrições dos participantes
+
+    ## 5. Fundamento jurídico do tratamento
+
+    A ACIP trata os seus dados com base em:
+
+    - **Consentimento**: fornecido voluntariamente por si durante a inscrição
+    - **Interesse legítimo**: para organizar os eventos e garantir o devido cuidado dos participantes
+    - **Cumprimento de obrigações legais**: (quando aplicável)
+    - **Necessidade contratual**: para confirmar e conciliar pagamentos de eventos (artigo 6.º, n.º 1, alínea b))
+
+    Não exigimos a utilização do WhatsApp para enviar comprovativos de pagamento e oferecemos alternativas (por exemplo, email). O tratamento através do WhatsApp baseia-se no interesse legítimo e no contacto iniciado pelo utilizador.
+
+    Não utilizamos os seus dados pessoais para decisões automatizadas nem para definição de perfis.
+
+    ## 6. Como guardamos os seus dados
+
+    A ACIP é responsável pela forma como os seus dados são recolhidos e guardados, nomeadamente:
+
+    - Todos os dados são guardados no Google Drive, Google Sheets e Google Forms
+    - O acesso aos dados pessoais está limitado ao pessoal autorizado que dele necessita para tarefas específicas, e seguimos os princípios da minimização dos dados e da segurança desde a conceção
+    - Existem procedimentos adequados para garantir que os nossos voluntários tratam os seus dados de acordo com o RGPD e a legislação aplicável
+
+    **Utilização de plataformas de terceiros (serviços Google)**
+
+    Guardamos e tratamos dados utilizando serviços gratuitos da Google, incluindo o Google Drive, o Google Forms e o Google Sheets. Embora não tenhamos um acordo de tratamento de dados personalizado com a Google, baseamo-nos nos seus termos de proteção de dados e compromissos de privacidade publicamente disponíveis, que incluem o cumprimento do Regulamento Geral sobre a Proteção de Dados (RGPD).
+
+    Mais informações em <https://policies.google.com/privacy> e <https://cloud.google.com/security/gdpr>.
+
+    **Utilização do WhatsApp para comunicação**
+
+    Em alguns casos, os participantes podem enviar comprovativos de pagamento ou dados relacionados com eventos por WhatsApp. Estas mensagens são tratadas através da plataforma do WhatsApp, que pertence à Meta e pode implicar transferências de dados para fora do Espaço Económico Europeu (EEE). Embora não exijamos nem incentivemos o uso do WhatsApp para enviar dados sensíveis, se recebermos essas informações, são tratadas de acordo com esta Política de Privacidade e guardadas apenas em dispositivos seguros e autorizados.
+
+    **Transferências internacionais de dados**
+
+    Alguns dos serviços de terceiros que utilizamos (como o Google Forms, o Drive e o YouTube) podem transferir ou guardar dados pessoais fora do Espaço Económico Europeu (EEE), incluindo nos Estados Unidos. Nesses casos, baseamo-nos nas Cláusulas Contratuais-Tipo e noutras garantias oferecidas por estes prestadores de serviços para assegurar uma proteção adequada dos dados pessoais, em conformidade com o RGPD.
+
+    Analisámos as políticas de tratamento de dados e de transferências internacionais da Google para garantir que estão alinhadas com o RGPD, e tomamos as medidas adequadas para avaliar e mitigar os riscos associados.
+
+    Além disso, quando os participantes nos contactam por WhatsApp, a Meta Platforms pode tratar dados pessoais, o que pode implicar transferências internacionais para fora do EEE. A Meta declara que essas transferências estão protegidas por Cláusulas Contratuais-Tipo. Mais informações em <https://www.whatsapp.com/legal/privacy-policy-eea>.
+
+    **Notificação de violação de dados**
+
+    Em caso de violação de dados que envolva os seus dados pessoais e represente um risco para os seus direitos e liberdades, notificá-lo-emos a si e às autoridades competentes, nos termos dos artigos 33.º e 34.º do RGPD.
+
+    ## 7. Durante quanto tempo guardamos os seus dados
+
+    A ACIP conserva os dados pessoais apenas durante o tempo necessário para cumprir as finalidades para que foram recolhidos, de acordo com as orientações do RGPD. Os nossos prazos gerais de conservação são:
+
+    - **Dados de inscrição em eventos:** 2 anos após a data do evento
+    - **Informação médica ou alimentar:** eliminada no prazo de 30 dias após o fim do evento
+    - **Informação de viagem (por exemplo, dados de voos):** eliminada no prazo de 30 dias após o fim do evento
+    - **Imagens e vídeos de eventos:** até 5 anos, salvo retirada do consentimento
+    - **Informação de voluntários:** conservada enquanto a pessoa for voluntária ativa e até 2 anos após a inatividade
+    - **Dados de contacto para donativos ou fins legais:** conservados até 7 anos, de acordo com as obrigações fiscais e legais aplicáveis
+    - **Dados de menores:** conservados no máximo 2 anos após o evento ou até à retirada do consentimento
+    - **Comprovativos de pagamento:** conservados até 2 anos após o evento, ou até 10 anos se a regulamentação financeira ou fiscal aplicável o exigir
+
+    Após o prazo de conservação, os dados são eliminados de forma segura ou anonimizados.
+
+    ## 8. Utilização de cookies e rastreadores
+
+    O nosso site utiliza apenas cookies estritamente necessários, essenciais para o bom funcionamento do site. Estes cookies não recolhem dados pessoais para fins de marketing ou análise. Não são utilizados cookies opcionais ou de terceiros (por exemplo, de publicidade ou de análise).
+
+    Os cookies que utilizamos incluem:
+
+    - wpEmojiSettingsSupports: garante a compatibilidade dos emojis entre navegadores.
+    - elementor: guarda as ações realizadas pelo utilizador no construtor de páginas Elementor, para apoiar a apresentação dinâmica da interface.
+
+    Se introduzirmos cookies não essenciais (por exemplo, para análise ou conteúdos incorporados), atualizaremos esta política e implementaremos um aviso de consentimento de cookies, em conformidade com o RGPD e a regulamentação ePrivacy.
+
+    ## 9. Fotografias e vídeos
+
+    Ao participar nos nossos eventos, consente em ser gravado (fotografia/vídeo). Estes materiais podem ser:
+
+    - Exibidos em direto em ecrãs de projeção
+    - Transmitidos em direto online (por exemplo, no YouTube)
+    - Utilizados em futuras comunicações da igreja ou em materiais de divulgação
+
+    Todos os formulários de inscrição e de participação em eventos incluem uma caixa de verificação obrigatória para confirmar que leu e aceitou a nossa Política de Privacidade. Isto inclui:
+
+    - Consentimento para recolher e guardar os seus dados, tal como descrito
+    - Consentimento opcional e separado para a utilização de imagens ou gravações de vídeo durante os eventos
+
+    O consentimento para a utilização de imagem ou vídeo é pedido através de uma caixa de verificação separada e não assinalada em todos os formulários de inscrição em eventos. A recusa deste consentimento não afeta a participação no evento.
+
+    ## 10. Consentimento nos formulários de inscrição
+
+    Todos os formulários de inscrição e de participação em eventos incluem uma caixa de verificação obrigatória para confirmar que leu e aceitou a nossa Política de Privacidade. Isto inclui:
+
+    - Consentimento para recolher e guardar os seus dados, tal como descrito
+    - Consentimento opcional e separado para a utilização de imagens ou gravações de vídeo durante os eventos
+
+    As decisões de consentimento são registadas e guardadas de forma segura. Pode retirar o seu consentimento a qualquer momento, contactando [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+
+    Se o participante tiver menos de 16 anos, o consentimento deve ser dado em seu nome por um dos pais ou pelo tutor.
+
+    ## 11. Dados de crianças e consentimento parental
+
+    A ACIP está empenhada em proteger a privacidade das crianças que participam nos nossos eventos. De acordo com o Regulamento Geral sobre a Proteção de Dados (RGPD), aplicamos salvaguardas especiais ao recolher e tratar dados pessoais de menores de 16 anos.
+
+    **Limite de idade**
+
+    Se uma criança com menos de 16 anos for inscrita num evento, o formulário de inscrição pede automaticamente os contactos de um dos pais ou do tutor legal e ativa os campos de consentimento parental.
+
+    **Procedimento de consentimento parental**
+
+    O formulário de inscrição inclui uma secção específica para o consentimento dos pais ou do tutor, que exige:
+
+    - Nome completo do pai, mãe ou tutor legal
+    - Endereço de email do pai, mãe ou tutor legal
+    - Uma caixa de verificação obrigatória em que o pai, mãe ou tutor legal dá o seu consentimento para:
+      - A participação da criança no evento
+      - A recolha e o tratamento dos dados pessoais da criança, de acordo com esta Política de Privacidade
+      - (Opcional) A utilização da imagem da criança em fotografias ou vídeos, quando aplicável
+    - O nome escrito (assinatura digital) do adulto que dá o consentimento
+
+    Este processo permite-nos obter um consentimento parental verificável diretamente através do envio do formulário.
+
+    **O que acontece se o consentimento não for dado**
+
+    As inscrições de menores de 16 anos enviadas sem consentimento parental válido são consideradas incompletas e não são processadas. Estas inscrições podem ser eliminadas ao fim de 7 dias, salvo se o consentimento for devidamente completado.
+
+    **Verificação da identidade dos pais ou do tutor**
+
+    Regra geral, não exigimos documentos que comprovem a parentalidade. No entanto, reservamo-nos o direito de pedir uma verificação adicional quando:
+
+    - A inscrição parecer incompleta, suspeita ou incoerente
+    - Estiverem envolvidos dados sensíveis (por exemplo, informação médica ou de alergias)
+    - Estiver previsto que a criança apareça em conteúdos multimédia (por exemplo, fotografia/vídeo ou transmissão em direto)
+    - Se considerar necessária uma verificação adicional para garantir a segurança e a privacidade da criança
+
+    Nesses casos, podemos pedir prova da tutela, como uma declaração assinada ou a cópia digitalizada de um documento de identificação.
+
+    **Tratamento dos dados das crianças**
+
+    Os dados pessoais das crianças são tratados exclusivamente para fins relacionados com a organização dos eventos, a participação, a segurança (por exemplo, necessidades médicas ou alimentares) e a logística (por exemplo, transportes). Estes dados são conservados apenas durante o tempo necessário e podem ser eliminados a pedido dos pais ou do tutor.
+
+    **Os seus direitos**
+
+    Os pais e tutores legais têm o direito de:
+
+    - Aceder aos dados que temos sobre o seu filho ou educando
+    - Pedir correções ou eliminações
+    - Retirar o consentimento a qualquer momento, contactando-nos através de [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org)
+
+    ## 12. Os seus direitos sobre os dados
+
+    De acordo com o Regulamento Geral sobre a Proteção de Dados (RGPD), tem o direito de:
+
+    - Pedir acesso aos seus dados pessoais
+    - Pedir a retificação ou o apagamento dos seus dados
+    - Retirar o consentimento a qualquer momento
+    - Opor-se a determinados tipos de tratamento ou pedir a sua limitação
+
+    Pode exercer estes direitos de duas formas:
+
+    - Enviando um pedido através do **[Formulário de pedido de acesso/eliminação de dados]** disponível no nosso site
+    - Contactando diretamente o nosso Encarregado da Proteção de Dados através de [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org)
+
+    A ACIP responde a todos os pedidos válidos no prazo de **30 dias**.
+
+    Tem também o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), a autoridade portuguesa de proteção de dados, em [www.cnpd.pt](https://www.cnpd.pt). Se residir noutro Estado-Membro da UE, pode também apresentar reclamação à autoridade de proteção de dados local.
+
+    **Como apresentar um pedido**
+
+    Pode exercer os seus direitos sobre os dados contactando o nosso Encarregado da Proteção de Dados através de [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+
+    No seu pedido, indique:
+
+    - O seu nome completo e contactos
+    - A natureza do pedido (por exemplo, acesso, retificação, eliminação, retirada do consentimento)
+    - Se aplicável, o evento ou a atividade em que participou
+
+    Podemos pedir informações adicionais para verificar a sua identidade antes de tratar o pedido.
+
+    Respondemos no prazo de 30 dias, de acordo com os requisitos do RGPD.
+
+    ## 13. Terceiros
+
+    Utilizamos o YouTube para alojar as transmissões em direto. Quando interage com estas transmissões, o YouTube pode tratar os seus dados ao abrigo da sua própria política de privacidade, disponível em <https://policies.google.com/privacy>.
+
+    ## 14. Transparência
+
+    O nome **Life for All – Europe** é utilizado como identidade pública do ministério. Todos os dados recolhidos através deste nome são geridos pela ACIP, a entidade legalmente registada como responsável pelo tratamento. Não existe outra entidade jurídica ou estrutura por detrás deste nome.
+
+    ## 15. Alterações a esta política
+
+    A ACIP pode atualizar esta política sempre que necessário para refletir alterações na lei ou nas suas práticas. A versão atualizada será publicada no nosso site.
+  es: |-
+    **Fecha de entrada en vigor:** 27/06/2025
+
+    ## 1. Datos de la organización
+
+    Esta Política de Privacidad se aplica a las actividades de la **ASSOCIAÇÃO CRISTÃ – AS IGREJAS EM PORTUGAL**, en adelante ACIP («nosotros» o «nuestro»), asociación sin ánimo de lucro con sede en Rua Cruz da Carreira, 4B, 1150-119 Lisboa, Portugal, que actúa públicamente con el nombre **Life for All – Europe**.
+
+    ACIP es la **entidad jurídica y responsable del tratamiento** de todos los datos relativos a las actividades realizadas con el nombre **Life for All – Europe**. Cuando interactúas con nosotros a través de esta identidad pública (por ejemplo, eventos, sitios web, retransmisiones en directo, redes sociales o correo electrónico), tus datos son recogidos y tratados por ACIP conforme a esta Política de Privacidad.
+
+    Para cualquier consulta sobre protección de datos, contacta con nuestro Delegado de Protección de Datos en [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+
+    ## 2. Qué datos personales recogemos
+
+    ACIP puede recoger y tratar los siguientes tipos de datos personales:
+
+    - Nombre completo
+    - Dirección de correo electrónico
+    - Número de teléfono
+    - Fecha de nacimiento, género, país de nacimiento
+    - País y ciudad de residencia
+    - Idiomas que hablas
+    - Alergias (alimentarias o a medicamentos)
+    - Número de vuelo de llegada/salida e información de viaje (cuando sea necesario para coordinar el transporte)
+    - Datos de participación en eventos
+    - Fotografías y grabaciones de vídeo durante los eventos
+    - Dirección IP, datos del dispositivo y del navegador
+    - Interacciones en retransmisiones en directo (a través de YouTube)
+    - Justificantes de pago (por ejemplo, justificante de transferencia bancaria con los datos del ordenante y de la operación, que pueden incluir IBAN, nombre del ordenante, ID de la operación y datos bancarios)
+
+    Cuando los justificantes de pago se envían por WhatsApp, podemos recoger el número de teléfono del remitente y cualquier otro dato personal incluido en el mensaje o en los archivos.
+
+    ## 3. Cómo recogemos tus datos
+
+    ACIP recoge tus datos cuando:
+
+    - Te inscribes en eventos a través de Google Forms
+    - Te pones en contacto con nosotros o nos facilitas información directamente
+    - Participas en retransmisiones en directo o en eventos presenciales
+
+    ## 4. Para qué recogemos tus datos
+
+    ACIP trata tus datos para:
+
+    - Inscribir y organizar a los participantes de los eventos
+    - Coordinar la logística de los eventos (por ejemplo, necesidades alimentarias, recogidas en viajes)
+    - Recibir y gestionar donaciones
+    - Gestionar voluntarios y equipos de servicio
+    - Archivar fotografías y vídeos para la difusión de la iglesia o como registro histórico
+    - Permitir retransmisiones en directo y la proyección de contenidos durante los eventos
+    - Confirmar los pagos de los eventos y conciliar las operaciones con las inscripciones de los participantes
+
+    ## 5. Base jurídica del tratamiento
+
+    ACIP trata tus datos sobre la base de:
+
+    - **Consentimiento**: lo das voluntariamente durante la inscripción
+    - **Interés legítimo**: para organizar los eventos y garantizar el debido cuidado de los participantes
+    - **Cumplimiento de obligaciones legales**: (cuando proceda)
+    - **Necesidad contractual**: para confirmar y conciliar los pagos de los eventos (artículo 6, apartado 1, letra b))
+
+    No exigimos el uso de WhatsApp para enviar justificantes de pago y ofrecemos alternativas (por ejemplo, correo electrónico). El tratamiento a través de WhatsApp se basa en el interés legítimo y en el contacto iniciado por el usuario.
+
+    No utilizamos tus datos personales para decisiones automatizadas ni para elaborar perfiles.
+
+    ## 6. Cómo almacenamos tus datos
+
+    ACIP es responsable de la forma en que se recogen y almacenan tus datos, en concreto:
+
+    - Todos los datos se almacenan en Google Drive, Google Sheets y Google Forms
+    - El acceso a los datos personales está limitado al personal autorizado que los necesita para tareas concretas, y seguimos los principios de minimización de datos y de seguridad desde el diseño
+    - Existen procedimientos adecuados para garantizar que nuestros voluntarios tratan tus datos conforme al RGPD y a la legislación aplicable
+
+    **Uso de plataformas de terceros (servicios de Google)**
+
+    Almacenamos y tratamos datos mediante servicios gratuitos de Google, como Google Drive, Google Forms y Google Sheets. Aunque no tenemos un acuerdo de tratamiento de datos personalizado con Google, nos basamos en sus condiciones de protección de datos y compromisos de privacidad públicos, que incluyen el cumplimiento del Reglamento General de Protección de Datos (RGPD).
+
+    Más información en <https://policies.google.com/privacy> y <https://cloud.google.com/security/gdpr>.
+
+    **Uso de WhatsApp para la comunicación**
+
+    En algunos casos, los participantes pueden enviar justificantes de pago o datos relacionados con los eventos por WhatsApp. Estos mensajes se tratan a través de la plataforma de WhatsApp, propiedad de Meta, y pueden implicar transferencias de datos fuera del Espacio Económico Europeo (EEE). Aunque no exigimos ni fomentamos el uso de WhatsApp para enviar datos sensibles, si recibimos esa información, se trata conforme a esta Política de Privacidad y se guarda únicamente en dispositivos seguros y autorizados.
+
+    **Transferencias internacionales de datos**
+
+    Algunos de los servicios de terceros que utilizamos (como Google Forms, Drive y YouTube) pueden transferir o almacenar datos personales fuera del Espacio Económico Europeo (EEE), incluidos los Estados Unidos. En esos casos, nos basamos en las Cláusulas Contractuales Tipo y en otras garantías ofrecidas por estos proveedores para asegurar una protección adecuada de los datos personales, conforme al RGPD.
+
+    Hemos revisado las políticas de tratamiento de datos y de transferencias internacionales de Google para comprobar que se ajustan al RGPD, y adoptamos las medidas adecuadas para evaluar y mitigar los riesgos asociados.
+
+    Además, cuando los participantes se ponen en contacto con nosotros por WhatsApp, Meta Platforms puede tratar datos personales, lo que puede implicar transferencias internacionales fuera del EEE. Meta afirma que esas transferencias están protegidas mediante Cláusulas Contractuales Tipo. Más información en <https://www.whatsapp.com/legal/privacy-policy-eea>.
+
+    **Notificación de brechas de datos**
+
+    En caso de una brecha que afecte a tus datos personales y suponga un riesgo para tus derechos y libertades, te lo notificaremos a ti y a las autoridades competentes, conforme a los artículos 33 y 34 del RGPD.
+
+    ## 7. Cuánto tiempo conservamos tus datos
+
+    ACIP conserva los datos personales solo durante el tiempo necesario para cumplir los fines para los que se recogieron, conforme a las directrices del RGPD. Nuestros plazos generales de conservación son:
+
+    - **Datos de inscripción en eventos:** 2 años después de la fecha del evento
+    - **Información médica o alimentaria:** se elimina en los 30 días siguientes al fin del evento
+    - **Información de viaje (por ejemplo, datos de vuelos):** se elimina en los 30 días siguientes al fin del evento
+    - **Imágenes y vídeos de eventos:** hasta 5 años, salvo que se retire el consentimiento
+    - **Información de voluntarios:** se conserva mientras la persona sea voluntaria activa y hasta 2 años después de su inactividad
+    - **Datos de contacto para donaciones o fines legales:** se conservan hasta 7 años, conforme a las obligaciones fiscales y legales aplicables
+    - **Datos de menores:** se conservan como máximo 2 años después del evento o hasta que se retire el consentimiento
+    - **Justificantes de pago:** se conservan hasta 2 años después del evento, o hasta 10 años si así lo exige la normativa financiera o fiscal aplicable
+
+    Transcurrido el plazo de conservación, los datos se eliminan de forma segura o se anonimizan.
+
+    ## 8. Uso de cookies y rastreadores
+
+    Nuestro sitio web utiliza únicamente cookies estrictamente necesarias, esenciales para su correcto funcionamiento. Estas cookies no recogen datos personales con fines de marketing o análisis. No se utilizan cookies opcionales ni de terceros (por ejemplo, de publicidad o de análisis).
+
+    Las cookies que utilizamos incluyen:
+
+    - wpEmojiSettingsSupports: garantiza la compatibilidad de los emojis entre navegadores.
+    - elementor: guarda las acciones realizadas por el usuario en el constructor de páginas Elementor, para permitir la presentación dinámica de la interfaz.
+
+    Si introducimos cookies no esenciales (por ejemplo, de análisis o de contenidos incrustados), actualizaremos esta política e implantaremos un aviso de consentimiento de cookies, conforme al RGPD y a la normativa ePrivacy.
+
+    ## 9. Fotografías y vídeos
+
+    Al asistir a nuestros eventos, consientes en ser grabado (fotografía/vídeo). Estos materiales pueden:
+
+    - Mostrarse en directo en pantallas de proyección
+    - Retransmitirse en directo en internet (por ejemplo, en YouTube)
+    - Utilizarse en futuras comunicaciones de la iglesia o en materiales de difusión
+
+    Todos los formularios de inscripción y participación en eventos incluyen una casilla obligatoria para confirmar que has leído y aceptado nuestra Política de Privacidad. Esto incluye:
+
+    - Consentimiento para recoger y almacenar tus datos tal como se describe
+    - Consentimiento opcional y separado para el uso de imágenes o grabaciones de vídeo durante los eventos
+
+    El consentimiento para el uso de imagen o vídeo se solicita mediante una casilla separada y sin marcar en todos los formularios de inscripción en eventos. Negar este consentimiento no afecta a la participación en el evento.
+
+    ## 10. Consentimiento en los formularios de inscripción
+
+    Todos los formularios de inscripción y participación en eventos incluyen una casilla obligatoria para confirmar que has leído y aceptado nuestra Política de Privacidad. Esto incluye:
+
+    - Consentimiento para recoger y almacenar tus datos tal como se describe
+    - Consentimiento opcional y separado para el uso de imágenes o grabaciones de vídeo durante los eventos
+
+    Las decisiones de consentimiento se registran y se guardan de forma segura. Puedes retirar tu consentimiento en cualquier momento escribiendo a [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+
+    Si el participante es menor de 16 años, el consentimiento debe darlo en su nombre uno de sus padres o su tutor.
+
+    ## 11. Datos de menores y consentimiento parental
+
+    ACIP se compromete a proteger la privacidad de los menores que participan en nuestros eventos. Conforme al Reglamento General de Protección de Datos (RGPD), aplicamos garantías especiales al recoger y tratar datos personales de menores de 16 años.
+
+    **Límite de edad**
+
+    Si se inscribe en un evento a un menor de 16 años, el formulario de inscripción solicita automáticamente los datos de contacto de uno de sus padres o de su tutor legal y activa los campos de consentimiento parental.
+
+    **Procedimiento de consentimiento parental**
+
+    El formulario de inscripción incluye una sección específica para el consentimiento de los padres o del tutor, que exige:
+
+    - Nombre completo del padre, la madre o el tutor legal
+    - Dirección de correo electrónico del padre, la madre o el tutor legal
+    - Una casilla obligatoria en la que el padre, la madre o el tutor legal da su consentimiento para:
+      - La participación del menor en el evento
+      - La recogida y el tratamiento de los datos personales del menor conforme a esta Política de Privacidad
+      - (Opcional) El uso de la imagen del menor en fotografías o vídeos, cuando proceda
+    - El nombre escrito (firma digital) del adulto que da el consentimiento
+
+    Este proceso nos permite obtener un consentimiento parental verificable directamente a través del envío del formulario.
+
+    **Qué ocurre si no se da el consentimiento**
+
+    Las inscripciones de menores de 16 años enviadas sin un consentimiento parental válido se consideran incompletas y no se tramitan. Estas inscripciones pueden eliminarse a los 7 días, salvo que se complete debidamente el consentimiento.
+
+    **Verificación de la identidad de los padres o del tutor**
+
+    Por regla general, no exigimos documentos que acrediten la condición de padre, madre o tutor. No obstante, nos reservamos el derecho a pedir una verificación adicional cuando:
+
+    - La inscripción parezca incompleta, sospechosa o incoherente
+    - Se trate de datos sensibles (por ejemplo, información médica o sobre alergias)
+    - Esté previsto que el menor aparezca en contenidos multimedia (por ejemplo, fotografía/vídeo o retransmisión en directo)
+    - Se considere necesaria una verificación adicional para garantizar la seguridad y la privacidad del menor
+
+    En esos casos, podemos pedir una prueba de la tutela, como una declaración firmada o la copia escaneada de un documento de identidad.
+
+    **Tratamiento de los datos de menores**
+
+    Los datos personales de los menores se tratan exclusivamente para fines relacionados con la organización de los eventos, la participación, la seguridad (por ejemplo, necesidades médicas o alimentarias) y la logística (por ejemplo, el transporte). Estos datos se conservan solo durante el tiempo necesario y pueden eliminarse a petición de los padres o del tutor.
+
+    **Tus derechos**
+
+    Los padres y tutores legales tienen derecho a:
+
+    - Acceder a los datos que tenemos sobre su hijo o hija
+    - Solicitar su rectificación o supresión
+    - Retirar su consentimiento en cualquier momento escribiéndonos a [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org)
+
+    ## 12. Tus derechos sobre los datos
+
+    Conforme al Reglamento General de Protección de Datos (RGPD), tienes derecho a:
+
+    - Solicitar el acceso a tus datos personales
+    - Solicitar la rectificación o la supresión de tus datos
+    - Retirar tu consentimiento en cualquier momento
+    - Oponerte a determinados tipos de tratamiento o solicitar su limitación
+
+    Puedes ejercer estos derechos de dos formas:
+
+    - Enviando una solicitud mediante el **[Formulario de solicitud de acceso/supresión de datos]** disponible en nuestro sitio web
+    - Contactando directamente con nuestro Delegado de Protección de Datos en [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org)
+
+    ACIP responderá a todas las solicitudes válidas en un plazo de **30 días**.
+
+    También tienes derecho a presentar una reclamación ante la Comissão Nacional de Proteção de Dados (CNPD), la autoridad portuguesa de protección de datos, en [www.cnpd.pt](https://www.cnpd.pt). Si resides en otro Estado miembro de la UE, también puedes presentar una reclamación ante tu autoridad local de protección de datos.
+
+    **Cómo presentar una solicitud**
+
+    Puedes ejercer tus derechos sobre los datos contactando con nuestro Delegado de Protección de Datos en [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+
+    En tu solicitud, indica:
+
+    - Tu nombre completo y tus datos de contacto
+    - El tipo de solicitud (por ejemplo, acceso, rectificación, supresión, retirada del consentimiento)
+    - Si procede, el evento o la actividad en la que participaste
+
+    Podemos pedirte información adicional para verificar tu identidad antes de tramitar la solicitud.
+
+    Responderemos en un plazo de 30 días, conforme a los requisitos del RGPD.
+
+    ## 13. Terceros
+
+    Utilizamos YouTube para alojar las retransmisiones en directo. Cuando interactúas con estas retransmisiones, YouTube puede tratar tus datos conforme a su propia política de privacidad, disponible en <https://policies.google.com/privacy>.
+
+    ## 14. Transparencia
+
+    El nombre **Life for All – Europe** se utiliza como identidad pública del ministerio. Todos los datos recogidos bajo este nombre los gestiona ACIP, la entidad legalmente registrada como responsable del tratamiento. No existe ninguna otra entidad jurídica ni estructura detrás de este nombre.
+
+    ## 15. Cambios en esta política
+
+    ACIP puede actualizar esta política siempre que sea necesario para reflejar cambios en la ley o en sus prácticas. La versión actualizada se publicará en nuestro sitio web.

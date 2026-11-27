@@ -1,0 +1,20 @@
+# Source: About page "Get Connected" + "If you have any questions or comments, contact us at
+# staff@lifeforall-europe.org". The contact form arrives in Phase 4.
+title:
+  pt: Contacto
+  es: Contacto
+intro:
+  pt: 'Se quiser conhecer-nos melhor, envie-nos uma mensagem: faremos a ligação com os irmãos da sua cidade.'
+  es: 'Si quieres conocernos mejor, envíanos un mensaje y te pondremos en contacto con los hermanos de tu ciudad.'
+seoDescription:
+  pt: 'Fale com a Life for All Europe: escreva para staff@lifeforall-europe.org ou visite uma das nossas igrejas.'
+  es: 'Habla con Life for All Europe: escribe a staff@lifeforall-europe.org o visita una de nuestras iglesias.'
+body:
+  pt: |-
+    Tem perguntas ou comentários? Escreva-nos para o endereço acima. Também pode visitar uma das nossas [igrejas](/igrejas/) num domingo.
+
+    A Life for All Europe é o nome público da **ACIP – Associação Cristã – As Igrejas em Portugal**, Rua Cruz da Carreira, 4B, 1150-119 Lisboa.
+  es: |-
+    ¿Tienes preguntas o comentarios? Escríbenos a la dirección de arriba. También puedes visitar una de nuestras [iglesias](/es/iglesias/) un domingo.
+
+    Life for All Europe es el nombre público de **ACIP – Associação Cristã – As Igrejas em Portugal**, Rua Cruz da Carreira, 4B, 1150-119 Lisboa (Portugal).

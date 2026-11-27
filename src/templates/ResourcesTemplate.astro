@@ -27,12 +27,7 @@ const groups = categories
   title={t('page.resources.title')}
   description={t('page.resources.description')}
 >
-  <PageHeader
-    locale={locale}
-    title={t('page.resources.title')}
-    intro={t('page.resources.intro')}
-    placeholder
-  />
+  <PageHeader locale={locale} title={t('page.resources.title')} intro={t('page.resources.intro')} />
   <div class="container section">
     {groups.length === 0 && <p>{t('page.resources.empty')}</p>}
     {groups.map((g) => (

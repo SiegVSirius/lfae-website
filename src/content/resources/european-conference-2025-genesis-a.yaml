@@ -1,0 +1,13 @@
+# Source: resources page, first "EUROPEAN CONFERENCE 2025 – GENESIS" tile. UNCLEAR: its banner is
+# "Éxodo" (uploaded 2026/08), so this may be a different conference — see REVIEW.md. Title kept as
+# published until confirmed.
+order: 10
+category: conferences
+year: 2025
+title:
+  pt: Conferência Europeia 2025 – Génesis
+  es: Conferencia Europea 2025 – Génesis
+description:
+  pt: 'Materiais da conferência.'
+  es: 'Materiales de la conferencia.'
+url: 'https://drive.google.com/drive/folders/12EPiMLrkFw5lPLqCEQoFcywaye4SSipc'

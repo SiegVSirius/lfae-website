@@ -1,0 +1,11 @@
+# Source: offers page — "Bank Transfer", Beneficiary LFAE, IBAN PT50 0045 8700 4040 4735 3284 8.
+# Copied exactly (SEPA). To be verified by the treasurer (REVIEW.md).
+order: 3
+title:
+  pt: Transferência bancária (SEPA)
+  es: Transferencia bancaria (SEPA)
+details:
+  - label: { pt: Beneficiário, es: Beneficiario }
+    value: 'LFAE'
+  - label: { pt: IBAN, es: IBAN }
+    value: 'PT50 0045 8700 4040 4735 3284 8'

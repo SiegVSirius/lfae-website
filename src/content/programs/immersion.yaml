@@ -1,6 +1,5 @@
-# SAMPLE ENTRY (Phase 1) — placeholder. Launches as a short page with a link to the external
-# programme (DECISIONS §7) until the full content is written.
-sample: true
+# DECISIONS §7: short page (intro + link to the external programme, as on the old site).
+# The intro is NEW copy (the old site only had a link): see REVIEW.md.
 order: 2
 title:
   pt: Imersão
@@ -9,6 +8,11 @@ slug:
   pt: imersao
   es: inmersion
 summary:
-  pt: '[Exemplo] Programa de imersão em inglês.'
-  es: '[Ejemplo] Programa de inmersión en inglés.'
+  pt: 'Programa de imersão em inglês, organizado pelo Instituto Vida Para Todos.'
+  es: 'Programa de inmersión en inglés, organizado por el Instituto Vida Para Todos.'
+description:
+  pt: |-
+    A Imersão é um programa de imersão em inglês do Instituto Vida Para Todos (IVPT). Toda a informação, as datas e as inscrições estão no site do programa.
+  es: |-
+    La Inmersión es un programa de inmersión en inglés del Instituto Vida Para Todos (IVPT). Toda la información, las fechas y las inscripciones están en el sitio del programa.
 externalUrl: 'https://oquetemosvistoeouvido.com.br/category/imersao/imersao-ingles/'

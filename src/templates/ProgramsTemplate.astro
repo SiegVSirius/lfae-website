@@ -23,12 +23,7 @@ const programs = await getPrograms(locale);
   title={t('page.programs.title')}
   description={t('page.programs.description')}
 >
-  <PageHeader
-    locale={locale}
-    title={t('page.programs.title')}
-    intro={t('page.programs.intro')}
-    placeholder
-  />
+  <PageHeader locale={locale} title={t('page.programs.title')} intro={t('page.programs.intro')} />
   <div class="container section">
     <CardGrid>
       {programs.map((p) => {

@@ -88,9 +88,12 @@ test('events page shows the empty state when there are no upcoming events', asyn
       await expect(page.locator('[data-empty-state]')).toHaveCount(0);
     }
   }
-  // Phase 1 content: the sample event is PT-only, so ES must show the empty state.
-  await page.goto('/es/eventos/');
-  await expect(page.locator('[data-empty-state]')).toBeVisible();
+  // The Home "next events" section mirrors the events list: hidden when there are none.
+  await page.goto('/');
+  const homeEvents = await page.locator('[data-next-events]').count();
+  await page.goto('/eventos/');
+  const listed = await page.locator('main .card').count();
+  expect(homeEvents).toBe(listed > 0 ? 1 : 0);
 });
 
 test('localized 404 pages', async ({ page }) => {

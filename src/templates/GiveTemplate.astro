@@ -1,36 +1,119 @@
 ---
-/** Give page placeholder. Real options (Stripe, MB WAY, IBAN) and ACIP details come in Phase 2. */
+/**
+ * Give page: intro/body from the `give` page entry, ways to give from the `giving` collection
+ * (Stripe link, MB WAY, bank transfer). Payment details are shown exactly as stored.
+ */
 import PageHeader from '@/components/sections/PageHeader.astro';
+import Button from '@/components/ui/Button.astro';
+import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
 import { useTranslations } from '@/i18n/utils';
+import { getGiving, getPage } from '@/lib/content';
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+const entry = await getPage('give');
+const page = entry?.data.title[locale] ? entry.data : undefined;
+const methods = await getGiving(locale);
+
+const title = page?.title[locale] ?? t('page.give.title');
+const description = page?.seoDescription?.[locale] ?? t('page.give.description');
 ---
 
-<BaseLayout
-  locale={locale}
-  routeRef={{ key: 'give' }}
-  title={t('page.give.title')}
-  description={t('page.give.description')}
->
+<BaseLayout locale={locale} routeRef={{ key: 'give' }} title={title} description={description}>
   <PageHeader
     locale={locale}
-    title={t('page.give.title')}
-    intro={t('page.give.intro')}
-    placeholder
+    title={title}
+    intro={page?.intro?.[locale] ?? t('page.give.intro')}
+    placeholder={!page}
   />
   <div class="container section">
-    <p class="prose">{t('placeholder.body')}</p>
+    {methods.length > 0 && (
+      <section aria-labelledby="give-methods">
+        <h2 id="give-methods" class="give__heading">
+          {t('give.methodsTitle')}
+        </h2>
+        <ul class="give__list">
+          {methods.map((m) => (
+            <li class="give__card">
+              <h3 class="give__title">{m.data.title[locale] ?? m.data.title.pt}</h3>
+              {m.data.description?.[locale] && (
+                <p class="give__desc">{m.data.description[locale]}</p>
+              )}
+              {m.data.details.length > 0 && (
+                <dl class="give__details">
+                  {m.data.details.map((d) => (
+                    <div>
+                      <dt>{d.label[locale] ?? d.label.pt}</dt>
+                      <dd>{d.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              {m.data.url && (
+                <Button href={m.data.url} external externalLabel={t('a11y.externalSite')}>
+                  {m.data.buttonLabel?.[locale] ?? t('nav.give')}
+                </Button>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    <Prose text={page?.body?.[locale]} locale={locale} class="give__body" />
   </div>
 </BaseLayout>
 
 <style>
   .section {
     padding-block: var(--space-7);
+  }
+  .give__heading {
+    margin-top: 0;
+  }
+  .give__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-card-min)), 1fr));
+    gap: var(--space-5);
+    margin: 0 0 var(--space-7);
+    padding: 0;
+    list-style: none;
+  }
+  .give__card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    border: var(--border-thin) solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    box-shadow: var(--shadow-sm);
+  }
+  .give__title {
+    margin: 0;
+    font-size: var(--text-xl);
+  }
+  .give__desc {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+  .give__details {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+  }
+  .give__details dt {
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .give__details dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
   }
 </style>

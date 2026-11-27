@@ -1,6 +1,7 @@
 /**
  * Lighthouse CI budget (CLAUDE.md "Performance"): performance ≥ 90, accessibility = 100.
  * Runs against the static build in dist/ (run `npm run build` first). One URL per template, PT + ES.
+ * Only permanent URLs: event detail pages expire after the event, so none is listed here.
  */
 module.exports = {
   ci: {
@@ -11,11 +12,12 @@ module.exports = {
         'http://localhost/es/',
         'http://localhost/sobre-nos/',
         'http://localhost/igrejas/',
-        'http://localhost/igrejas/exemplo-lisboa/',
+        'http://localhost/igrejas/torres-vedras/',
         'http://localhost/eventos/',
         'http://localhost/es/eventos/',
-        'http://localhost/eventos/exemplo-conferencia-europeia-2027/',
         'http://localhost/programas/ceape/',
+        'http://localhost/sobre-nos/cremos/',
+        'http://localhost/politica-de-privacidade/',
         'http://localhost/recursos/',
         'http://localhost/doar/',
         'http://localhost/contacto/',
