@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 import { notFoundPages, sitemapPaths } from '../helpers';
 
 // Desktop project only (the mobile project runs menu/a11y specs).
@@ -19,6 +19,22 @@ test('no horizontal scrolling on any page at 360/390/768/1024/1440px', async ({ 
     }
   }
   expect(overflow).toEqual([]);
+});
+
+test('Content Security Policy: present and nothing blocked on any page', async ({ page }) => {
+  test.setTimeout(120_000);
+  const blocked: string[] = [];
+  page.on('console', (m) => {
+    if (/Content Security Policy|Refused to/i.test(m.text()))
+      blocked.push(`${page.url()}: ${m.text()}`);
+  });
+  for (const path of pages) {
+    await page.goto(path);
+    await expect(page.locator('meta[http-equiv="content-security-policy"]')).toHaveCount(1);
+    // Interact once so page scripts run (menus, filters, copy buttons are already wired on load).
+    await page.mouse.move(10, 10);
+  }
+  expect(blocked).toEqual([]);
 });
 
 test.describe('filters (CSS-only radio chips)', () => {
@@ -104,23 +120,76 @@ test.describe('Contact form (UI only)', () => {
     await expect(page.locator('#cf-name')).toBeFocused();
   });
 
-  test('invalid email is reported; a valid form shows the "not active yet" notice', async ({
-    page,
-  }) => {
-    await page.goto('/es/contacto/');
+  /** Stubs Turnstile (no third-party request in tests) and the Worker endpoint. */
+  const mockBackend = async (page: Page, status: number, body: object) => {
+    const posts: string[] = [];
+    await page.route('https://challenges.cloudflare.com/**', (route) =>
+      route.fulfill({
+        contentType: 'text/javascript',
+        body: `window.turnstile = { render(el, o) { setTimeout(() => o.callback('test-token'), 10); return 'w1'; }, reset() {} };`,
+      }),
+    );
+    await page.route('**/api/contact', async (route) => {
+      posts.push(route.request().postData() ?? '');
+      await route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body) });
+    });
+    return posts;
+  };
+
+  const fillValid = async (page: Page) => {
     await page.getByRole('textbox', { name: 'Nombre' }).fill('Ana');
-    await page.getByLabel('Correo electrónico').fill('ana@');
+    await page.getByLabel('Correo electrónico').fill('ana@ejemplo.es');
     await page.getByRole('textbox', { name: 'Mensaje' }).fill('Hola');
     await page.getByRole('checkbox').check();
+  };
+
+  test('invalid email is reported; a valid form is sent and confirmed', async ({ page }) => {
+    const posts = await mockBackend(page, 200, { ok: true });
+    await page.goto('/es/contacto/');
+    await fillValid(page);
+    await page.getByLabel('Correo electrónico').fill('ana@');
     await page.getByRole('button', { name: 'Enviar mensaje' }).click();
     await expect(page.locator('#cf-email-error')).toBeVisible();
     await expect(page.locator('[data-error-summary] li')).toHaveCount(1);
+    expect(posts).toHaveLength(0);
 
     await page.getByLabel('Correo electrónico').fill('ana@ejemplo.es');
     await page.getByRole('button', { name: 'Enviar mensaje' }).click();
     await expect(page.locator('[data-error-summary]')).toBeHidden();
-    await expect(page.locator('[data-form-status]')).toBeVisible();
-    await expect(page.locator('[data-form-status] a[href^="mailto:"]')).toHaveCount(1);
+    await expect(page.getByRole('status')).toContainText('Tu mensaje se ha enviado');
+    expect(posts).toHaveLength(1);
+    expect(posts[0]).toContain('test-token');
+    expect(posts[0]).toContain('ana@ejemplo.es');
+    await expect(page.getByRole('textbox', { name: 'Nombre' })).toHaveValue('');
+  });
+
+  test('server answers are shown: unavailable, field errors', async ({ page }) => {
+    await mockBackend(page, 503, { ok: false, error: 'unavailable' });
+    await page.goto('/es/contacto/');
+    await fillValid(page);
+    await page.getByRole('button', { name: 'Enviar mensaje' }).click();
+    await expect(page.getByRole('status')).toContainText('aún no está activo');
+    await expect(page.locator('[data-form-status] a[href^="mailto:"]')).toBeVisible();
+
+    await page.unroute('**/api/contact');
+    await page.route('**/api/contact', (route) =>
+      route.fulfill({
+        status: 422,
+        contentType: 'application/json',
+        body: JSON.stringify({ ok: false, error: 'invalid', fields: { message: 'tooLong' } }),
+      }),
+    );
+    await page.getByRole('button', { name: 'Enviar mensaje' }).click();
+    await expect(page.locator('#cf-message-error')).toHaveText('El texto es demasiado largo.');
+    await expect(page.locator('[data-error-summary]')).toBeFocused();
+  });
+
+  test('honeypot is hidden from people and the tab order', async ({ page }) => {
+    await page.goto('/contacto/');
+    await expect(page.locator('#cf-website')).toHaveAttribute('tabindex', '-1');
+    const box = page.locator('.form__hp');
+    await expect(box).toHaveAttribute('aria-hidden', 'true');
+    expect(await box.evaluate((el) => el.getBoundingClientRect().width)).toBeLessThanOrEqual(1);
   });
 });
 

@@ -12,6 +12,7 @@
 import { defineCollection, reference, type SchemaContext } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { youtubeId } from './lib/video';
 
 /** Localized field. To add a locale, add one line here (e.g. `en: schema.optional()`). */
 const localized = <T extends z.ZodType>(schema: T) =>
@@ -184,7 +185,14 @@ const programs = defineCollection({
         .boolean()
         .default(false)
         .describe(
-          'Mostrar o espaço reservado para o vídeo do programa (o vídeo chega numa fase seguinte).',
+          'Mostrar o espaço reservado para o vídeo enquanto não houver link do YouTube (videoUrl).',
+        ),
+      videoUrl: z
+        .url()
+        .refine((url) => youtubeId(url) !== null, 'Tem de ser um link de um vídeo do YouTube.')
+        .optional()
+        .describe(
+          'Link do vídeo de apresentação no YouTube (por exemplo https://youtu.be/…). Só carrega quando o visitante carrega em «Ver vídeo».',
         ),
       contactEmail: z
         .email()

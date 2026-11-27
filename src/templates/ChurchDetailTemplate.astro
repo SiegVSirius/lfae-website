@@ -13,7 +13,7 @@ import ChurchCard from '@/components/ui/ChurchCard.astro';
 import ContentImage from '@/components/ui/ContentImage.astro';
 import EventCard from '@/components/ui/EventCard.astro';
 import Icon from '@/components/ui/Icon.astro';
-import MapPlaceholder from '@/components/ui/MapPlaceholder.astro';
+import StreetMap from '@/components/ui/StreetMap.astro';
 import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
@@ -124,7 +124,7 @@ const whatToExpect = d.whatToExpect?.[locale];
         </div>
       </section>
 
-      <MapPlaceholder locale={locale} class="main__map" />
+      <StreetMap locale={locale} churchId={church.id} address={d.address} class="main__map" />
     </div>
 
     <ContentImage image={d.image} alt={d.imageAlt} locale={locale} />

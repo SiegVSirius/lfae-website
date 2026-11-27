@@ -35,6 +35,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          # Same public build variables as in Workers Builds (README → Deploy → step 5).
+          # Repository → Settings → Secrets and variables → Actions → Variables.
+          PUBLIC_CF_BEACON_TOKEN: ${{ vars.PUBLIC_CF_BEACON_TOKEN }}
+          PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
       - name: Deploy to Cloudflare (wrangler.toml → Worker `lfae-website`)
         run: npx wrangler deploy
         env:

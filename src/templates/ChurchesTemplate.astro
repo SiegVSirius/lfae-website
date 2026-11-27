@@ -1,12 +1,12 @@
 ---
 /**
  * Church directory: filter by country (CSS-only radio chips, works without JS), church cards with
- * address and service times, map area (placeholder until the static map in Phase 4).
+ * address and service times, overview map drawn at build time (ChurchesMap).
  */
 import PageHeader from '@/components/sections/PageHeader.astro';
 import ChurchCard from '@/components/ui/ChurchCard.astro';
+import ChurchesMap from '@/components/ui/ChurchesMap.astro';
 import FilterGroup from '@/components/ui/FilterGroup.astro';
-import MapPlaceholder from '@/components/ui/MapPlaceholder.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
 import { useTranslations } from '@/i18n/utils';
@@ -61,7 +61,7 @@ const countries = [
           </ul>
         </div>
         <div class="layout__map">
-          <MapPlaceholder locale={locale} />
+          <ChurchesMap locale={locale} churches={churches} />
         </div>
       </div>
     )}

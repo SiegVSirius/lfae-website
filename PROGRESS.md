@@ -96,10 +96,37 @@
 - Daily rebuild still waits for the owner's secrets (above).
 - Human review of the Phase 3 NEW strings (`REVIEW.md`) and DECISIONS §18 (Proposed).
 
-## Next: Phase 4 — needs
+## Phase 4 — Services ✅ code / ⏳ owner accounts (2026-11-27)
 
-1. **Owner:** daily-rebuild secrets before 7 Dec 2026; answers in `REVIEW.md`; decision on photos (open question 4); confirm DECISIONS §18.
-2. **Contact form sending** (free: e.g. Cloudflare Worker + email service free tier, with spam protection) and **Cloudflare Web Analytics**; update the privacy policy for any new processor.
-3. **Static maps** for Churches (build-time image, replaces `MapPlaceholder`) and the **CEAPE video** facade (click-to-load YouTube, replaces `VideoPlaceholder`).
-4. **410 Gone** Worker script (frota-code, author archives, old `sitemap-N.xml`) and a **CSP** header.
-5. **Sanity** loader + Studio + PT editor guide; then DNS/email inventory and launch.
+### Done (DECISIONS §19)
+
+- **Worker** (`worker/`): `run_worker_first` only for `/api/*` and the old URLs → **410 Gone** with the localized 404 page (`/frota-code/`, `/author/…`, both locales, `/sitemap-1…5.xml`).
+- **Contact form sends:** `POST /api/contact` → same validation as the browser (`src/lib/contact.ts`) → Turnstile check → Resend email to `staff@` (reply-to = sender). Honeypot, same-origin check, 503 «not active yet» while the secrets are missing. Browser: Turnstile loaded on first interaction, server errors shown in the accessible summary, `<noscript>` notice. Fixed a real bug found by a flaky test: errors cleared on blur moved the submit button and swallowed the click; now cleared on input.
+- **Cloudflare Web Analytics** beacon when `PUBLIC_CF_BEACON_TOKEN` is set at build (Workers Builds + GitHub Actions variables; the daily workflow passes them).
+- **Maps:** Churches overview = inline SVG from Natural Earth (build time, tokens); church pages = OSM street maps from `scripts/fetch-maps.mjs` (5 maps, 48 tiles total, committed), HTML marker, attribution. `MapPlaceholder` stays as fallback.
+- **Video:** `Video.astro` (replaces `VideoPlaceholder`): YouTube click-to-load facade from `videoUrl`, placeholder otherwise. CEAPE still shows the placeholder (no link yet).
+- **CSP** via Astro `security.csp` (hashed scripts) + `frame-ancestors 'none'` and COOP in `_headers`.
+- **Privacy policy** §3/§8/§13 updated (PT + ES) — pending ACIP approval (REVIEW.md).
+- README → Deploy → steps 5 (Turnstile, Resend + Hostinger DNS, Worker secrets, analytics, build variables) and 6 (maps). New dev dependencies (free, ISC): `world-atlas`, `d3-geo`, `topojson-client` (+ types).
+- Screenshots: `docs/screenshots/phase4/`.
+
+### Verified (2026-11-27, local Windows)
+
+- `npm run lint` ✅ · `npm run check` ✅ 0 errors · `npm run build` ✅.
+- `npm test` ✅ **250 passed, 6 skipped** — new: Worker unit tests (410 rules, origin/method, 422, 503 without secrets, honeypot, Turnstile failure, Resend payload, no-JS redirect), YouTube link parsing, form send/server-error/honeypot e2e (Turnstile and API stubbed), **no CSP violation on any page**. Contact tests repeated 10× without failure.
+- `npm run lhci` ✅ 17 URLs: performance 100, accessibility 100 on all (SEO 60 only on the `noindex` 404).
+- `npx wrangler dev`: 410s (PT/ES page), own sitemaps 200, unknown URL 404, `/api/contact` 405/403/422/503/303 as designed; real Turnstile (test key) loads and returns a token under the CSP.
+
+### Not done / not verified
+
+- **Owner accounts** (README → Deploy → 5): Turnstile widget, Resend + DNS at Hostinger, Worker secrets, analytics token, build variables. Until then the form says «not active yet». **No real email has been sent.**
+- Daily-rebuild secrets (README → Deploy → 3) still pending — deadline 7 Dec 2026.
+- CEAPE video link (or decision on the old MP4 files).
+- Not checked on the live workers.dev site after this commit.
+
+## Next: Phase 5 — needs
+
+1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.
+2. After the owner's setup: send a real test message, confirm delivery and spam handling; check analytics receives visits.
+3. **Sanity** loader + Studio + PT editor guide (DECISIONS §1).
+4. Pre-launch: DNS/email inventory at Hostinger, custom domain, add domain hostnames to Turnstile/analytics, Search Console, crawl of old URLs (every old URL → 200/301/410).

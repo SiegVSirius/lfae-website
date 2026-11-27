@@ -1,0 +1,132 @@
+---
+/**
+ * Programme video (DECISIONS §3, §19). With a YouTube link: a click-to-load facade — nothing is
+ * requested from YouTube until the visitor presses play; then a youtube-nocookie iframe replaces
+ * the panel. Without JS the same control is a plain link to the video on YouTube.
+ * Without a link: the "video coming soon" panel.
+ */
+import Watermark from '@/assets/brand/crown-watermark.svg';
+import { localeMeta, type Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+import { youtubeEmbedUrl, youtubeId, youtubeWatchUrl } from '@/lib/video';
+import Icon from './Icon.astro';
+
+interface Props {
+  locale: Locale;
+  /** YouTube link; omit for the placeholder. */
+  url?: string | undefined;
+  /** Name of what the video presents (for the player's accessible title). */
+  title: string;
+}
+const { locale, url, title } = Astro.props;
+const t = useTranslations(locale);
+const id = url ? youtubeId(url) : null;
+---
+
+<div
+  class="video surface-inverse"
+  data-video={id ? '' : undefined}
+  data-video-placeholder={id ? undefined : ''}
+  data-embed={id ? youtubeEmbedUrl(id, localeMeta[locale].htmlLang) : undefined}
+  data-frame-title={t('video.frameTitle').replace('{title}', title)}
+>
+  <Watermark class="video__crown" aria-hidden="true" focusable="false" />
+  {id ? (
+    <a class="video__label video__play" href={youtubeWatchUrl(id)} rel="noopener" data-video-play>
+      <span class="video__icon" aria-hidden="true">
+        <Icon name="play" />
+      </span>
+      <span class="video__title">{t('video.play')}</span>
+      <span class="video__note">{t('video.note')}</span>
+      <span class="sr-only">{t('a11y.externalSite')}</span>
+    </a>
+  ) : (
+    <div class="video__label">
+      <span class="video__icon" aria-hidden="true">
+        <Icon name="play" />
+      </span>
+      <p class="video__title">{t('video.placeholder')}</p>
+    </div>
+  )}
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-video]').forEach((box) => {
+    const play = box.querySelector<HTMLAnchorElement>('[data-video-play]');
+    const src = box.dataset['embed'];
+    if (!play || !src) return;
+    play.addEventListener('click', (event) => {
+      event.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = src;
+      frame.title = box.dataset['frameTitle'] ?? '';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.className = 'video__frame';
+      box.replaceChildren(frame);
+      box.classList.add('video--playing');
+      frame.focus();
+    });
+  });
+</script>
+
+<style>
+  .video {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: var(--aspect-video);
+    overflow: hidden;
+    margin-bottom: var(--space-6);
+    border-radius: var(--radius-md);
+  }
+  .video :global(.video__crown) {
+    position: absolute;
+    right: var(--watermark-bleed-x);
+    bottom: var(--watermark-bleed-y);
+    width: var(--watermark-panel-size);
+    height: auto;
+  }
+  .video__label {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    text-align: center;
+  }
+  .video__play {
+    color: inherit;
+    text-decoration: none;
+    border-radius: var(--radius-md);
+  }
+  .video__play:hover .video__title,
+  .video__play:focus-visible .video__title {
+    text-decoration: underline;
+  }
+  .video__icon {
+    display: grid;
+    place-items: center;
+    width: calc(var(--size-target) * 1.5);
+    height: calc(var(--size-target) * 1.5);
+    border-radius: var(--radius-pill);
+    background: var(--color-gold);
+    color: var(--color-navy);
+  }
+  .video__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .video__note {
+    font-size: var(--text-sm);
+    color: var(--color-text-inverse-muted);
+  }
+  .video :global(.video__frame) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+</style>

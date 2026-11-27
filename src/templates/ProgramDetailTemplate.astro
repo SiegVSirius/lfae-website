@@ -12,7 +12,7 @@ import ContentImage from '@/components/ui/ContentImage.astro';
 import Faq from '@/components/ui/Faq.astro';
 import Icon from '@/components/ui/Icon.astro';
 import Prose from '@/components/ui/Prose.astro';
-import VideoPlaceholder from '@/components/ui/VideoPlaceholder.astro';
+import Video from '@/components/ui/Video.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
 import type { RouteRef } from '@/i18n/routes';
@@ -57,7 +57,9 @@ const hasSide = d.keyFacts.length > 0 || Boolean(d.contactEmail);
   <div class:list={['container', 'main', { 'main--side': hasSide }]}>
     <div class="main__body">
       <ContentImage image={d.image} alt={d.imageAlt} locale={locale} priority />
-      {d.videoPlaceholder && <VideoPlaceholder locale={locale} />}
+      {(d.videoUrl || d.videoPlaceholder) && (
+        <Video locale={locale} url={d.videoUrl} title={title} />
+      )}
       <Prose text={d.description?.[locale]} locale={locale} />
     </div>
 

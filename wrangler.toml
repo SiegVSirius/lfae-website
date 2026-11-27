@@ -1,13 +1,39 @@
-# Cloudflare Workers with static assets (free plan) — DECISIONS.md §15.12.
+# Cloudflare Workers with static assets (free plan) — DECISIONS.md §15.12 and §19.
 # Cloudflare builds on every push to `main` (Workers Builds):
 #   build command: npm run build   ·   deploy command: npx wrangler deploy
-# No Worker script: the site is the static `dist/` folder.
+# The site is the static `dist/` folder. A small Worker script (worker/index.ts) runs ONLY for the
+# paths in `run_worker_first`: the contact form endpoint and old URLs that answer 410 Gone.
 name = "lfae-website"
+main = "worker/index.ts"
 compatibility_date = "2026-11-27"
 
 [assets]
 directory = "./dist"
+binding = "ASSETS"
 # /eventos → /eventos/ (matches Astro's trailingSlash: 'always').
 html_handling = "auto-trailing-slash"
 # Unknown URLs get the nearest 404.html up the path: /es/* → es/404.html, else 404.html.
 not_found_handling = "404-page"
+# Keep in sync with worker/gone.ts.
+run_worker_first = [
+  "/api/*",
+  "/frota-code",
+  "/frota-code/*",
+  "/es/frota-code",
+  "/es/frota-code/*",
+  "/author",
+  "/author/*",
+  "/es/author",
+  "/es/author/*",
+  "/sitemap-1.xml",
+  "/sitemap-2.xml",
+  "/sitemap-3.xml",
+  "/sitemap-4.xml",
+  "/sitemap-5.xml",
+]
+
+# Public settings of the contact form. Secrets (RESEND_API_KEY, TURNSTILE_SECRET_KEY) are set by
+# the owner in the Cloudflare dashboard, never here — see README → Contact form.
+[vars]
+CONTACT_TO = "staff@lifeforall-europe.org"
+CONTACT_FROM = "Life for All Europe <site@lifeforall-europe.org>"

@@ -225,6 +225,18 @@ Made while building Phase 1; confirm or correct.
 5. **Contact form is UI only** until Phase 4 (no submission): a valid form shows a notice with the email address.
 6. **Headings hyphenate only long words** (`hyphenate-limit-chars: 10 4 4`), so short words like «Espanha» never split.
 
+## 19. Phase 4: services (added 2026-11-27) — Decided unless marked Proposed
+
+1. **Worker script in front of the assets** (refines §15.5 and §15.12): `worker/index.ts` runs only for the paths in `wrangler.toml` `run_worker_first` — `/api/*` and the old URLs that answer **410 Gone** (`/frota-code/`, `/author/…`, both locales, old `/sitemap-1…5.xml`; the 410 response shows the normal 404 page in the right language). All other requests stay free static-asset requests. Free plan: 100,000 Worker requests/day.
+2. **Contact form → Resend** (Proposed until the owner's accounts exist): `POST /api/contact` validates with the same rules as the browser (`src/lib/contact.ts`), checks Cloudflare **Turnstile**, and sends a plain-text email to `staff@lifeforall-europe.org` with the sender as reply-to, through **Resend** (free plan: 3,000 emails/month, 100/day; EU region). Nothing is stored. Reasons: Resend needs only DNS records on `send.` and `resend._domainkey` at Hostinger, so the current mailbox's MX is untouched; Cloudflare Email Routing was ruled out because it requires moving the domain's MX. Spam: Turnstile (free, unlimited; loaded only when someone starts filling in the form, "interaction-only") + honeypot field + same-origin check. No rate-limit binding for now.
+3. **Without JavaScript** the form can't pass Turnstile: a `<noscript>` notice gives the email address; a plain post is redirected back to the page.
+4. **Analytics: Cloudflare Web Analytics** (confirms §3): beacon script only when the public build variable `PUBLIC_CF_BEACON_TOKEN` is set. Public build variables are set in Workers Builds **and** as GitHub Actions variables (the nightly rebuild builds on GitHub).
+5. **Maps:** the Churches page has an inline SVG overview map drawn at build time from Natural Earth (public domain) via `world-atlas` + `d3-geo` + `topojson-client` (ISC, build-only). Church pages have a static street map made once from OpenStreetMap tiles by `scripts/fetch-maps.mjs` (committed in `src/assets/maps/`, ~10 tiles per church, attribution «© OpenStreetMap»). No map request to third parties when visiting the site.
+6. **Video:** programmes take an optional `videoUrl` (YouTube). The page shows a click-to-load facade; only after the click is a `youtube-nocookie.com` player loaded. Without a link, the "coming soon" panel stays (`videoPlaceholder`). No video link exists yet for CEAPE (Open: owner to provide one, or decide on the old MP4 files).
+7. **Content Security Policy:** Astro's `security.csp` emits a `<meta>` CSP with hashes for every bundled script; allowed third parties: Turnstile, Cloudflare Web Analytics, YouTube player (frame). `style-src` keeps `'unsafe-inline'` for the per-page filter `<style>`. `public/_headers` adds `frame-ancestors 'none'` and `Cross-Origin-Opener-Policy: same-origin`. An e2e test fails on any CSP violation.
+8. **Privacy policy** updated for the new site (no own cookies; Cloudflare, Turnstile, Resend, OpenStreetMap, YouTube facade) — **Proposed** until ACIP approves (REVIEW.md); `updatedAt` stays as published until then.
+9. **Sanity** moves to Phase 5.
+
 ---
 
 ## Launch scope summary

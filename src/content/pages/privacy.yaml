@@ -47,6 +47,7 @@ body:
 
     - Se inscreve em eventos através do Google Forms
     - Nos contacta ou nos fornece informações diretamente
+    - Nos envia uma mensagem através do formulário de contacto do site
     - Participa em transmissões em direto ou em eventos presenciais
 
     ## 4. Porque recolhemos os seus dados
@@ -121,12 +122,11 @@ body:
 
     ## 8. Utilização de cookies e rastreadores
 
-    O nosso site utiliza apenas cookies estritamente necessários, essenciais para o bom funcionamento do site. Estes cookies não recolhem dados pessoais para fins de marketing ou análise. Não são utilizados cookies opcionais ou de terceiros (por exemplo, de publicidade ou de análise).
+    O nosso site não utiliza cookies próprios nem cookies de publicidade ou de análise.
 
-    Os cookies que utilizamos incluem:
-
-    - wpEmojiSettingsSupports: garante a compatibilidade dos emojis entre navegadores.
-    - elementor: guarda as ações realizadas pelo utilizador no construtor de páginas Elementor, para apoiar a apresentação dinâmica da interface.
+    - As estatísticas de visitas (Cloudflare Web Analytics) são recolhidas sem cookies e sem identificar os visitantes.
+    - A proteção contra spam do formulário de contacto (Cloudflare Turnstile) só é carregada quando começa a preencher o formulário e não é usada para publicidade nem para seguir a sua navegação.
+    - Os vídeos do YouTube só são carregados quando carrega em «Ver o vídeo». A partir desse momento, o YouTube pode guardar cookies no seu navegador.
 
     Se introduzirmos cookies não essenciais (por exemplo, para análise ou conteúdos incorporados), atualizaremos esta política e implementaremos um aviso de consentimento de cookies, em conformidade com o RGPD e a regulamentação ePrivacy.
 
@@ -241,6 +241,8 @@ body:
 
     Utilizamos o YouTube para alojar as transmissões em direto. Quando interage com estas transmissões, o YouTube pode tratar os seus dados ao abrigo da sua própria política de privacidade, disponível em <https://policies.google.com/privacy>.
 
+    O site é alojado pela Cloudflare (Cloudflare, Inc.), que também fornece as estatísticas de visitas sem cookies e a proteção contra spam do formulário de contacto (Turnstile). As mensagens enviadas pelo formulário de contacto são entregues por email à nossa equipa através do serviço Resend (Resend, Inc.) e não ficam guardadas no site; o Resend pode guardar um registo do envio, de acordo com a sua política de privacidade. Os mapas das igrejas são imagens criadas a partir de dados do OpenStreetMap e guardadas no nosso site: ver um mapa não envia dados a terceiros. Os vídeos dos programas são do YouTube e só são carregados quando carrega para os ver (modo de privacidade reforçada).
+
     ## 14. Transparência
 
     O nome **Life for All – Europe** é utilizado como identidade pública do ministério. Todos os dados recolhidos através deste nome são geridos pela ACIP, a entidade legalmente registada como responsável pelo tratamento. Não existe outra entidade jurídica ou estrutura por detrás deste nome.
@@ -285,6 +287,7 @@ body:
 
     - Te inscribes en eventos a través de Google Forms
     - Te pones en contacto con nosotros o nos facilitas información directamente
+    - Nos envías un mensaje a través del formulario de contacto del sitio
     - Participas en retransmisiones en directo o en eventos presenciales
 
     ## 4. Para qué recogemos tus datos
@@ -359,12 +362,11 @@ body:
 
     ## 8. Uso de cookies y rastreadores
 
-    Nuestro sitio web utiliza únicamente cookies estrictamente necesarias, esenciales para su correcto funcionamiento. Estas cookies no recogen datos personales con fines de marketing o análisis. No se utilizan cookies opcionales ni de terceros (por ejemplo, de publicidad o de análisis).
+    Nuestro sitio web no utiliza cookies propias ni cookies de publicidad o de análisis.
 
-    Las cookies que utilizamos incluyen:
-
-    - wpEmojiSettingsSupports: garantiza la compatibilidad de los emojis entre navegadores.
-    - elementor: guarda las acciones realizadas por el usuario en el constructor de páginas Elementor, para permitir la presentación dinámica de la interfaz.
+    - Las estadísticas de visitas (Cloudflare Web Analytics) se recogen sin cookies y sin identificar a los visitantes.
+    - La protección contra spam del formulario de contacto (Cloudflare Turnstile) solo se carga cuando empiezas a rellenar el formulario y no se usa para publicidad ni para seguir tu navegación.
+    - Los vídeos de YouTube solo se cargan cuando pulsas «Ver el vídeo». A partir de ese momento, YouTube puede guardar cookies en tu navegador.
 
     Si introducimos cookies no esenciales (por ejemplo, de análisis o de contenidos incrustados), actualizaremos esta política e implantaremos un aviso de consentimiento de cookies, conforme al RGPD y a la normativa ePrivacy.
 
@@ -478,6 +480,8 @@ body:
     ## 13. Terceros
 
     Utilizamos YouTube para alojar las retransmisiones en directo. Cuando interactúas con estas retransmisiones, YouTube puede tratar tus datos conforme a su propia política de privacidad, disponible en <https://policies.google.com/privacy>.
+
+    El sitio está alojado en Cloudflare (Cloudflare, Inc.), que también proporciona las estadísticas de visitas sin cookies y la protección contra spam del formulario de contacto (Turnstile). Los mensajes enviados con el formulario de contacto se entregan por correo a nuestro equipo a través del servicio Resend (Resend, Inc.) y no se guardan en el sitio; Resend puede guardar un registro del envío, conforme a su política de privacidad. Los mapas de las iglesias son imágenes creadas a partir de datos de OpenStreetMap y guardadas en nuestro sitio: ver un mapa no envía datos a terceros. Los vídeos de los programas son de YouTube y solo se cargan cuando pulsas para verlos (modo de privacidad mejorada).
 
     ## 14. Transparencia
 

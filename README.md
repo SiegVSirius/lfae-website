@@ -58,7 +58,7 @@ No templates or components change. Pages without an English translation simply a
 
 ## Deploy (Cloudflare Workers, static assets)
 
-The site is static (`dist/`), served by a Cloudflare Worker with static assets (free plan; no Worker script — see [`wrangler.toml`](wrangler.toml)). `_headers`, `_redirects` and per-locale `404.html` work as on Pages. Production deploys happen automatically when `main` changes on GitHub (Workers Builds). **These steps need the owner's accounts — Claude Code never handles passwords or tokens.**
+The site is static (`dist/`), served by a Cloudflare Worker with static assets (free plan — see [`wrangler.toml`](wrangler.toml)). A small Worker script ([`worker/`](worker/index.ts)) runs only for `/api/contact` (contact form) and the old URLs that answer 410 Gone; everything else is served straight from `dist/`. `_headers`, `_redirects` and per-locale `404.html` work as on Pages. Production deploys happen automatically when `main` changes on GitHub (Workers Builds). **These steps need the owner's accounts — Claude Code never handles passwords or tokens.**
 
 ### 1. Code on GitHub ✅
 
@@ -74,9 +74,7 @@ Created in the dashboard: **Workers & Pages** → **Create** → **Import a repo
 
 The site is served at `https://lfae-website.<account>.workers.dev` (all `*.workers.dev` URLs send `X-Robots-Tag: noindex`, see `public/_headers`).
 
-**Analytics** (DECISIONS §3): Worker → **Settings** → **Observability**/**Metrics**, or Cloudflare **Web Analytics** for the custom domain once it's connected (free, cookieless).
-
-Local check of the Cloudflare behaviour (redirects, headers, 404s): `npm run build`, then `npx wrangler dev`.
+Local check of the Cloudflare behaviour (redirects, headers, 404s, 410s, `/api/contact`): `npm run build`, then `npx wrangler dev` (open `http://127.0.0.1:8787`). Without the secrets from step 5 the form answers «not active yet».
 
 Test the deployed site with the same e2e/axe suite (build the same commit first; the route list comes from `dist/`):
 
@@ -97,7 +95,46 @@ Past events disappear only when the site is rebuilt, so [`.github/workflows/dail
 
 Cost: about 3 minutes of GitHub Actions per day (free plan includes 2,000 min/month for private repositories). Pushes to `main` still deploy through Workers Builds as before.
 
-### 4. Custom domain (later, before launch — owner + Claude Code)
+### 5. Contact form and analytics (owner, once)
+
+The form sends through the Worker → **Resend** (free: 3,000 emails/month, 100/day) to `staff@lifeforall-europe.org`, protected by **Cloudflare Turnstile** (free). Until these steps are done, the form shows «envio ainda não está ativo» with the email address. Analytics is **Cloudflare Web Analytics** (free, cookieless). Never paste keys or tokens in chat or in files.
+
+**a) Turnstile (spam protection)**
+
+1. https://dash.cloudflare.com → left menu **Turnstile** → **Add widget**.
+2. Widget name: `lfae-website`. **Hostnames:** add `lfae-website.jvcm1598.workers.dev` (and later `lifeforall-europe.org` and `www.lifeforall-europe.org`). **Widget mode:** **Managed** (most visitors never see it; a few get a checkbox). **Pre-clearance:** No. → **Create**.
+3. Keep that page open: it shows a **Site Key** (public) and a **Secret Key**.
+
+**b) Resend (sending the emails)**
+
+1. https://resend.com → **Sign up** (free plan) with the email you want to manage it from.
+2. **Domains** → **Add Domain** → `lifeforall-europe.org`, **Region:** `eu-west-1 (Ireland)` → **Add**.
+3. Resend lists DNS records (TXT `resend._domainkey`, MX and TXT on `send`). Add **exactly those** at **Hostinger** (hPanel → **Domains** → `lifeforall-europe.org` → **DNS / Nameservers** → **Add record**). They only touch the `send` and `resend._domainkey` names: the existing MX of `staff@` stays as it is. Back in Resend → **Verify DNS Records** (can take up to a few hours).
+4. **API Keys** → **Create API Key** → name `lfae-website`, permission **Sending access**, domain `lifeforall-europe.org` → **Add**. Copy the key (shown once).
+
+**c) Secrets in the Worker** (the form's private keys)
+
+1. Cloudflare → **Workers & Pages** → `lfae-website` → **Settings** → **Variables and Secrets** → **Add**.
+2. Type **Secret**, name `TURNSTILE_SECRET_KEY`, value: the Turnstile **Secret Key** → **Deploy**.
+3. Again **Add** → type **Secret**, name `RESEND_API_KEY`, value: the Resend API key → **Deploy**.
+
+**d) Web Analytics**
+
+1. Cloudflare → left menu **Analytics & Logs** → **Web Analytics** → **Add a site** → hostname `lfae-website.jvcm1598.workers.dev` (later the real domain) → **Done**.
+2. Choose the **JS snippet** option and copy only the value of `"token"` from the snippet.
+
+**e) Public build variables** (in two places, so the nightly rebuild uses them too)
+
+1. Cloudflare → `lfae-website` → **Settings** → **Build** → **Variables and secrets** → **Add**: `PUBLIC_TURNSTILE_SITE_KEY` = the Turnstile **Site Key**; `PUBLIC_CF_BEACON_TOKEN` = the analytics token → **Save**.
+2. GitHub → repository → **Settings** → **Secrets and variables** → **Actions** → tab **Variables** → **New repository variable**: the same two names and values.
+3. Cloudflare → `lfae-website` → **Deployments** → **Retry deployment** on the latest build (or push any commit).
+4. **Test:** open `/contacto/` on the site, send a test message, and check that it arrives at `staff@`. Tell Claude Code the result (not the keys).
+
+### 6. Static maps
+
+Church street maps are images built once from OpenStreetMap tiles and committed (`src/assets/maps/`). After adding a church or changing an address: `node scripts/fetch-maps.mjs` (new churches) or `node scripts/fetch-maps.mjs --force` (all). The Churches overview map is drawn at build time from the coordinates; nothing to do.
+
+### 7. Custom domain (later, before launch — owner + Claude Code)
 
 **Do not change DNS yet.** DECISIONS §13: first list every DNS record on Hostinger (especially MX/SPF/DKIM/DMARC for `staff@lifeforall-europe.org`) so email keeps working. Domain cut-over is a pre-launch phase with its own checklist.
 

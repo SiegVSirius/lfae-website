@@ -38,6 +38,14 @@ Files: [`src/i18n/ui/pt.ts`](src/i18n/ui/pt.ts) · [`src/i18n/ui/es.ts`](src/i18
 - [ ] **NEW** Contact form: labels, required note, error messages and the notice «Obrigado! O envio pelo site ainda não está ativo…» with the email link (until the form sends, Phase 4).
 - [ ] **NEW** Filters and helpers: «Filtrar por país», «Todos os países», «Filtrar por tipo», «Todos», «N resultados», «Nesta página», «Última atualização», «Adicionar ao calendário (ficheiro .ics)», «Copiar IBAN / Copiar número» + «copiado», «Vídeo de apresentação em breve» (CEAPE), «Secções principais» (404).
 
+## Phase 4 additions
+
+- [ ] **CHANGED / NEW — ACIP to approve** Privacy Policy (PT + ES): §3 new bullet (contact form); §8 cookies rewritten (the old list named WordPress cookies that the new site doesn't use; now: no own cookies, analytics without cookies, Turnstile, YouTube only after a click); §13 new paragraph (Cloudflare hosting/analytics/Turnstile, Resend for form emails, OpenStreetMap maps, YouTube privacy mode). The «last updated» date was **not** changed: set it when approved.
+- [ ] **NEW** Form messages: «A enviar…», «Obrigado! A sua mensagem foi enviada…», «Não foi possível enviar a mensagem…», «Não foi possível confirmar que não é um robô…», the no-JavaScript notice, «O texto é demasiado longo.», hidden field label «Deixe este campo vazio» (and ES).
+- [ ] **NEW** Maps: label «Mapa com a localização das nossas igrejas: …», street map alt text, «© Colaboradores do OpenStreetMap».
+- [ ] **NEW** Video: «Ver o vídeo de apresentação», «Vídeo do YouTube: só carrega quando carregar aqui.» (shown once a `videoUrl` exists).
+- [ ] **Email to the team** (Worker, PT only): subject «[Site] Mensagem de <nome> (<igreja>)» and the field labels.
+
 ## Home — `/` · `/es/`
 
 File: [`src/content/pages/home.yaml`](src/content/pages/home.yaml)

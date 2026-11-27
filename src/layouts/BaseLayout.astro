@@ -30,6 +30,11 @@ const { locale, routeRef, ...seo } = Astro.props;
 const t = useTranslations(locale);
 const [programs, churches] = await Promise.all([getPrograms(locale), getChurches(locale)]);
 const nav = mainNav(locale, programs);
+/**
+ * Cloudflare Web Analytics (DECISIONS §3, §19): cookieless, no banner. Public site token from the
+ * build variable PUBLIC_CF_BEACON_TOKEN (Workers Builds → Variables); without it, no script.
+ */
+const beaconToken = import.meta.env['PUBLIC_CF_BEACON_TOKEN'] as string | undefined;
 ---
 
 <!doctype html>
@@ -58,6 +63,14 @@ const nav = mainNav(locale, programs);
     />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <SeoHead locale={locale} routeRef={routeRef} {...seo} />
+    {beaconToken && (
+      <script
+        is:inline
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: beaconToken })}
+      />
+    )}
   </head>
   <body>
     <a class="skip-link" href="#main">

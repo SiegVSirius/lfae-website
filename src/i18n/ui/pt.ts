@@ -160,6 +160,15 @@ export const pt = {
   'form.submit': 'Enviar mensagem',
   'form.notActive':
     'Obrigado! O envio pelo site ainda não está ativo. Por agora, envie a sua mensagem por email para',
+  'form.sending': 'A enviar…',
+  'form.sent':
+    'Obrigado! A sua mensagem foi enviada. Vamos responder-lhe por email assim que possível.',
+  'form.failed':
+    'Não foi possível enviar a mensagem. Tente de novo daqui a pouco ou escreva-nos para',
+  'form.captcha': 'Não foi possível confirmar que não é um robô. Tente de novo ou escreva-nos para',
+  'form.noscript': 'Para enviar pelo site é preciso JavaScript. Em alternativa, escreva-nos para',
+  'form.honeypot': 'Deixe este campo vazio',
+  'form.error.tooLong': 'O texto é demasiado longo.',
   'form.error.required': 'Preencha este campo.',
   'form.error.email': 'Escreva um endereço de email válido, por exemplo nome@exemplo.pt.',
   'form.error.consent': 'Para enviar, aceite a política de privacidade.',
@@ -196,6 +205,9 @@ export const pt = {
   'church.directionsTitle': 'Como chegar',
   'church.directionsGoogle': 'Google Maps',
   'church.directionsApple': 'Apple Maps',
+  'church.mapLabel': 'Mapa com a localização das nossas igrejas: {cities}.',
+  'church.streetMapAlt': 'Mapa das ruas à volta de {address}; o marcador indica a igreja.',
+  'church.mapCredit': '© Colaboradores do OpenStreetMap',
   'church.mapPlaceholder': 'Mapa em breve',
   'church.mapPlaceholderText': 'Entretanto, use os links «Como chegar».',
   'church.whatToExpectTitle': 'O que esperar',
@@ -218,6 +230,9 @@ export const pt = {
   'program.keyFacts': 'Em resumo',
   'program.contact': 'Contacto',
   'video.placeholder': 'Vídeo de apresentação em breve',
+  'video.play': 'Ver o vídeo de apresentação',
+  'video.note': 'Vídeo do YouTube: só carrega quando carregar aqui.',
+  'video.frameTitle': '{title}: vídeo de apresentação',
 
   'resources.open': 'Abrir no Google Drive',
   'resources.category.utilities': 'Utilidades',
