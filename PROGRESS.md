@@ -122,7 +122,7 @@
 - **Owner accounts** (README → Deploy → 5): Turnstile widget, Resend + DNS at Hostinger, Worker secrets, analytics token, build variables. Until then the form says «not active yet». **No real email has been sent.**
 - Daily-rebuild secrets (README → Deploy → 3) still pending — deadline 7 Dec 2026.
 - CEAPE video link (or decision on the old MP4 files).
-- Not checked on the live workers.dev site after this commit.
+- Live check (workers.dev, commit `38ab655`): `/frota-code/`, `/es/author/x/`, `/sitemap-2.xml` → 410; pages and own sitemaps 200; unknown URL 404; `/api/contact` → 422 with field errors; CSP meta + `frame-ancestors` header present; overview map rendered. Full e2e suite not re-run against the live site.
 
 ## Next: Phase 5 — needs
 
