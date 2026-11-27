@@ -67,7 +67,7 @@
 
 - **Human review** of everything in `REVIEW.md` (PT/ES native speakers, leadership, treasurer, ACIP). Until then the content is a draft.
 - Scripture quotes written from the ARC / RVR1960 texts — **verify word for word** (REVIEW.md).
-- **Not deployed yet** in this phase's commit until pushed; live check of the new content pending.
+- **Deployed and verified live** (commit `aef4cb7`, https://lfae-website.jvcm1598.workers.dev/): e2e + axe suite against the live site **216 passed, 6 skipped**; the sample event URL returns 404.
 - Unchanged from Phase 1: 410 Worker script, daily rebuild (now relevant: the Spanish Conference expires on 7 Dec 2026), CSP header, GitHub Actions run not checked.
 
 ## Next: Phase 3 — needs (proposed; confirm the scope)
