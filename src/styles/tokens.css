@@ -88,6 +88,15 @@
   --size-watermark: 42rem;
   --size-subnav: 14rem;
   --size-card-min: 17rem; /* min card width in auto-fill grids */
+  --size-church-card-min: 18rem; /* church cards: 3 per row on desktop, 2 on tablet, 1 on phones */
+  --size-footer-col: 9.5rem; /* footer link columns: 2 per row on phones, 4 on desktop */
+  --size-hero-text: 46rem; /* max width of hero title/intro */
+  --aspect-map: 4 / 3; /* map area (placeholder now, static map in Phase 4) */
+  --aspect-photo: 3 / 2; /* program/feature photos */
+  /* Watermark crown inside a panel (map area, hero): size and how far it bleeds off the edges. */
+  --watermark-panel-size: 60%;
+  --watermark-bleed-x: -12%;
+  --watermark-bleed-y: -22%;
   --underline-offset: 0.2em;
   --underline-offset-nav: 0.35em;
 

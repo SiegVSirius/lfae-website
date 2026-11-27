@@ -7,11 +7,12 @@
 import type { CollectionEntry } from 'astro:content';
 import Logo from '@/assets/brand/lfae-horizontal-reversed.svg';
 import Watermark from '@/assets/brand/crown-watermark.svg';
-import type { Locale } from '@/i18n/config';
+import { localeMeta, type Locale } from '@/i18n/config';
 import type { RouteRef } from '@/i18n/routes';
 import { homePath, localizePath, pathTo, useTranslations } from '@/i18n/utils';
 import type { NavLink } from '@/lib/navigation';
 import { site } from '@/lib/site';
+import Button from '../ui/Button.astro';
 import ExternalLink from '../ui/ExternalLink.astro';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 
@@ -25,6 +26,12 @@ const { locale, routeRef, churches, programLinks } = Astro.props;
 const t = useTranslations(locale);
 const year = new Date().getFullYear();
 
+// "Visit us on a Sunday" band: not on Home or church pages, which already show the churches.
+const showVisitBand = !['home', 'churches', 'churchDetail'].includes(routeRef.key);
+const cities = new Intl.ListFormat(localeMeta[locale].intl, { type: 'conjunction' }).format(
+  churches.map((c) => c.data.city),
+);
+
 const churchLinks = churches.flatMap((c) => {
   const href = localizePath({ key: 'churchDetail', slugs: c.data.slug, id: c.id }, locale);
   const label = c.data.name[locale];
@@ -35,6 +42,19 @@ const churchLinks = churches.flatMap((c) => {
 <footer class="footer surface-inverse">
   <Watermark class="footer__watermark" aria-hidden="true" focusable="false" />
   <div class="container footer__inner">
+    {showVisitBand && churches.length > 0 && (
+      <section class="footer__visit" aria-labelledby="footer-visit-title">
+        <div>
+          <h2 id="footer-visit-title" class="footer__visit-title">
+            {t('footer.visitBandTitle')}
+          </h2>
+          <p class="footer__visit-text">{t('church.citiesList', { cities })}</p>
+        </div>
+        <Button href={pathTo('churches', locale)} variant="inverse">
+          {t('page.home.ctaChurches')}
+        </Button>
+      </section>
+    )}
     <div class="footer__brand">
       <a class="footer__logo" href={homePath(locale)} aria-label={t('a11y.homeLink')}>
         <Logo class="footer__logo-img" aria-hidden="true" focusable="false" />
@@ -166,6 +186,33 @@ const churchLinks = churches.flatMap((c) => {
     display: grid;
     gap: var(--space-7);
   }
+  .footer__visit {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4) var(--space-6);
+    padding-bottom: var(--space-7);
+    border-bottom: var(--border-thin) solid var(--color-border-inverse);
+  }
+  .footer__visit-title {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-2xl);
+  }
+  .footer__visit-text {
+    margin: 0;
+    color: var(--color-text-inverse-muted);
+  }
+  @media (min-width: 64rem) {
+    .footer__inner {
+      grid-template-columns: minmax(var(--size-subnav), 1fr) 3fr;
+      column-gap: var(--space-8);
+    }
+    .footer__visit,
+    .footer__bottom {
+      grid-column: 1 / -1;
+    }
+  }
   .footer__logo {
     display: inline-flex;
     border-radius: var(--radius-sm);
@@ -181,8 +228,8 @@ const churchLinks = churches.flatMap((c) => {
   }
   .footer__nav {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(var(--size-subnav), 1fr));
-    gap: var(--space-6);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--size-footer-col)), 1fr));
+    gap: var(--space-6) var(--space-5);
   }
   .footer__heading {
     margin: 0 0 var(--space-2);
@@ -200,10 +247,11 @@ const churchLinks = churches.flatMap((c) => {
   }
   .footer__col a,
   .footer__legal-links a {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--size-target);
+    /* inline-block keeps the ↗ marker with the last word when a long name wraps */
+    display: inline-block;
     min-width: var(--size-target);
+    padding-block: var(--space-3);
+    line-height: var(--leading-snug);
     text-decoration: none;
   }
   .footer__col a:hover,

@@ -1,0 +1,59 @@
+---
+/** Breadcrumb trail for detail pages. The last item is the current page (no link). */
+import type { Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  items: { label: string; href?: string | undefined }[];
+}
+const { locale, items } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<nav class="crumbs" aria-label={t('a11y.breadcrumb')}>
+  <ol>
+    {items.map((item, i) =>
+      item.href && i < items.length - 1 ? (
+        <li>
+          <a href={item.href}>{item.label}</a>
+        </li>
+      ) : (
+        <li aria-current="page">{item.label}</li>
+      ),
+    )}
+  </ol>
+</nav>
+
+<style>
+  .crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0 0 var(--space-3);
+    padding: 0;
+    list-style: none;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+  .crumbs li {
+    display: inline-flex;
+    align-items: center;
+  }
+  .crumbs li + li::before {
+    /* Decorative separator, hidden from assistive tech via the alt-text syntax. */
+    content: '›' / '';
+    margin-inline: var(--space-2);
+    color: var(--color-text-muted);
+  }
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--size-target);
+    color: var(--color-link);
+  }
+  .crumbs [aria-current='page'] {
+    color: var(--color-text);
+    font-weight: var(--weight-semibold);
+  }
+</style>

@@ -20,7 +20,8 @@
     "format": "prettier --write .",
     "assets": "node scripts/build-assets.mjs",
     "test": "playwright test",
-    "lhci": "node scripts/lhci.mjs"
+    "lhci": "node scripts/lhci.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

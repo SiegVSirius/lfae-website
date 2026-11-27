@@ -1,0 +1,51 @@
+---
+/** Section title (h2) with optional lead text and a "see all" link aligned to the end. */
+interface Props {
+  id: string;
+  title: string;
+  lead?: string | undefined;
+  link?: { href: string; label: string } | undefined;
+}
+const { id, title, lead, link } = Astro.props;
+---
+
+<div class="section-header">
+  <div class="section-header__text">
+    <h2 id={id} class="section-header__title">
+      {title}
+    </h2>
+    {lead && <p class="section-header__lead">{lead}</p>}
+  </div>
+  {link && (
+    <a class="section-header__link" href={link.href}>
+      {link.label}
+      <span aria-hidden="true"> →</span>
+    </a>
+  )}
+</div>
+
+<style>
+  .section-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-5);
+    margin-bottom: var(--space-5);
+  }
+  .section-header__title {
+    margin: 0;
+  }
+  .section-header__lead {
+    margin: var(--space-2) 0 0;
+    max-width: var(--measure);
+    color: var(--color-text-muted);
+  }
+  .section-header__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--size-target);
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+</style>

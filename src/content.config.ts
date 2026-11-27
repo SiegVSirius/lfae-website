@@ -145,6 +145,11 @@ const churches = defineCollection({
       description: localized(z.string())
         .optional()
         .describe(`Texto opcional sobre a igreja. ${MARKDOWN_HELP}`),
+      whatToExpect: localized(z.string())
+        .optional()
+        .describe(
+          `Texto "O que esperar" para quem visita pela primeira vez. Se ficar vazio, aparece o texto geral do site. ${MARKDOWN_HELP}`,
+        ),
       ...imageFields(ctx),
     }),
 });

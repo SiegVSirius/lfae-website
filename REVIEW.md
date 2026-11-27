@@ -28,6 +28,13 @@ Files: [`src/i18n/ui/pt.ts`](src/i18n/ui/pt.ts) · [`src/i18n/ui/es.ts`](src/i18
 - [ ] **NEW** Give band on Home: «Apoie esta obra» + «A sua oferta ajuda-nos a anunciar o evangelho e a cuidar das igrejas na Europa.» and the accent word «Juntos».
 - [ ] **NEW** Events empty state: «De momento não há eventos agendados» + text (DECISIONS §5 wording, translated).
 
+## Phase 3 additions (UI strings)
+
+- [ ] **NEW** Home: «As nossas igrejas» + «Visite-nos num domingo. Todos são bem-vindos.»; «Formação e programas»; «Recursos para as igrejas» + «Hinos e letras, identidade visual e materiais das conferências, prontos a usar.» (and ES).
+- [ ] **NEW** Church pages, «O que esperar»: «Todos são bem-vindos: não é preciso inscrição. Se for a sua primeira visita e tiver alguma dúvida, escreva-nos antes de vir.» — generic for all churches; each church can get its own text (`whatToExpect` field). Confirm that no registration is needed for Sunday services.
+- [ ] **NEW** Footer band: «Visite-nos num domingo» + «Temos igrejas em …» (city list generated from the churches).
+- [ ] **NEW** Map placeholder: «Mapa em breve — Entretanto, use os links «Como chegar».» (until the static map in Phase 4).
+
 ## Home — `/` · `/es/`
 
 File: [`src/content/pages/home.yaml`](src/content/pages/home.yaml)

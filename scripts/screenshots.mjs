@@ -1,0 +1,82 @@
+// Full-page screenshots of the production build at 390px and 1440px.
+// Usage (after `npm run build`):
+//   node scripts/screenshots.mjs <outDir> [path ...]      e.g. docs/screenshots/phase3a / /igrejas/lisboa/
+//   node scripts/screenshots.mjs <outDir> --all           every page in the sitemaps (+ 404s)
+// Files: <outDir>/<slug>-<width>.png  (slug: "home", "es-home", "igrejas-lisboa", …)
+import { spawn } from 'node:child_process';
+import { mkdirSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { chromium } from '@playwright/test';
+
+const [outDir, ...args] = process.argv.slice(2);
+if (!outDir) {
+  console.error('Usage: node scripts/screenshots.mjs <outDir> [path ...|--all]');
+  process.exit(1);
+}
+const PORT = 4396;
+const WIDTHS = [390, 1440];
+const dist = join(process.cwd(), 'dist');
+
+function sitemapPaths() {
+  return readdirSync(dist)
+    .filter((f) => /^sitemap-(?!index).*\.xml$/.test(f))
+    .flatMap((f) =>
+      [...readFileSync(join(dist, f), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(
+        (m) => new URL(m[1]).pathname,
+      ),
+    )
+    .concat(['/404.html', '/es/404.html']);
+}
+
+const paths = args.includes('--all') ? sitemapPaths() : args.length ? args : ['/'];
+const slug = (p) =>
+  p === '/'
+    ? 'home'
+    : p === '/es/'
+      ? 'es-home'
+      : p.replace(/^\/|\/$|\.html$/g, '').replace(/\//g, '-');
+
+mkdirSync(outDir, { recursive: true });
+const server = spawn(`npx astro preview --port ${PORT}`, { shell: true, stdio: 'ignore' });
+const base = `http://localhost:${PORT}`;
+for (let i = 0; i < 40; i++) {
+  try {
+    if ((await fetch(base + '/')).ok) break;
+  } catch {
+    /* server not up yet */
+  }
+  await new Promise((r) => setTimeout(r, 500));
+}
+
+const browser = await chromium.launch();
+try {
+  for (const width of WIDTHS) {
+    const page = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: 1 });
+    for (const p of paths) {
+      await page.goto(base + p, { waitUntil: 'networkidle' });
+      // Scroll through the page so lazy-loaded images load, then wait for all images.
+      await page.evaluate(async () => {
+        // behavior 'instant' overrides the site's `scroll-behavior: smooth`.
+        for (let y = 0; y < document.body.scrollHeight; y += 600) {
+          window.scrollTo({ top: y, behavior: 'instant' });
+          await new Promise((r) => setTimeout(r, 60));
+        }
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        await Promise.all(
+          [...document.images].map((img) =>
+            img.complete
+              ? null
+              : new Promise((r) => img.addEventListener('load', r, { once: true })),
+          ),
+        );
+      });
+      await page.screenshot({ path: join(outDir, `${slug(p)}-${width}.png`), fullPage: true });
+    }
+    await page.close();
+  }
+} finally {
+  await browser.close();
+  server.kill();
+  spawn(`npx astro preview stop`, { shell: true, stdio: 'ignore' });
+}
+console.warn(`screenshots: ${paths.length} page(s) × ${WIDTHS.length} widths → ${outDir}`);

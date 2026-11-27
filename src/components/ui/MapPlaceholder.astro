@@ -1,0 +1,67 @@
+---
+/** Map area. Placeholder until the build-time static map arrives (Phase 4, DECISIONS §3). */
+import Watermark from '@/assets/brand/crown-watermark.svg';
+import type { Locale } from '@/i18n/config';
+import { useTranslations } from '@/i18n/utils';
+import Icon from './Icon.astro';
+
+interface Props {
+  locale: Locale;
+  class?: string;
+}
+const { locale, class: className } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<div class:list={['map', className]} data-map-placeholder>
+  <Watermark class="map__crown" aria-hidden="true" focusable="false" />
+  <div class="map__label">
+    <Icon name="map-pin" class="map__icon" />
+    <p class="map__title">{t('church.mapPlaceholder')}</p>
+    <p class="map__text">{t('church.mapPlaceholderText')}</p>
+  </div>
+</div>
+
+<style>
+  .map {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: var(--aspect-map);
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background: var(--color-navy);
+    color: var(--color-text-inverse);
+  }
+  .map :global(.map__crown) {
+    position: absolute;
+    right: var(--watermark-bleed-x);
+    bottom: var(--watermark-bleed-y);
+    width: var(--watermark-panel-size);
+    height: auto;
+    pointer-events: none;
+  }
+  .map__label {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: var(--space-1);
+    padding: var(--space-5);
+    text-align: center;
+  }
+  .map :global(.map__icon) {
+    width: var(--space-6);
+    height: var(--space-6);
+    color: var(--color-accent);
+  }
+  .map__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-lg);
+  }
+  .map__text {
+    margin: 0;
+    color: var(--color-text-inverse-muted);
+  }
+</style>
