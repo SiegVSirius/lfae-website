@@ -60,11 +60,9 @@ No templates or components change. Pages without an English translation simply a
 
 The site is static (`dist/`). Production deploys happen automatically when `main` changes on GitHub. **These steps need the owner's accounts — Claude Code never handles passwords or tokens.**
 
-### 1. Put the code on GitHub (owner)
+### 1. Code on GitHub ✅
 
-1. Sign in at https://github.com, click **+** (top right) → **New repository**.
-2. Name: `lfae-website`, visibility **Private**, do **not** add a README/.gitignore/licence → **Create repository**.
-3. Tell Claude Code the repository URL (e.g. `https://github.com/<account>/lfae-website`). Claude Code then adds it as `origin` and pushes; Git opens a browser window where **you** sign in to GitHub.
+Repository: https://github.com/SiegVSirius/lfae-website (`origin`, branch `main`). Git authenticates through the Git Credential Manager bundled with Git for Windows/MinGit: the first push opens a browser sign-in, and Windows stores the credential (never shared in chat).
 
 ### 2. Create the Cloudflare Pages project (owner)
 

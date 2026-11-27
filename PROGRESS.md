@@ -30,8 +30,8 @@
 
 ### Not done / not verified
 
-- **Not deployed.** GitHub repo and Cloudflare Pages project need the owner's accounts (README → Deploy, steps 1–2). Headers/redirects are therefore **not verified on Cloudflare** yet.
-- **Nothing committed yet** (repo initialised, no commits; no Git identity configured).
+- **Code is on GitHub:** https://github.com/SiegVSirius/lfae-website (`main`; the repo's own "Initial commit" was merged, keeping the project README). The first GitHub Actions CI run has **not been checked** yet.
+- **Not deployed.** The Cloudflare Pages project needs the owner's account (README → Deploy, step 2). Headers/redirects are therefore **not verified on Cloudflare** yet.
 - **410 Gone** responses (frota-code, author archives, old `sitemap-N.xml`) need a Pages Function (DECISIONS §15.5).
 - **Daily rebuild** for auto-expiring events not set up (DECISIONS §15.3).
 - CSP header not added yet (decide once Sanity images/forms/analytics are known).
