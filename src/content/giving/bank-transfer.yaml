@@ -9,3 +9,4 @@ details:
     value: 'LFAE'
   - label: { pt: IBAN, es: IBAN }
     value: 'PT50 0045 8700 4040 4735 3284 8'
+    copy: true

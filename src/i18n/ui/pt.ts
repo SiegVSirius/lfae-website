@@ -16,6 +16,7 @@ export const pt = {
   'a11y.footerNav': 'Navegação do rodapé',
   'a11y.homeLink': 'Life for All Europe, página inicial',
   'a11y.externalSite': '(abre outro site)',
+  'a11y.newTabDrive': '(abre o Google Drive num novo separador)',
   'a11y.breadcrumb': 'Localização',
 
   'nav.home': 'Início',
@@ -93,6 +94,7 @@ export const pt = {
     'Hinos e letras, identidade visual e materiais das conferências, prontos a usar.',
   'page.home.resourcesCta': 'Ver recursos',
   'page.lastUpdated': 'Última atualização: {date}',
+  'page.toc': 'Nesta página',
 
   'page.about.title': 'Quem somos',
   'page.about.description':
@@ -105,6 +107,8 @@ export const pt = {
   'page.churches.intro':
     'Moradas e horários dos cultos das nossas igrejas. Visite-nos num domingo!',
   'page.churches.empty': 'Ainda não há igrejas publicadas.',
+  'page.churches.filterLegend': 'Filtrar por país',
+  'page.churches.allCountries': 'Todos os países',
   'page.events.title': 'Eventos',
   'page.events.description':
     'Próximas conferências e encontros da Life for All Europe: datas, locais e inscrições.',
@@ -118,6 +122,8 @@ export const pt = {
     'Materiais da Life for All Europe no Google Drive: identidade visual, hinos e letras, gritos de guerra e materiais das conferências.',
   'page.resources.intro': 'Materiais para descarregar e usar nas igrejas. Abrem no Google Drive.',
   'page.resources.empty': 'Ainda não há recursos publicados.',
+  'page.resources.filterLegend': 'Filtrar por tipo',
+  'page.resources.allTypes': 'Todos',
   'page.give.title': 'Doar',
   'page.give.description':
     'Apoie a Life for All Europe com um donativo: cartão, Multibanco, MB WAY ou transferência bancária.',
@@ -137,6 +143,32 @@ export const pt = {
     'Condições de utilização dos serviços e eventos da Life for All Europe.',
 
   'give.methodsTitle': 'Formas de doar',
+  'give.trustTitle': 'Quem recebe os donativos',
+
+  'filter.results': '{count} resultados',
+
+  'form.title': 'Enviar uma mensagem',
+  'form.requiredNote': 'Os campos marcados com * são obrigatórios.',
+  'form.name': 'Nome',
+  'form.email': 'Email',
+  'form.language': 'Língua preferida para a resposta',
+  'form.church': 'Igreja mais próxima',
+  'form.churchNone': 'Ainda não sei',
+  'form.message': 'Mensagem',
+  'form.consentBefore': 'Li e aceito a ',
+  'form.consentAfter': '.',
+  'form.submit': 'Enviar mensagem',
+  'form.notActive':
+    'Obrigado! O envio pelo site ainda não está ativo. Por agora, envie a sua mensagem por email para',
+  'form.error.required': 'Preencha este campo.',
+  'form.error.email': 'Escreva um endereço de email válido, por exemplo nome@exemplo.pt.',
+  'form.error.consent': 'Para enviar, aceite a política de privacidade.',
+  'form.error.summary': 'Há {count} campos a corrigir:',
+  'form.error.summaryOne': 'Há 1 campo a corrigir:',
+  'faq.title': 'Perguntas frequentes',
+  'copy.action': 'Copiar {label}',
+  'copy.done': '{label} copiado.',
+  'copy.failed': 'Não foi possível copiar. Selecione o texto e copie-o manualmente.',
 
   'events.emptyTitle': 'De momento não há eventos agendados',
   'events.emptyText':
@@ -149,6 +181,9 @@ export const pt = {
   'events.when': 'Quando',
   'events.where': 'Onde',
   'events.registration': 'Inscrição',
+  'events.addToCalendar': 'Adicionar ao calendário',
+  'events.addToCalendarHint': '(ficheiro .ics)',
+  'events.listLabel': 'Próximos eventos',
 
   'church.address': 'Morada',
   'church.services': 'Cultos',
@@ -181,6 +216,8 @@ export const pt = {
   'program.learnMore': 'Saber mais',
   'program.externalLink': 'Visitar o site do programa',
   'program.keyFacts': 'Em resumo',
+  'program.contact': 'Contacto',
+  'video.placeholder': 'Vídeo de apresentação em breve',
 
   'resources.open': 'Abrir no Google Drive',
   'resources.category.utilities': 'Utilidades',
@@ -190,7 +227,8 @@ export const pt = {
 
   'notFound.title': 'Página não encontrada',
   'notFound.description': 'A página que procura não existe ou mudou de endereço.',
-  'notFound.text': 'Pode ter sido movida ou o endereço pode ter um erro. Experimente:',
+  'notFound.text': 'Pode ter sido movida ou o endereço pode ter um erro.',
+  'notFound.sections': 'Secções principais',
   'notFound.home': 'Voltar à página inicial',
 } as const;
 

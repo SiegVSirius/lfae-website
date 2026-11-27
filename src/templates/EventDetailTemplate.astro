@@ -1,13 +1,20 @@
 ---
+/**
+ * Event detail: breadcrumbs · status + H1 + summary · artwork (image or brand panel) · when/where ·
+ * registration button (only when status = open and a URL exists) · add-to-calendar (.ics built at
+ * build time) · description.
+ */
 import { getEntry, type CollectionEntry } from 'astro:content';
-import PageHeader from '@/components/sections/PageHeader.astro';
 import Badge from '@/components/ui/Badge.astro';
+import Breadcrumbs from '@/components/ui/Breadcrumbs.astro';
 import Button from '@/components/ui/Button.astro';
+import EventArt from '@/components/ui/EventArt.astro';
+import Icon from '@/components/ui/Icon.astro';
 import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { localeMeta, type Locale } from '@/i18n/config';
 import type { RouteRef } from '@/i18n/routes';
-import { localizePath, useTranslations } from '@/i18n/utils';
+import { homePath, localizePath, pathTo, useTranslations } from '@/i18n/utils';
 import { formatDateRange } from '@/lib/events';
 import { eventLd } from '@/lib/jsonld';
 
@@ -20,86 +27,168 @@ const t = useTranslations(locale);
 const d = event.data;
 const routeRef: RouteRef = { key: 'eventDetail', slugs: d.slug, id: event.id };
 const title = d.title[locale] ?? d.title.pt;
+const when = formatDateRange(d, localeMeta[locale].intl);
+const where = d.location[locale] ?? d.location.pt;
 const url = new URL(localizePath(routeRef, locale) ?? '/', Astro.site ?? Astro.url.origin).href;
 const church = d.church ? await getEntry(d.church) : undefined;
 const churchHref =
   church && localizePath({ key: 'churchDetail', slugs: church.data.slug, id: church.id }, locale);
 const showRegister = d.status === 'open' && d.registrationUrl;
+const icsHref = `/ics/${locale}/${event.id}.ics`;
 ---
 
 <BaseLayout
   locale={locale}
   routeRef={routeRef}
   title={title}
-  description={d.summary?.[locale] ?? title}
+  description={d.summary?.[locale] ?? `${title}: ${when}, ${where}.`}
   jsonLd={eventLd(event, locale, url)}
 >
-  <PageHeader
-    locale={locale}
-    title={title}
-    intro={d.summary?.[locale]}
-    placeholder={d.sample}
-    sample={d.sample}
-  />
-  <div class="container section">
-    <dl class="facts">
-      <div>
-        <dt>{t('events.when')}</dt>
-        <dd>{formatDateRange(d, localeMeta[locale].intl)}</dd>
+  <section class="intro">
+    <div class="container">
+      <Breadcrumbs
+        locale={locale}
+        items={[
+          { label: t('nav.home'), href: homePath(locale) },
+          { label: t('nav.events'), href: pathTo('events', locale) },
+          { label: title },
+        ]}
+      />
+      <div class="intro__badges">
+        <Badge tone={d.status === 'open' ? 'positive' : 'muted'}>
+          {t(`events.status.${d.status}`)}
+        </Badge>
+        {d.sample && <Badge tone="muted">{t('sample.badge')}</Badge>}
       </div>
-      <div>
-        <dt>{t('events.where')}</dt>
-        <dd>
-          {d.location[locale] ?? d.location.pt}
-          {d.venue && (
-            <>
-              <br />
-              {d.venue}
-            </>
+      <h1 class="intro__title">{title}</h1>
+      {d.summary?.[locale] && <p class="intro__summary">{d.summary[locale]}</p>}
+    </div>
+  </section>
+
+  <div class="container main">
+    <div class="main__grid">
+      <EventArt event={event} locale={locale} priority />
+      <div class="facts">
+        <dl class="facts__list">
+          <div>
+            <dt>
+              <Icon name="calendar" /> {t('events.when')}
+            </dt>
+            <dd>{when}</dd>
+          </div>
+          <div>
+            <dt>
+              <Icon name="map-pin" /> {t('events.where')}
+            </dt>
+            <dd>
+              {d.venue && (
+                <>
+                  {d.venue}
+                  <br />
+                </>
+              )}
+              {where}
+              {church && churchHref && (
+                <>
+                  <br />
+                  <a href={churchHref}>{church.data.name[locale] ?? church.data.name.pt}</a>
+                </>
+              )}
+            </dd>
+          </div>
+          <div>
+            <dt>{t('events.registration')}</dt>
+            <dd>{t(`events.status.${d.status}`)}</dd>
+          </div>
+        </dl>
+        <div class="facts__actions">
+          {showRegister && (
+            <Button href={d.registrationUrl} external externalLabel={t('a11y.externalSite')}>
+              {t('events.register')}
+            </Button>
           )}
-          {church && churchHref && (
-            <>
-              <br />
-              <a href={churchHref}>{church.data.name[locale] ?? church.data.name.pt}</a>
-            </>
-          )}
-        </dd>
+          <a class="ics" href={icsHref} download={`${d.slug[locale] ?? d.slug.pt}.ics`}>
+            <Icon name="download" />
+            <span>{t('events.addToCalendar')}</span>
+            <span class="ics__hint">{t('events.addToCalendarHint')}</span>
+          </a>
+        </div>
       </div>
-      <div>
-        <dt>{t('events.registration')}</dt>
-        <dd>
-          <Badge tone={d.status === 'open' ? 'positive' : 'muted'}>
-            {t(`events.status.${d.status}`)}
-          </Badge>
-        </dd>
-      </div>
-    </dl>
-    {showRegister && (
-      <p>
-        <Button href={d.registrationUrl} external externalLabel={t('a11y.externalSite')}>
-          {t('events.register')}
-        </Button>
-      </p>
-    )}
+    </div>
     <Prose text={d.description?.[locale]} locale={locale} />
   </div>
 </BaseLayout>
 
 <style>
-  .section {
+  .intro {
+    padding-block: var(--space-6) var(--space-7);
+    background: var(--color-bg-alt);
+  }
+  .intro__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .intro__title {
+    margin: 0;
+    max-width: var(--measure);
+    hyphens: auto;
+  }
+  .intro__summary {
+    max-width: var(--measure);
+    margin: var(--space-4) 0 0;
+    font-size: var(--text-lg);
+  }
+  .main {
     padding-block: var(--space-7);
   }
-  .facts {
+  .main__grid {
+    display: grid;
+    gap: var(--space-6);
+    margin-bottom: var(--space-7);
+  }
+  @media (min-width: 48rem) {
+    .main__grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: start;
+    }
+  }
+  .facts__list {
     display: grid;
     gap: var(--space-5);
-    max-width: var(--measure);
-    margin-bottom: var(--space-6);
+    margin: 0 0 var(--space-6);
   }
-  .facts dt {
+  .facts__list dt {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-muted);
+  }
+  .facts__list dd {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-lg);
+  }
+  .facts__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3) var(--space-5);
+  }
+  .ics {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-2);
+    min-height: var(--size-target);
     font-family: var(--font-display);
     font-weight: var(--weight-semibold);
   }
-  .facts dd {
-    margin: 0;
+  .ics__hint {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
   }
 </style>

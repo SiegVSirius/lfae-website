@@ -1,0 +1,119 @@
+---
+/**
+ * Filter chips that work WITHOUT JavaScript: a radio group (keyboard: Tab into the group, arrow
+ * keys to change) + CSS `:has()` hides items whose `data-<name>` doesn't match. A tiny script only
+ * announces the number of visible results (aria-live). Wrap the chips and the list in an element
+ * with `data-filter-scope={name}`; each item gets `data-filter-item` and `data-<name>="<value>"`.
+ * Without `:has()` support, every item simply stays visible.
+ */
+interface Props {
+  /** Attribute name and radio group name, e.g. "country" → data-country. Letters only. */
+  name: string;
+  legend: string;
+  /** Label of the "show everything" chip (gender agreement: «Todas» / «Todos»). */
+  allLabel: string;
+  options: { value: string; label: string }[];
+}
+const { name, legend, allLabel, options } = Astro.props;
+const groupId = `filter-${name}`;
+
+// One rule per value: when that chip is checked, hide items with a different value.
+const css = options
+  .map(
+    (o) =>
+      `[data-filter-scope="${name}"]:has(input[name="${groupId}"][value="${o.value}"]:checked) [data-filter-item]:not([data-${name}~="${o.value}"]){display:none}`,
+  )
+  .join('\n');
+---
+
+<fieldset class="filter" data-filter-group={name}>
+  <legend class="filter__legend">{legend}</legend>
+  <div class="filter__chips">
+    <label class="chip">
+      <input type="radio" name={groupId} value="" checked />
+      <span>{allLabel}</span>
+    </label>
+    {options.map((o) => (
+      <label class="chip">
+        <input type="radio" name={groupId} value={o.value} />
+        <span>{o.label}</span>
+      </label>
+    ))}
+  </div>
+  <p class="sr-only" aria-live="polite" data-filter-status></p>
+</fieldset>
+
+<style is:inline set:html={css}></style>
+
+<script>
+  // Progressive enhancement: announce how many items are visible after a change.
+  document.querySelectorAll<HTMLFieldSetElement>('[data-filter-group]').forEach((group) => {
+    const scope = group.closest<HTMLElement>('[data-filter-scope]');
+    const status = group.querySelector<HTMLElement>('[data-filter-status]');
+    const template = scope?.dataset['filterCountTemplate'] ?? '{count}';
+    if (!scope || !status) return;
+    group.addEventListener('change', () => {
+      requestAnimationFrame(() => {
+        const visible = [...scope.querySelectorAll<HTMLElement>('[data-filter-item]')].filter(
+          (el) => getComputedStyle(el).display !== 'none',
+        ).length;
+        status.textContent = template.replace('{count}', String(visible));
+      });
+    });
+  });
+</script>
+
+<style>
+  .filter {
+    margin: 0 0 var(--space-6);
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  .filter__legend {
+    margin-bottom: var(--space-3);
+    padding: 0;
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .filter__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .chip {
+    position: relative;
+    display: inline-flex;
+  }
+  .chip input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .chip span {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--size-target);
+    padding-inline: var(--space-4);
+    border: var(--border-thick) solid var(--color-border-strong);
+    border-radius: var(--radius-pill);
+    background: var(--color-white);
+    color: var(--color-navy);
+    font-family: var(--font-display);
+    font-weight: var(--weight-medium);
+  }
+  .chip input:checked + span {
+    border-color: var(--color-navy);
+    background: var(--color-navy);
+    color: var(--color-white);
+  }
+  .chip input:focus-visible + span {
+    outline: var(--focus-width) solid var(--focus-color);
+    outline-offset: var(--focus-offset);
+  }
+  .chip input:hover + span {
+    border-color: var(--color-navy);
+  }
+</style>

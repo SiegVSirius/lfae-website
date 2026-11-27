@@ -34,6 +34,9 @@ Files: [`src/i18n/ui/pt.ts`](src/i18n/ui/pt.ts) · [`src/i18n/ui/es.ts`](src/i18
 - [ ] **NEW** Church pages, «O que esperar»: «Todos são bem-vindos: não é preciso inscrição. Se for a sua primeira visita e tiver alguma dúvida, escreva-nos antes de vir.» — generic for all churches; each church can get its own text (`whatToExpect` field). Confirm that no registration is needed for Sunday services.
 - [ ] **NEW** Footer band: «Visite-nos num domingo» + «Temos igrejas em …» (city list generated from the churches).
 - [ ] **NEW** Map placeholder: «Mapa em breve — Entretanto, use os links «Como chegar».» (until the static map in Phase 4).
+- [ ] **NEW** Give: «Porquê dar?» text, the 3 FAQ answers (`give.yaml`), and the aside line «Os dados pessoais dos doadores são tratados de acordo com a nossa política de privacidade.» — treasurer / ACIP to confirm.
+- [ ] **NEW** Contact form: labels, required note, error messages and the notice «Obrigado! O envio pelo site ainda não está ativo…» with the email link (until the form sends, Phase 4).
+- [ ] **NEW** Filters and helpers: «Filtrar por país», «Todos os países», «Filtrar por tipo», «Todos», «N resultados», «Nesta página», «Última atualização», «Adicionar ao calendário (ficheiro .ics)», «Copiar IBAN / Copiar número» + «copiado», «Vídeo de apresentação em breve» (CEAPE), «Secções principais» (404).
 
 ## Home — `/` · `/es/`
 

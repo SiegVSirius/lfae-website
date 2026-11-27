@@ -19,6 +19,9 @@ keyFacts:
       es: 'Centro de Obra Life for All Europe (COE), Torres Vedras, Portugal'
   - label: { pt: Desde, es: Desde }
     value: { pt: '1998', es: '1998' }
+contactEmail: ceapecoe@gmail.com
+# The old site had a presentation video; it comes back in Phase 4 (YouTube facade or compressed).
+videoPlaceholder: true
 image: ../../assets/images/coe-building.jpeg
 imageAlt:
   pt: 'Edifício do Centro de Obra em Torres Vedras, onde funciona o CEAPE.'

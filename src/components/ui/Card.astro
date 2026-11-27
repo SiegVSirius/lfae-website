@@ -8,18 +8,38 @@ interface Props {
   title: string;
   headingLevel?: 2 | 3;
   external?: boolean;
-  externalLabel?: string;
+  externalLabel?: string | undefined;
+  /** Open in a new tab (external resources). The sr-only label must say so. */
+  newTab?: boolean;
 }
-const { href, title, headingLevel = 2, external = false, externalLabel } = Astro.props;
+const {
+  href,
+  title,
+  headingLevel = 2,
+  external = false,
+  externalLabel,
+  newTab = false,
+} = Astro.props;
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
+const hasMedia = Astro.slots.has('media');
 ---
 
 <article class="card">
+  {hasMedia && (
+    <div class="card__media">
+      <slot name="media" />
+    </div>
+  )}
   <div class="card__meta">
     <slot name="meta" />
   </div>
   <Heading class="card__title">
-    <a class="card__link" href={href} rel={external ? 'noopener' : undefined}>
+    <a
+      class="card__link"
+      href={href}
+      rel={external ? (newTab ? 'noopener noreferrer' : 'noopener') : undefined}
+      target={newTab ? '_blank' : undefined}
+    >
       {title}
       {external && <span aria-hidden="true"> ↗</span>}
       {external && externalLabel && <span class="sr-only"> {externalLabel}</span>}
@@ -75,5 +95,17 @@ const Heading = `h${headingLevel}` as 'h2' | 'h3';
   }
   .card__meta:empty {
     display: none;
+  }
+  .card__media {
+    margin: calc(var(--space-5) * -1) calc(var(--space-5) * -1) var(--space-2);
+    overflow: hidden;
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+  }
+  .card__media :global(.event-art) {
+    border-radius: 0;
+  }
+  .card__title {
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
 </style>

@@ -47,6 +47,9 @@ h4 {
   font-family: var(--font-display);
   line-height: var(--leading-tight);
   margin: 0 0 var(--space-4);
+  /* Where hyphens: auto is on, only split long words (≥ 10 letters, e.g. "Kleinglattbach"),
+     never short ones such as "Espanha". */
+  hyphenate-limit-chars: 10 4 4;
   /* Brand: sentence case only — never text-transform headings. */
 }
 h1 {

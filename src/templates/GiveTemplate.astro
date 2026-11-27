@@ -1,10 +1,12 @@
 ---
 /**
- * Give page: intro/body from the `give` page entry, ways to give from the `giving` collection
- * (Stripe link, MB WAY, bank transfer). Payment details are shown exactly as stored.
+ * Give: intro · ways to give (cards from the `giving` collection, payment details exactly as
+ * stored, copy-to-clipboard for IBAN / MB WAY) · why give · trust block (ACIP) · FAQ accordion.
  */
 import PageHeader from '@/components/sections/PageHeader.astro';
 import Button from '@/components/ui/Button.astro';
+import CopyButton from '@/components/ui/CopyButton.astro';
+import Faq from '@/components/ui/Faq.astro';
 import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
@@ -46,12 +48,18 @@ const description = page?.seoDescription?.[locale] ?? t('page.give.description')
               )}
               {m.data.details.length > 0 && (
                 <dl class="give__details">
-                  {m.data.details.map((d) => (
-                    <div>
-                      <dt>{d.label[locale] ?? d.label.pt}</dt>
-                      <dd>{d.value}</dd>
-                    </div>
-                  ))}
+                  {m.data.details.map((d) => {
+                    const label = d.label[locale] ?? d.label.pt;
+                    return (
+                      <div>
+                        <dt>{label}</dt>
+                        <dd>
+                          <span class="give__value">{d.value}</span>
+                          {d.copy && <CopyButton locale={locale} value={d.value} label={label} />}
+                        </dd>
+                      </div>
+                    );
+                  })}
                 </dl>
               )}
               {m.data.url && (
@@ -64,7 +72,20 @@ const description = page?.seoDescription?.[locale] ?? t('page.give.description')
         </ul>
       </section>
     )}
-    <Prose text={page?.body?.[locale]} locale={locale} class="give__body" />
+
+    <div class="give__more">
+      <Prose text={page?.body?.[locale]} locale={locale} />
+      {page?.aside?.[locale] && (
+        <aside class="trust" aria-labelledby="give-trust">
+          <h2 id="give-trust" class="trust__title">
+            {t('give.trustTitle')}
+          </h2>
+          <Prose text={page.aside[locale]} locale={locale} />
+        </aside>
+      )}
+    </div>
+
+    <Faq locale={locale} items={page?.faq ?? []} id="give-faq" />
   </div>
 </BaseLayout>
 
@@ -79,7 +100,7 @@ const description = page?.seoDescription?.[locale] ?? t('page.give.description')
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-card-min)), 1fr));
     gap: var(--space-5);
-    margin: 0 0 var(--space-7);
+    margin: 0 0 var(--space-8);
     padding: 0;
     list-style: none;
   }
@@ -104,7 +125,8 @@ const description = page?.seoDescription?.[locale] ?? t('page.give.description')
   }
   .give__details {
     display: grid;
-    gap: var(--space-2);
+    gap: var(--space-3);
+    width: 100%;
     margin: 0;
   }
   .give__details dt {
@@ -112,8 +134,36 @@ const description = page?.seoDescription?.[locale] ?? t('page.give.description')
     font-weight: var(--weight-semibold);
   }
   .give__details dd {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: start;
     margin: 0;
+  }
+  .give__value {
+    font-size: var(--text-lg);
     font-variant-numeric: tabular-nums;
     overflow-wrap: anywhere;
+    user-select: all;
+  }
+  .give__more {
+    display: grid;
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+  }
+  @media (min-width: 64rem) {
+    .give__more {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: start;
+    }
+  }
+  .trust {
+    padding: var(--space-5);
+    border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-alt);
+  }
+  .trust__title {
+    margin-top: 0;
+    font-size: var(--text-xl);
   }
 </style>

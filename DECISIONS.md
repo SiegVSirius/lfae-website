@@ -216,6 +216,15 @@ Made while building Phase 1; confirm or correct.
 - **Needs (owner, once):** repository secrets `CLOUDFLARE_API_TOKEN` (template «Edit Cloudflare Workers») and `CLOUDFLARE_ACCOUNT_ID` — click-by-click steps in README → Deploy → step 3. Claude Code never sees the token.
 - **Deadline:** must be working before **7 Dec 2026** (end of the Spanish Conference).
 
+## 18. Phase 3 page decisions (added 2026-11-27) — Proposed
+
+1. **Functional error colour** `--color-danger: #b3261e` (not in the brand palette) used only for form errors, always with text and an icon/border, never colour alone. Contrast 6.5:1 on white. Proposed until the brand owner confirms.
+2. **Filters without JavaScript:** Churches (country) and Resources (type) use radio chips and a generated CSS `:has()` rule; JS only announces the result count. Without `:has()` support all items stay visible.
+3. **Calendar file:** each upcoming event has a build-time `.ics` at `/ics/<locale>/<id>.ics` (all-day event). It disappears with the event.
+4. **Resources open in a new tab** (Google Drive), announced by visible «↗» and sr-only text — an exception to the same-tab default because users return to the list after opening each file.
+5. **Contact form is UI only** until Phase 4 (no submission): a valid form shows a notice with the email address.
+6. **Headings hyphenate only long words** (`hyphenate-limit-chars: 10 4 4`), so short words like «Espanha» never split.
+
 ---
 
 ## Launch scope summary

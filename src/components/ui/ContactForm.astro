@@ -1,0 +1,307 @@
+---
+/**
+ * Contact form — UI only (sending arrives in Phase 4, DECISIONS §3).
+ * Accessible validation: native constraints + a small script that shows an error summary (focused,
+ * with links to each field) and inline messages tied with aria-describedby / aria-invalid.
+ * Without JS the browser's own validation still works; method="post" keeps data out of URLs.
+ */
+import type { CollectionEntry } from 'astro:content';
+import { localeMeta, locales, type Locale } from '@/i18n/config';
+import { pathTo, useTranslations } from '@/i18n/utils';
+import { site } from '@/lib/site';
+
+interface Props {
+  locale: Locale;
+  churches: CollectionEntry<'churches'>[];
+}
+const { locale, churches } = Astro.props;
+const t = useTranslations(locale);
+const messages = {
+  required: t('form.error.required'),
+  email: t('form.error.email'),
+  consent: t('form.error.consent'),
+  summary: t('form.error.summary'),
+  summaryOne: t('form.error.summaryOne'),
+};
+---
+
+<form
+  class="form"
+  method="post"
+  action="#contact-form"
+  id="contact-form"
+  data-contact-form
+  data-messages={JSON.stringify(messages)}
+>
+  <div class="form__summary" data-error-summary tabindex="-1" hidden>
+    <h2 class="form__summary-title" data-error-summary-title></h2>
+    <ul data-error-list></ul>
+  </div>
+
+  <p class="form__note">{t('form.requiredNote')}</p>
+
+  <div class="field">
+    <label for="cf-name">
+      {t('form.name')} <span aria-hidden="true">*</span>
+    </label>
+    <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+    <p class="field__error" id="cf-name-error" hidden></p>
+  </div>
+
+  <div class="field">
+    <label for="cf-email">
+      {t('form.email')} <span aria-hidden="true">*</span>
+    </label>
+    <input
+      id="cf-email"
+      name="email"
+      type="email"
+      autocomplete="email"
+      required
+      maxlength="200"
+      spellcheck="false"
+    />
+    <p class="field__error" id="cf-email-error" hidden></p>
+  </div>
+
+  <div class="field">
+    <label for="cf-language">{t('form.language')}</label>
+    <select id="cf-language" name="language">
+      {locales.map((l) => (
+        <option value={l} selected={l === locale} lang={localeMeta[l].htmlLang}>
+          {localeMeta[l].label}
+        </option>
+      ))}
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="cf-church">{t('form.church')}</label>
+    <select id="cf-church" name="church">
+      <option value="">{t('form.churchNone')}</option>
+      {churches.map((c) => (
+        <option value={c.id}>
+          {c.data.name[locale] ?? c.data.name.pt} ({c.data.city})
+        </option>
+      ))}
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="cf-message">
+      {t('form.message')} <span aria-hidden="true">*</span>
+    </label>
+    <textarea id="cf-message" name="message" rows="6" required maxlength="4000"></textarea>
+    <p class="field__error" id="cf-message-error" hidden></p>
+  </div>
+
+  <div class="field field--check">
+    <input id="cf-consent" name="consent" type="checkbox" required />
+    <label for="cf-consent">
+      {t('form.consentBefore')}
+      <a href={pathTo('privacy', locale)}>{t('nav.privacy')}</a>
+      {t('form.consentAfter')}
+      <span aria-hidden="true">*</span>
+    </label>
+    <p class="field__error" id="cf-consent-error" hidden></p>
+  </div>
+
+  <button type="submit" class="form__submit">
+    {t('form.submit')}
+  </button>
+
+  <div class="form__status" role="status" data-form-status hidden>
+    <p>
+      {t('form.notActive')}
+      <a href={`mailto:${site.email}`}>{site.email}</a>.
+    </p>
+  </div>
+</form>
+
+<script>
+  type Messages = {
+    required: string;
+    email: string;
+    consent: string;
+    summary: string;
+    summaryOne: string;
+  };
+
+  document.querySelectorAll<HTMLFormElement>('[data-contact-form]').forEach((form) => {
+    const msg = JSON.parse(form.dataset['messages'] ?? '{}') as Messages;
+    const summary = form.querySelector<HTMLElement>('[data-error-summary]');
+    const summaryTitle = form.querySelector<HTMLElement>('[data-error-summary-title]');
+    const list = form.querySelector<HTMLUListElement>('[data-error-list]');
+    const status = form.querySelector<HTMLElement>('[data-form-status]');
+    const fields = [
+      ...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>(
+        'input[required], textarea[required]',
+      ),
+    ];
+    form.noValidate = true; // we show our own accessible messages
+
+    const errorFor = (field: HTMLInputElement | HTMLTextAreaElement): string => {
+      if (field.type === 'checkbox') return (field as HTMLInputElement).checked ? '' : msg.consent;
+      if (!field.value.trim()) return msg.required;
+      if (field.type === 'email' && !field.validity.valid) return msg.email;
+      return '';
+    };
+
+    const show = (field: HTMLInputElement | HTMLTextAreaElement, error: string) => {
+      const box = document.getElementById(`${field.id}-error`);
+      if (!box) return;
+      box.textContent = error;
+      box.hidden = !error;
+      if (error) {
+        field.setAttribute('aria-invalid', 'true');
+        field.setAttribute('aria-describedby', box.id);
+      } else {
+        field.removeAttribute('aria-invalid');
+        field.removeAttribute('aria-describedby');
+      }
+    };
+
+    fields.forEach((field) =>
+      field.addEventListener(field.type === 'checkbox' ? 'change' : 'blur', () => {
+        if (field.getAttribute('aria-invalid')) show(field, errorFor(field));
+      }),
+    );
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (status) status.hidden = true;
+      const errors = fields
+        .map((field) => ({ field, error: errorFor(field) }))
+        .filter((e) => e.error);
+      fields.forEach((field) => show(field, errorFor(field)));
+      if (!summary || !list || !summaryTitle) return;
+      list.replaceChildren(
+        ...errors.map(({ field, error }) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          const label = form.querySelector(`label[for="${field.id}"]`);
+          a.href = `#${field.id}`;
+          a.textContent = `${(label?.textContent ?? '').replace('*', '').trim()}: ${error}`;
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            field.focus();
+          });
+          li.append(a);
+          return li;
+        }),
+      );
+      if (errors.length > 0) {
+        summaryTitle.textContent =
+          errors.length === 1
+            ? msg.summaryOne
+            : msg.summary.replace('{count}', String(errors.length));
+        summary.hidden = false;
+        summary.focus();
+      } else {
+        summary.hidden = true;
+        if (status) status.hidden = false; // sending is not active yet (Phase 4)
+      }
+    });
+  });
+</script>
+
+<style>
+  .form {
+    display: grid;
+    gap: var(--space-5);
+    max-width: var(--container-narrow);
+  }
+  .form__note {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+  .field {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .field label {
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+  }
+  .field input:not([type='checkbox']),
+  .field select,
+  .field textarea {
+    width: 100%;
+    min-height: var(--size-target);
+    padding: var(--space-2) var(--space-3);
+    border: var(--border-thick) solid var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--color-white);
+    color: var(--color-text);
+    font-size: var(--text-base);
+  }
+  .field textarea {
+    resize: vertical;
+  }
+  .field [aria-invalid='true'] {
+    border-color: var(--color-danger);
+  }
+  .field--check {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    column-gap: var(--space-3);
+  }
+  .field--check input {
+    width: var(--size-checkbox);
+    height: var(--size-checkbox);
+    margin: var(--space-1) 0 0;
+    accent-color: var(--color-navy);
+  }
+  .field--check label {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+  }
+  .field--check .field__error {
+    grid-column: 1 / -1;
+  }
+  .field__error {
+    margin: 0;
+    color: var(--color-danger);
+    font-weight: var(--weight-semibold);
+  }
+  .form__summary {
+    padding: var(--space-4) var(--space-5);
+    border: var(--border-thick) solid var(--color-danger);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+  }
+  .form__summary-title {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-lg);
+    color: var(--color-danger);
+  }
+  .form__summary ul {
+    margin: 0;
+    padding-inline-start: var(--space-5);
+  }
+  .form__submit {
+    justify-self: start;
+    min-height: var(--size-target);
+    padding: var(--space-2) var(--space-6);
+    border: 0;
+    border-radius: var(--radius-md);
+    background: var(--color-navy);
+    color: var(--color-white);
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-base);
+    cursor: pointer;
+  }
+  .form__submit:hover {
+    background: var(--color-navy-700);
+  }
+  .form__status {
+    padding: var(--space-4) var(--space-5);
+    border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-alt);
+  }
+  .form__status p {
+    margin: 0;
+  }
+</style>

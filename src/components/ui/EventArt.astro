@@ -1,0 +1,88 @@
+---
+/**
+ * Event artwork: the event's own image (localized alt) or, when there is none, a brand panel with
+ * the dates and city as real HTML text (no text in images — CLAUDE.md).
+ */
+import type { CollectionEntry } from 'astro:content';
+import { Picture } from 'astro:assets';
+import Watermark from '@/assets/brand/crown-watermark.svg';
+import { localeMeta, type Locale } from '@/i18n/config';
+import { formatDateRange } from '@/lib/events';
+
+interface Props {
+  event: CollectionEntry<'events'>;
+  locale: Locale;
+  priority?: boolean;
+}
+const { event, locale, priority = false } = Astro.props;
+const d = event.data;
+const intl = localeMeta[locale].intl;
+const month = new Intl.DateTimeFormat(intl, { month: 'long', timeZone: 'UTC' }).format(d.startDate);
+const days =
+  d.endDate && d.endDate.getTime() !== d.startDate.getTime()
+    ? `${d.startDate.getUTCDate()}–${d.endDate.getUTCDate()}`
+    : `${d.startDate.getUTCDate()}`;
+const sameMonth = !d.endDate || d.endDate.getUTCMonth() === d.startDate.getUTCMonth();
+---
+
+{d.image ? (
+  <Picture
+    src={d.image}
+    alt={d.imageAlt?.[locale] ?? d.imageAlt?.pt ?? ''}
+    widths={[480, 800, 1200]}
+    sizes="(min-width: 48rem) 40vw, 100vw"
+    formats={['avif', 'webp']}
+    class="event-art event-art--image"
+    loading={priority ? 'eager' : 'lazy'}
+  />
+) : (
+  <div class="event-art surface-inverse" aria-hidden="true">
+    <Watermark class="event-art__crown" focusable="false" />
+    <p class="event-art__days">{sameMonth ? days : formatDateRange(d, intl)}</p>
+    {sameMonth && <p class="event-art__month">{month}</p>}
+    <p class="event-art__place">{d.location[locale] ?? d.location.pt}</p>
+  </div>
+)}
+
+<style>
+  .event-art {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 100%;
+    aspect-ratio: var(--aspect-photo);
+    overflow: hidden;
+    padding: var(--space-5);
+    border-radius: var(--radius-md);
+    object-fit: cover;
+  }
+  .event-art :global(.event-art__crown) {
+    position: absolute;
+    right: var(--watermark-bleed-x);
+    top: var(--space-5);
+    width: var(--watermark-panel-size);
+    height: auto;
+  }
+  .event-art__days {
+    position: relative;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--text-display);
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-tight);
+  }
+  .event-art__month {
+    position: relative;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: var(--weight-semibold);
+    color: var(--color-accent);
+  }
+  .event-art__place {
+    position: relative;
+    margin: var(--space-2) 0 0;
+    color: var(--color-text-inverse-muted);
+  }
+</style>

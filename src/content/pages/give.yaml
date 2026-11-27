@@ -1,6 +1,7 @@
 # Source: offers page ("Your support make us grow / Join the Team, offer, and help us make a
-# difference", grammar fixed). "Porquê dar?" is NEW copy. Legal identity from the Privacy Policy /
-# Terms (DECISIONS §9: as currently published; no NIF is published, so none is added).
+# difference", grammar fixed). "Porquê dar?" and the FAQ are NEW copy built only from facts already
+# on the site (REVIEW.md). Legal identity from the Privacy Policy / Terms (DECISIONS §9: as
+# currently published; no NIF is published, so none is added).
 title:
   pt: Doar
   es: Donar
@@ -15,19 +16,35 @@ body:
     ## Porquê dar?
 
     As ofertas sustentam a obra da Life for All Europe: as igrejas, as conferências, a formação de missionários no CEAPE e a divulgação do evangelho.
-
-    ## Quem recebe os donativos
-
-    Os donativos são recebidos pela **ACIP – Associação Cristã – As Igrejas em Portugal**, associação sem fins lucrativos com sede na Rua Cruz da Carreira, 4B, 1150-119 Lisboa, que atua publicamente com o nome Life for All Europe.
-
-    Dúvidas sobre donativos? Escreva para [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
   es: |-
     ## ¿Por qué dar?
 
     Las ofrendas sostienen la obra de Life for All Europe: las iglesias, las conferencias, la formación de misioneros en el CEAPE y la difusión del evangelio.
+aside:
+  pt: |-
+    Os donativos são recebidos pela **ACIP – Associação Cristã – As Igrejas em Portugal**, associação sem fins lucrativos com sede na Rua Cruz da Carreira, 4B, 1150-119 Lisboa, que atua publicamente com o nome Life for All Europe.
 
-    ## Quién recibe las donaciones
-
+    Os dados pessoais dos doadores são tratados de acordo com a nossa [política de privacidade](/politica-de-privacidade/).
+  es: |-
     Las donaciones las recibe **ACIP – Associação Cristã – As Igrejas em Portugal**, asociación sin ánimo de lucro con sede en Rua Cruz da Carreira, 4B, 1150-119 Lisboa (Portugal), que actúa públicamente con el nombre Life for All Europe.
 
-    ¿Dudas sobre las donaciones? Escribe a [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).
+    Los datos personales de los donantes se tratan conforme a nuestra [política de privacidad](/es/politica-de-privacidad/).
+faq:
+  - question:
+      pt: Que formas de doar existem?
+      es: ¿Qué formas de donar hay?
+    answer:
+      pt: 'Pode doar online com cartão ou Multibanco (através do Stripe), por MB WAY (só em Portugal) ou por transferência bancária (SEPA). Os dados estão no início desta página.'
+      es: 'Puedes donar en línea con tarjeta o Multibanco (a través de Stripe), por MB WAY (solo en Portugal) o por transferencia bancaria (SEPA). Los datos están al principio de esta página.'
+  - question:
+      pt: Quem recebe o meu donativo?
+      es: ¿Quién recibe mi donación?
+    answer:
+      pt: 'A ACIP – Associação Cristã – As Igrejas em Portugal, a entidade jurídica que atua publicamente como Life for All Europe.'
+      es: 'ACIP – Associação Cristã – As Igrejas em Portugal, la entidad jurídica que actúa públicamente como Life for All Europe.'
+  - question:
+      pt: Tenho uma dúvida sobre um donativo. A quem pergunto?
+      es: Tengo una duda sobre una donación. ¿A quién pregunto?
+    answer:
+      pt: 'Escreva para [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).'
+      es: 'Escribe a [staff@lifeforall-europe.org](mailto:staff@lifeforall-europe.org).'

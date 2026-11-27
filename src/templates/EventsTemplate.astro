@@ -28,13 +28,15 @@ const events = await getUpcomingEvents(locale);
   <PageHeader locale={locale} title={t('page.events.title')} intro={t('page.events.intro')} />
   <div class="container section">
     {events.length > 0 ? (
-      <CardGrid>
-        {events.map((event) => (
-          <li>
-            <EventCard event={event} locale={locale} />
-          </li>
-        ))}
-      </CardGrid>
+      <section aria-label={t('events.listLabel')}>
+        <CardGrid>
+          {events.map((event) => (
+            <li>
+              <EventCard event={event} locale={locale} withArt />
+            </li>
+          ))}
+        </CardGrid>
+      </section>
     ) : (
       <EmptyState title={t('events.emptyTitle')} text={t('events.emptyText')}>
         <ExternalLink class="empty-link" href={site.social.instagram} locale={locale}>

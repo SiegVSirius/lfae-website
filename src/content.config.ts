@@ -40,6 +40,12 @@ const order = z
   .default(100)
   .describe('Ordem na lista (números menores aparecem primeiro). Pode deixar em branco.');
 
+/** Optional FAQ (questions and answers), shown as an accordion. Only facts that are confirmed. */
+const faq = z
+  .array(z.object({ question: localized(z.string().min(1)), answer: localized(z.string().min(1)) }))
+  .default([])
+  .describe(`Perguntas frequentes (pergunta e resposta). Respostas: ${'Markdown simples.'}`);
+
 /** Optional image + localized alt text (no text inside images; CLAUDE.md i18n rules). */
 const imageFields = ({ image }: SchemaContext) => ({
   image: image()
@@ -174,6 +180,17 @@ const programs = defineCollection({
         .url()
         .optional()
         .describe('Site externo do programa, se existir (por exemplo, o programa de Imersão).'),
+      videoPlaceholder: z
+        .boolean()
+        .default(false)
+        .describe(
+          'Mostrar o espaço reservado para o vídeo do programa (o vídeo chega numa fase seguinte).',
+        ),
+      contactEmail: z
+        .email()
+        .optional()
+        .describe('Email de contacto do programa (aparece no bloco «Contacto»).'),
+      faq,
       ...imageFields(ctx),
     }),
 });
@@ -206,7 +223,16 @@ const giving = defineCollection({
       .optional()
       .describe('Frase curta, por exemplo "Só em Portugal".'),
     details: z
-      .array(z.object({ label: localized(z.string()), value: z.string() }))
+      .array(
+        z.object({
+          label: localized(z.string()),
+          value: z.string(),
+          copy: z
+            .boolean()
+            .default(false)
+            .describe('Mostrar um botão «Copiar» (por exemplo, para o IBAN).'),
+        }),
+      )
       .default([])
       .describe('Dados a mostrar, por exemplo "IBAN: PT50 …". Copie exatamente.'),
     url: z.url().optional().describe('Link para pagar online (por exemplo, o link do Stripe).'),
@@ -222,10 +248,14 @@ const pages = defineCollection({
     title: localized(z.string().min(1)).describe('Título da página.'),
     intro: localized(z.string()).optional().describe('Parágrafo de abertura, em destaque.'),
     body: localized(z.string()).optional().describe(`Texto da página. ${MARKDOWN_HELP}`),
+    aside: localized(z.string())
+      .optional()
+      .describe(`Caixa em destaque (por exemplo, quem recebe os donativos). ${MARKDOWN_HELP}`),
     seoDescription: localized(z.string().max(155))
       .optional()
       .describe('Resumo para o Google e as redes sociais (até 155 caracteres).'),
     updatedAt: z.coerce.date().optional().describe('Data da última atualização (páginas legais).'),
+    faq,
   }),
 });
 

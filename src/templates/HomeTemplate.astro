@@ -4,17 +4,17 @@
  * mission/vision · programs · resources · give band. Text comes from `pages/home.yaml`, the
  * collections and UI strings. No photos of identifiable people (DECISIONS §8).
  */
-import { Picture } from 'astro:assets';
 import Watermark from '@/assets/brand/crown-watermark.svg';
 import SectionHeader from '@/components/sections/SectionHeader.astro';
 import Button from '@/components/ui/Button.astro';
 import CardGrid from '@/components/ui/CardGrid.astro';
 import ChurchCard from '@/components/ui/ChurchCard.astro';
 import EventCard from '@/components/ui/EventCard.astro';
+import ProgramCard from '@/components/ui/ProgramCard.astro';
 import Prose from '@/components/ui/Prose.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
-import { localizePath, pathTo, useTranslations } from '@/i18n/utils';
+import { pathTo, useTranslations } from '@/i18n/utils';
 import { getChurches, getPage, getPrograms, getUpcomingEvents } from '@/lib/content';
 import { organization } from '@/lib/jsonld';
 
@@ -117,40 +117,11 @@ const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
           link={{ href: pathTo('programs', locale), label: t('nav.programsAll') }}
         />
         <ul class="programs">
-          {programs.map((p) => {
-            const href = localizePath(
-              { key: 'programDetail', slugs: p.data.slug, id: p.id },
-              locale,
-            );
-            const title = p.data.title[locale];
-            return href && title ? (
-              <li class="program">
-                {p.data.image ? (
-                  <Picture
-                    src={p.data.image}
-                    alt=""
-                    widths={[400, 640, 900]}
-                    sizes="(min-width: 64rem) 34rem, 100vw"
-                    formats={['avif', 'webp']}
-                    class="program__img"
-                    loading="lazy"
-                  />
-                ) : (
-                  <div class="program__art" aria-hidden="true">
-                    <Watermark class="program__crown" focusable="false" />
-                  </div>
-                )}
-                <div class="program__body">
-                  <h3 class="program__title">
-                    <a class="program__link" href={href}>
-                      {title}
-                    </a>
-                  </h3>
-                  <p class="program__summary">{p.data.summary[locale] ?? p.data.summary.pt}</p>
-                </div>
-              </li>
-            ) : null;
-          })}
+          {programs.map((p) => (
+            <li>
+              <ProgramCard program={p} locale={locale} />
+            </li>
+          ))}
         </ul>
       </div>
     </section>
@@ -274,68 +245,6 @@ const origin = (Astro.site ?? new URL(Astro.url.origin)).href;
     .programs {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-  }
-  .program {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    border-radius: var(--radius-md);
-    background: var(--color-white);
-    box-shadow: var(--shadow-sm);
-    transition: box-shadow var(--dur-fast) var(--ease-out);
-  }
-  .program:hover {
-    box-shadow: var(--shadow-md);
-  }
-  .program :global(.program__img),
-  .program__art {
-    width: 100%;
-    aspect-ratio: var(--aspect-photo);
-    object-fit: cover;
-  }
-  .program__art {
-    position: relative;
-    overflow: hidden;
-    background: var(--color-navy);
-  }
-  .program__art :global(.program__crown) {
-    position: absolute;
-    right: var(--watermark-bleed-x);
-    bottom: var(--watermark-bleed-y);
-    width: var(--watermark-panel-size);
-    height: auto;
-  }
-  .program__body {
-    padding: var(--space-5);
-  }
-  .program__title {
-    margin: 0 0 var(--space-2);
-    font-size: var(--text-xl);
-  }
-  .program__link {
-    color: var(--color-navy);
-    text-decoration: none;
-  }
-  .program__link::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: var(--radius-md);
-  }
-  .program__link:hover {
-    text-decoration: underline;
-  }
-  .program__link:focus-visible {
-    outline: none;
-  }
-  .program__link:focus-visible::after {
-    outline: var(--focus-width) solid var(--focus-color);
-    outline-offset: var(--focus-offset);
-  }
-  .program__summary {
-    margin: 0;
-    color: var(--color-text-muted);
   }
 
   .resources {

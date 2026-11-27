@@ -1,6 +1,7 @@
 ---
-/** 404 page (one per locale; Cloudflare Pages serves the nearest 404.html up the path). */
+/** 404 page (one per locale; Cloudflare serves the nearest 404.html up the path). */
 import PageHeader from '@/components/sections/PageHeader.astro';
+import Button from '@/components/ui/Button.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
 import { homePath, pathTo, useTranslations } from '@/i18n/utils';
@@ -11,10 +12,13 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const links = [
-  { href: homePath(locale), label: t('notFound.home') },
   { href: pathTo('churches', locale), label: t('nav.churches') },
   { href: pathTo('events', locale), label: t('nav.events') },
+  { href: pathTo('programs', locale), label: t('nav.programs') },
+  { href: pathTo('resources', locale), label: t('nav.resources') },
+  { href: pathTo('about', locale), label: t('nav.aboutUs') },
   { href: pathTo('contact', locale), label: t('nav.contact') },
+  { href: pathTo('give', locale), label: t('nav.give') },
 ];
 ---
 
@@ -29,10 +33,17 @@ const links = [
   <PageHeader locale={locale} title={t('notFound.title')} intro={t('notFound.description')} />
   <div class="container section" data-not-found>
     <p>{t('notFound.text')}</p>
+    <p>
+      <Button href={homePath(locale)}>{t('notFound.home')}</Button>
+    </p>
+    <h2 class="section__title">{t('notFound.sections')}</h2>
     <ul class="links">
       {links.map((l) => (
         <li>
-          <a href={l.href}>{l.label}</a>
+          <a class="links__item" href={l.href}>
+            {l.label}
+            <span aria-hidden="true"> →</span>
+          </a>
         </li>
       ))}
     </ul>
@@ -43,9 +54,33 @@ const links = [
   .section {
     padding-block: var(--space-7);
   }
-  .links a {
-    display: inline-flex;
+  .section__title {
+    margin-top: var(--space-7);
+    font-size: var(--text-xl);
+  }
+  .links {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-subnav)), 1fr));
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .links__item {
+    display: flex;
     align-items: center;
-    min-height: var(--size-target);
+    justify-content: space-between;
+    min-height: calc(var(--size-target) * 1.25);
+    padding: var(--space-3) var(--space-4);
+    border: var(--border-thin) solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    color: var(--color-navy);
+    font-family: var(--font-display);
+    font-weight: var(--weight-semibold);
+    text-decoration: none;
+  }
+  .links__item:hover {
+    background: var(--color-mist);
+    text-decoration: underline;
   }
 </style>

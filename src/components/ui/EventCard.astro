@@ -5,14 +5,17 @@ import { localizePath, useTranslations } from '@/i18n/utils';
 import { formatDateRange } from '@/lib/events';
 import Badge from './Badge.astro';
 import Card from './Card.astro';
+import EventArt from './EventArt.astro';
 import Icon from './Icon.astro';
 
 interface Props {
   event: CollectionEntry<'events'>;
   locale: Locale;
   headingLevel?: 2 | 3;
+  /** Show the event artwork (image or brand panel) at the top of the card. */
+  withArt?: boolean;
 }
-const { event, locale, headingLevel = 2 } = Astro.props;
+const { event, locale, headingLevel = 2, withArt = false } = Astro.props;
 const t = useTranslations(locale);
 const d = event.data;
 const href = localizePath({ key: 'eventDetail', slugs: d.slug, id: event.id }, locale);
@@ -22,6 +25,11 @@ const statusTone = d.status === 'open' ? 'positive' : 'muted';
 
 {href && title && (
   <Card href={href} title={title} headingLevel={headingLevel}>
+    {withArt && (
+      <Fragment slot="media">
+        <EventArt event={event} locale={locale} />
+      </Fragment>
+    )}
     <Fragment slot="meta">
       <Badge tone={statusTone}>{t(`events.status.${d.status}`)}</Badge>
       {d.sample && <Badge tone="muted">{t('sample.badge')}</Badge>}

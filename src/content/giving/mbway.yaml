@@ -12,3 +12,4 @@ details:
     value: 'LFAE'
   - label: { pt: Número, es: Número }
     value: '+351 912 575 548'
+    copy: true

@@ -68,7 +68,7 @@ test.describe('production content (Phase 2)', () => {
   test('statement of faith has ten points in each language', async ({ page }) => {
     for (const path of ['/sobre-nos/cremos/', '/es/sobre-nosotros/creencias/']) {
       await page.goto(path);
-      await expect(page.locator('main ol > li')).toHaveCount(10);
+      await expect(page.locator('main .prose ol > li')).toHaveCount(10);
     }
   });
 });

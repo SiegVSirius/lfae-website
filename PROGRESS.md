@@ -75,10 +75,31 @@
 - ✅ `.github/workflows/daily-deploy.yml`: nightly build + `wrangler deploy` (02:10 UTC) and manual run (DECISIONS §17). README → Deploy → step 3 has the owner's steps.
 - ⏳ **Owner:** add the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets and run the workflow once by hand. **Not verified yet** (no secrets). Deadline: before 7 Dec 2026.
 
-## Next: Phase 3 — needs (proposed; confirm the scope)
+## Phase 3 — Page design ✅ (2026-11-27)
 
-1. **Owner input from `REVIEW.md`:** answers to the UNCLEAR items (values/vision wording, the «Génesis/Éxodo» folder, «Investors», LFAE vs ACIP beneficiary, leaders' names), native-speaker corrections, treasurer and ACIP sign-off, decision on photos (open question 4) and CEAPE facility photos.
-2. **Daily rebuild** before 7 Dec 2026 so the Spanish Conference disappears on time (free: Cloudflare deploy hook + scheduled GitHub Action, or a Cloudflare Cron Trigger).
-3. **410 Gone** Worker script (frota-code, author archives, old `sitemap-N.xml`).
-4. **Static map** for Churches (build-time image + «Como chegar» links — DECISIONS §3) and, if photos are approved, Home hero and CEAPE images.
-5. Then, per DECISIONS §1/§3: **Sanity** loader + Studio + PT editor guide, **contact form** + Cloudflare Web Analytics (Phase 4), legal updates for the new processors (ACIP), DNS/email inventory and launch.
+### Done
+
+- **Part A** (approved): Home, Church detail, Header / MobileMenu / Footer — screenshots in `docs/screenshots/phase3a/`.
+- **Part B:** Churches (country filter, cards, map placeholder), all 5 church pages, Events, Event detail (artwork, status, `.ics`), Give (copy buttons, ACIP trust block, FAQ), About / What we believe (scripture callouts, numbered beliefs), CEAPE / Immersion (key facts, contact, video placeholder, FAQ), Resources (type filter, new tab), Contact (form UI, accessible validation, no sending), Privacy / Terms (TOC, last updated), 404 (main sections).
+- New components: Breadcrumbs, ChurchCard, MapPlaceholder, SectionHeader, FilterGroup, Faq, CopyButton, EventArt, ProgramCard, VideoPlaceholder, ContactForm. New tokens: `--size-church-card-min`, `--size-footer-col`, `--size-hero-text`, `--aspect-map/photo/video`, `--watermark-*`, `--size-checkbox`, `--color-danger` (DECISIONS §18).
+- Screenshots of all 40 pages at 390 px and 1440 px: `docs/screenshots/phase3b/`.
+
+### Verified (2026-11-27, local Windows)
+
+- `npm run lint` ✅ · `npm run check` ✅ 0 errors · `npm run build` ✅ 40 pages + 2 `.ics`.
+- `npm test` ✅ **235 passed, 6 skipped** (axe zero violations on every sitemap URL in both locales; no horizontal scroll at 360/390/768/1024/1440 px on every page; filters, copy, FAQ, form errors, `.ics`, TOC, breadcrumbs).
+- `npm run lhci` ✅ 17 URLs (every template, PT + ES): **performance 100, accessibility 100** on all. SEO 60 on `/404.html` only (it is `noindex` on purpose; warning, not budget).
+
+### Not done / not verified
+
+- Not checked on the live site after this commit (Workers Builds deploys on push).
+- Daily rebuild still waits for the owner's secrets (above).
+- Human review of the Phase 3 NEW strings (`REVIEW.md`) and DECISIONS §18 (Proposed).
+
+## Next: Phase 4 — needs
+
+1. **Owner:** daily-rebuild secrets before 7 Dec 2026; answers in `REVIEW.md`; decision on photos (open question 4); confirm DECISIONS §18.
+2. **Contact form sending** (free: e.g. Cloudflare Worker + email service free tier, with spam protection) and **Cloudflare Web Analytics**; update the privacy policy for any new processor.
+3. **Static maps** for Churches (build-time image, replaces `MapPlaceholder`) and the **CEAPE video** facade (click-to-load YouTube, replaces `VideoPlaceholder`).
+4. **410 Gone** Worker script (frota-code, author archives, old `sitemap-N.xml`) and a **CSP** header.
+5. **Sanity** loader + Studio + PT editor guide; then DNS/email inventory and launch.

@@ -1,14 +1,17 @@
 ---
-/** Church directory. Map: build-time static map planned (DECISIONS §3) — not in Phase 1. */
+/**
+ * Church directory: filter by country (CSS-only radio chips, works without JS), church cards with
+ * address and service times, map area (placeholder until the static map in Phase 4).
+ */
 import PageHeader from '@/components/sections/PageHeader.astro';
-import Badge from '@/components/ui/Badge.astro';
-import Card from '@/components/ui/Card.astro';
-import CardGrid from '@/components/ui/CardGrid.astro';
+import ChurchCard from '@/components/ui/ChurchCard.astro';
+import FilterGroup from '@/components/ui/FilterGroup.astro';
+import MapPlaceholder from '@/components/ui/MapPlaceholder.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { Locale } from '@/i18n/config';
-import { localizePath, useTranslations } from '@/i18n/utils';
+import { useTranslations } from '@/i18n/utils';
 import { getChurches } from '@/lib/content';
-import { serviceLabel } from '@/lib/churches';
+import { headingId } from '@/lib/markdown';
 
 interface Props {
   locale: Locale;
@@ -16,6 +19,12 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const churches = await getChurches(locale);
+
+/** Stable, language-neutral filter value per country (from the PT name). */
+const countryValue = (c: (typeof churches)[number]) => headingId(c.data.country.pt);
+const countries = [
+  ...new Map(churches.map((c) => [countryValue(c), c.data.country[locale] ?? c.data.country.pt])),
+].map(([value, label]) => ({ value, label }));
 ---
 
 <BaseLayout
@@ -29,26 +38,32 @@ const churches = await getChurches(locale);
     {churches.length === 0 ? (
       <p>{t('page.churches.empty')}</p>
     ) : (
-      <CardGrid>
-        {churches.map((c) => {
-          const href = localizePath({ key: 'churchDetail', slugs: c.data.slug, id: c.id }, locale);
-          const name = c.data.name[locale];
-          return href && name ? (
-            <li>
-              <Card href={href} title={name}>
-                <Fragment slot="meta">
-                  {c.data.sample && <Badge tone="muted">{t('sample.badge')}</Badge>}
-                </Fragment>
-                <p class="church__country">{c.data.country[locale] ?? c.data.country.pt}</p>
-                <p>{c.data.address}</p>
-                {c.data.services.map((s) => (
-                  <p>{serviceLabel(s, t)}</p>
-                ))}
-              </Card>
-            </li>
-          ) : null;
-        })}
-      </CardGrid>
+      <div
+        class="layout"
+        data-filter-scope="country"
+        data-filter-count-template={t('filter.results')}
+      >
+        <div class="layout__list">
+          {countries.length > 1 && (
+            <FilterGroup
+              name="country"
+              legend={t('page.churches.filterLegend')}
+              allLabel={t('page.churches.allCountries')}
+              options={countries}
+            />
+          )}
+          <ul class="list">
+            {churches.map((c) => (
+              <li data-filter-item data-country={countryValue(c)}>
+                <ChurchCard church={c} locale={locale} headingLevel={2} showAddress />
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="layout__map">
+          <MapPlaceholder locale={locale} />
+        </div>
+      </div>
     )}
   </div>
 </BaseLayout>
@@ -57,10 +72,26 @@ const churches = await getChurches(locale);
   .section {
     padding-block: var(--space-7);
   }
-  .church__country {
-    margin-bottom: var(--space-1);
-    font-family: var(--font-display);
-    font-weight: var(--weight-medium);
-    color: var(--color-text-muted);
+  .layout {
+    display: grid;
+    gap: var(--space-6);
+  }
+  @media (min-width: 64rem) {
+    .layout {
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: start;
+    }
+    .layout__map {
+      position: sticky;
+      top: calc(var(--size-header) + var(--space-5));
+    }
+  }
+  .list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-church-card-min)), 1fr));
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 </style>

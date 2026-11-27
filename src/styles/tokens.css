@@ -35,6 +35,8 @@
   --color-border: var(--color-haze); /* decorative separators */
   --color-border-strong: var(--color-slate); /* UI boundaries ≥3:1 */
   --color-border-inverse: var(--color-navy-700);
+  /* Functional colour (not in the brand palette — DECISIONS §18, Proposed): form errors only. */
+  --color-danger: #b3261e; /* 6.5:1 on white */
 
   /* ── Typography ────────────────────────────────────────────────────────── */
   --font-display: 'Outfit Variable', 'Outfit', Arial, Helvetica, sans-serif;
@@ -85,6 +87,7 @@
   --size-logo-header-sm: 2.75rem; /* < 30rem screens; width ≈ 148px (> 120px minimum) */
   --size-logo-footer: 4.5rem;
   --size-icon: 1.25rem;
+  --size-checkbox: 1.5rem;
   --size-watermark: 42rem;
   --size-subnav: 14rem;
   --size-card-min: 17rem; /* min card width in auto-fill grids */
@@ -93,6 +96,7 @@
   --size-hero-text: 46rem; /* max width of hero title/intro */
   --aspect-map: 4 / 3; /* map area (placeholder now, static map in Phase 4) */
   --aspect-photo: 3 / 2; /* program/feature photos */
+  --aspect-video: 16 / 9;
   /* Watermark crown inside a panel (map area, hero): size and how far it bleeds off the edges. */
   --watermark-panel-size: 60%;
   --watermark-bleed-x: -12%;

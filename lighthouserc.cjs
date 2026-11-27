@@ -1,28 +1,45 @@
 /**
  * Lighthouse CI budget (CLAUDE.md "Performance"): performance ≥ 90, accessibility = 100.
- * Runs against the static build in dist/ (run `npm run build` first). One URL per template, PT + ES.
- * Only permanent URLs: event detail pages expire after the event, so none is listed here.
+ * Runs against the static build in dist/ (run `npm run build` first): one URL per template, PT + ES.
+ * Event detail pages expire after the event, so the first upcoming one is discovered from the
+ * built sitemap instead of being hard-coded.
  */
+// eslint-disable-next-line @typescript-eslint/no-require-imports -- lhci only loads CommonJS config
+const { existsSync, readFileSync } = require('node:fs');
+
+const base = 'http://localhost';
+const templates = [
+  '/',
+  '/es/',
+  '/igrejas/',
+  '/igrejas/lisboa/',
+  '/eventos/',
+  '/programas/',
+  '/programas/ceape/',
+  '/programas/imersao/',
+  '/recursos/',
+  '/es/recursos/',
+  '/doar/',
+  '/contacto/',
+  '/sobre-nos/',
+  '/sobre-nos/cremos/',
+  '/politica-de-privacidade/',
+  '/404.html',
+];
+
+const sitemap = './dist/sitemap-pt-0.xml';
+if (existsSync(sitemap)) {
+  const event = [...readFileSync(sitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map((m) => new URL(m[1]).pathname)
+    .find((p) => /^\/eventos\/.+\//.test(p));
+  if (event) templates.push(event);
+}
+
 module.exports = {
   ci: {
     collect: {
       staticDistDir: './dist',
-      url: [
-        'http://localhost/',
-        'http://localhost/es/',
-        'http://localhost/sobre-nos/',
-        'http://localhost/igrejas/',
-        'http://localhost/igrejas/torres-vedras/',
-        'http://localhost/eventos/',
-        'http://localhost/es/eventos/',
-        'http://localhost/programas/ceape/',
-        'http://localhost/sobre-nos/cremos/',
-        'http://localhost/politica-de-privacidade/',
-        'http://localhost/recursos/',
-        'http://localhost/doar/',
-        'http://localhost/contacto/',
-        'http://localhost/404.html',
-      ],
+      url: templates.map((p) => base + p),
       numberOfRuns: 1,
       settings: {
         // Mobile emulation + simulated throttling (Lighthouse defaults).

@@ -31,13 +31,28 @@ const html = renderMarkdown(text, t('a11y.externalSite'));
   .prose :global(li) {
     margin-bottom: var(--space-2);
   }
+  /* Scripture / quote callout: larger text, gold-deep rule, reference on its own line. */
   .prose :global(blockquote) {
-    margin: var(--space-5) 0;
-    padding: var(--space-3) var(--space-5);
+    margin: var(--space-6) 0;
+    padding: var(--space-5) var(--space-6);
     border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
     background: var(--color-bg-alt);
+    font-size: var(--text-lg);
+    line-height: var(--leading-snug);
   }
   .prose :global(blockquote p:last-child) {
     margin-bottom: 0;
+  }
+  .prose :global(blockquote p:last-child:not(:first-child)) {
+    margin-top: var(--space-3);
+    font-size: var(--text-base);
+    font-family: var(--font-display);
+    font-weight: var(--weight-medium);
+    color: var(--color-text-muted);
+  }
+  .prose :global(h2),
+  .prose :global(h3) {
+    hyphens: auto;
   }
 </style>
