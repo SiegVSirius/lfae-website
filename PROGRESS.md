@@ -187,6 +187,27 @@ Angular renders at build time only (no Angular JS in the browser); tests will us
 
 **Next phase (2) needs**: content JSON from YAML with the same Zod schemas (framework-free module), `public/` as assets, output into `dist/`, sitemaps + `.ics`, image pipeline, `playwright.config.ts` → `npx wrangler dev --port 4321`, `_headers` cache path for Angular's hashed CSS (DECISIONS §21.8–9).
 
+### Phase 2 — build pipeline ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.13–15)
+
+- Tests now serve `dist/` with `npx wrangler dev --port 4321` (`playwright.config.ts`, webServer only; DECISIONS §21.8).
+- Content schemas moved to `src/lib/contentSchema.ts` (framework-free; Astro passes `image()`/`reference()`); Astro HTML and sitemaps unchanged byte for byte (only `.ics` `DTSTAMP` differs, it is the build time).
+- `scripts/build-content.ts`: YAML (same parser options as Astro) → Zod validation → image and church-reference checks → samples dropped unless `SHOW_SAMPLES=true` → `angular/src/generated/content.json` (git-ignored, build-time only).
+- Prerender of every page: static routes + 9 churches + upcoming events + 2 programs per locale + two 404s, same order and rules as `[...path].astro` (`angular/src/app/content.ts`, `site-paths.ts`). Pages still have the spike markup.
+- `scripts/build-images.ts`: AVIF/WebP/JPEG-PNG at the Astro component widths, hashed names in `/_assets/`, manifest `angular/src/generated/images.json`, cache in `.angular/images/` (first run ≈ 10 s, then 0 new files). Same counts as Astro for AVIF/WebP/PNG (27/27/18); JPEG 11 vs 15 (Astro also copies 4 unused originals).
+- `scripts/ng-postbuild.ts` (replaces the `.mjs`): copies `public/`, images and global CSS (`/_assets/styles-*.css`), strips Angular, inlines client scripts with CSP hashes (policy now shared in `src/lib/csp.ts`, also used by `astro.config.ts`), moves the 404 pages, writes the 3 sitemaps and the `.ics` files.
+- `scripts/compare-builds.mjs` (`npm run ng:compare`).
+
+**Verified (2026-11-28)**
+
+- `npm run ng:build`: 48 HTML pages, **0 `.js` files**, 676 bytes of inline script (Give pages), 2 `.ics`, 46 sitemap URLs.
+- `npm run ng:compare` after `npm run build`: **no differences** — 48 HTML paths, `lang`, sitemaps, `.ics` (without DTSTAMP) and every `public/` file identical. Assets: `_astro/` 91 files vs `_assets/` 84.
+- `npx wrangler dev --assets ./dist-angular/site`: content pages 200 with the right `lang`; `/ofertar` 307 → `/ofertar/`; unknown URLs 404 in PT/ES; `/frota-code/`, `/sitemap-2.xml` 410; `/doar/` 301 → `/ofertar/` (`_redirects`); sitemaps `application/xml`; `.ics` `text/calendar`. Chromium on `/es/ofrendar/`: CSS from `/_assets/`, both preloaded fonts load, no CSP violation, no failed request.
+- Current site: `npm run lint` ✅, `npm run check` ✅ 0 errors (95 files), `npm run build` ✅, `npm test` (wrangler dev) ✅ **291 passed, 6 skipped**.
+
+**Not done / next (phases 3–4):** real layout, components and templates with the Astro markup (header, menus, footer, SEO head, JSON-LD, analytics beacon, churches SVG map, filters CSS, every page); remaining client scripts; then point `npm run build`/`dist/` and `public/_headers` (`/_assets/*`) to the Angular output and run the full suite + Lighthouse against it. Open point from phase 1: removing Angular host elements vs. component style encapsulation.
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.

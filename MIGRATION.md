@@ -172,7 +172,7 @@ All keep the **same HTML output**: element types, class names, `data-*` attribut
 
 0. Inventory and risks (this document). ✅
 1. **Spike** (updated for build-only Angular, §7): Angular 22 zoneless, `outputMode: "static"`, one `**` prerendered route, a few pages (PT/ES) and the 404; post-build step that removes Angular's scripts, inlines one vanilla script with its CSP hash and flattens into a separate output folder; check trailing slash, file layout, zero Angular JS, CSP. **Go/no-go** on R3/R10/R11/R20.
-2. Build pipeline: content JSON (Zod), images, maps, sitemaps, `.ics`, 404 move, CSP, output in `dist/`; test config switched to the new build.
+2. Build pipeline: content JSON (Zod), images, sitemaps, `.ics`, 404 move, CSP; tests served by `wrangler dev`; `npm run ng:compare` (done 2026-11-28; output stays in `dist-angular/site/` until the templates are real, the churches SVG map moves to phase 4 with its component).
 3. Layout + global components (header, menus, footer, SEO head) — header/menu/i18n/a11y tests green.
 4. All templates and UI components — full e2e + axe green.
 5. Client behaviour (filters count, copy, video, contact form) + Lighthouse CI; Worker check with `wrangler dev`.
