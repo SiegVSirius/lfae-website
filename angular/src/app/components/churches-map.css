@@ -1,0 +1,27 @@
+/* From ChurchesMap.astro (scoped styles; :global(x) → ::ng-deep x). */
+.cmap {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--color-navy);
+}
+.cmap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cmap__land {
+  fill: var(--color-navy-700);
+}
+.cmap__land--home {
+  fill: var(--color-slate);
+}
+.cmap__borders {
+  fill: none;
+  stroke: var(--color-navy);
+  stroke-width: var(--border-thin);
+}
+.cmap__pin {
+  fill: var(--color-accent);
+  stroke: var(--color-navy);
+  stroke-width: var(--border-thick);
+}

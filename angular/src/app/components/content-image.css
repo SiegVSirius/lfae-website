@@ -1,0 +1,9 @@
+/* From ContentImage.astro (scoped styles; :global(x) → ::ng-deep x). */
+.content-image {
+  margin: 0 0 var(--space-6);
+}
+.content-image ::ng-deep img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+}

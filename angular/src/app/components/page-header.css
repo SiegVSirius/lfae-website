@@ -1,0 +1,21 @@
+/* From PageHeader.astro (scoped styles; :global(x) → ::ng-deep x). */
+.page-header {
+  padding-block: var(--space-8) var(--space-6);
+  background: var(--color-bg-alt);
+}
+.page-header__title {
+  max-width: var(--measure);
+}
+.page-header__intro {
+  max-width: var(--measure);
+  font-size: var(--text-lg);
+  color: var(--color-text);
+}
+.page-header__notice {
+  max-width: var(--measure);
+  margin: var(--space-4) 0 0;
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+  background: var(--color-white);
+  color: var(--color-text-muted);
+}

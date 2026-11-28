@@ -1,0 +1,58 @@
+/* From Card.astro (scoped styles; :global(x) → ::ng-deep x). */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--dur-fast) var(--ease-out);
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+.card__title {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+.card__link {
+  color: var(--color-navy);
+  text-decoration: none;
+}
+.card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+}
+.card__link:hover {
+  text-decoration: underline;
+}
+.card__link:focus-visible {
+  outline: none;
+}
+.card__link:focus-visible::after {
+  outline: var(--focus-width) solid var(--focus-color);
+  outline-offset: var(--focus-offset);
+}
+.card__body ::ng-deep p:last-child {
+  margin-bottom: 0;
+}
+.card__meta:empty {
+  display: none;
+}
+.card__media {
+  margin: calc(var(--space-5) * -1) calc(var(--space-5) * -1) var(--space-2);
+  overflow: hidden;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+.card__media ::ng-deep .event-art {
+  border-radius: 0;
+}
+.card__title {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
