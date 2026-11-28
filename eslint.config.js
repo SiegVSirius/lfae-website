@@ -1,16 +1,14 @@
 import js from '@eslint/js';
 import tseslint from 'typescript-eslint';
 import angular from 'angular-eslint';
-import astro from 'eslint-plugin-astro';
 import globals from 'globals';
 
-const CODE = '**/*.{js,mjs,cjs,ts,mts,cts,astro}';
+const CODE = '**/*.{js,mjs,cjs,ts,mts,cts}';
 
 export default [
   {
     ignores: [
       'dist/',
-      '.astro/',
       '.wrangler/',
       'node_modules/',
       'docs/',
@@ -21,7 +19,6 @@ export default [
       '.lighthouseci/',
       '.angular/',
       'dist-angular/',
-      'dist-astro/',
       'dist-dev/',
     ],
   },
@@ -30,7 +27,6 @@ export default [
     ...c,
     files: c.files ?? [CODE],
   })),
-  ...astro.configs.recommended,
   {
     files: [CODE],
     languageOptions: { globals: { ...globals.browser, ...globals.node } },

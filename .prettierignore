@@ -1,5 +1,4 @@
 dist/
-.astro/
 .wrangler/
 node_modules/
 docs/
@@ -13,5 +12,4 @@ DECISIONS.md
 .angular/
 dist-angular/
 angular/src/generated/
-dist-astro/
 dist-dev/

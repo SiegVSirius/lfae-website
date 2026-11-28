@@ -1,7 +1,6 @@
 # dependencies & build output
 node_modules/
 dist/
-.astro/
 .wrangler/
 
 # test & audit tooling output
@@ -42,5 +41,4 @@ docs/audit/assets/**
 .angular/
 dist-angular/
 angular/src/generated/
-dist-astro/
 dist-dev/

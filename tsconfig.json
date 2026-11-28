@@ -1,20 +1,49 @@
 {
-  "extends": "astro/tsconfigs/strictest",
-  "include": [".astro/types.d.ts", "**/*"],
+  "//": "Type checks for everything outside the Angular app (angular/ has its own tsconfig): shared modules in src/, build scripts, tests, Worker, config files. Same strict options the project used with Astro's `strictest` preset (DECISIONS §21.23).",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "scripts/**/*",
+    "tests/**/*.ts",
+    "worker/**/*.ts",
+    "*.ts",
+    "*.cjs",
+    "*.js"
+  ],
   "exclude": [
-    "dist",
     "node_modules",
-    "docs",
-    "brand",
+    "dist",
+    "dist-dev",
+    "dist-angular",
     "angular",
     ".angular",
-    "dist-angular",
-    "dist-astro"
-  ],
-  "compilerOptions": {
-    "baseUrl": ".",
-    "paths": {
-      "@/*": ["src/*"]
-    }
-  }
+    "docs",
+    "brand"
+  ]
 }
