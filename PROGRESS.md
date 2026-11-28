@@ -156,6 +156,37 @@
 - **Not done:** no Angular code, no dependency added, tests and Lighthouse not run in this phase (nothing in the site changed).
 - **Next phase needs:** the owner's answers to `MIGRATION.md` §6 (especially question 1, JavaScript budget), then Phase 1 spike (zoneless hydration, trailing slash, 404 at unknown URLs, CSP, JS size/Lighthouse) with a go/no-go.
 
+### Owner answers (2026-11-28)
+
+Angular renders at build time only (no Angular JS in the browser); tests will use `wrangler dev`; `_headers` cache path may change; `MIGRATION.md` §5 is the working plan. Recorded in DECISIONS §21.7–10 (commit `9d469a5`).
+
+### Phase 1 — spike ✅ GO (2026-11-28)
+
+**Done**
+
+- Angular 22.3.0 workspace (`angular.json`, `angular/src/`), zoneless, no hydration, `outputMode: "static"`, `optimization.styles.inlineCritical: false` (no inline `onload` handler).
+- Routing from the existing route map, unchanged: `''` + `**` routes, `getPrerenderParams` returns every static path of `src/i18n/routes.ts` (PT + ES) plus `/404/` and `/es/404/`; one spike `Page` component sets `<html lang>`, `<title>`, meta description, `noindex` on 404, localized texts from `src/i18n/ui` (unchanged). Content detail pages wait for the content pipeline (phase 2).
+- `scripts/ng-postbuild.mjs`: copies the build without `.js`/`index.csr.html`; removes Angular `<script>`, `modulepreload`, `ng-state`, `ng-version`/`ng-server-context`, host elements (`lfae-*`, `router-outlet`) and empty comments; inlines the vanilla client script a page needs (`angular/src/client/copy.ts`, bundled by esbuild) as `<script type="module">`; writes the same CSP `<meta>` as `astro.config.ts` with that page's hashes; moves `404/index.html` → `404.html` and `es/404/index.html` → `es/404.html`; **fails the build** if any other script or an inline event handler remains.
+- `npm run ng:build` script; DECISIONS §21.11–12 (dependencies, folder layout). Config touched: `.gitignore`/`.prettierignore` (`.angular/`, `dist-angular/`), `eslint.config.js` (ignore build output; allow decorator-only classes in `angular/`), root `tsconfig.json` (exclude Angular folders from `astro check`).
+
+**Verified**
+
+- `npm run ng:build`: 24 routes prerendered (22 static + 2 404) in 18–34 s; after post-build **24 HTML files, 0 `.js` files**, 676 bytes of inline script in total (only on the Give pages). Without the post-build, every page would have loaded `main-*.js` (223 KB raw / 60 KB transferred).
+- `npx wrangler dev --assets ./dist-angular/site --port 4322` (real Worker + asset rules): `/`, `/es/`, `/ofertar/`, `/es/sobre-nosotros/creencias/` → 200 with `lang` pt-PT / es-ES; `/ofertar` → 307 `/ofertar/`; `/esta-pagina-nao-existe/` → 404 PT page; `/es/nada/` → 404 ES page; `/frota-code/`, `/es/frota-code/` → 410 with the PT / ES 404 page; `/404.html` → 307 `/404` (same `html_handling` as today).
+- Playwright (Chromium) on `/ofertar/`: copy button revealed and copies the IBAN («IBAN copiado.»), **no CSP violation**, the only request is the page itself, the only script is the inline module, URL keeps its trailing slash.
+- Current site unchanged: `npm run lint` ✅, `npm run check` ✅ 0 errors (88 files), `npm run build` ✅, `npm test` ✅ **291 passed, 6 skipped** (same as before the migration).
+
+**Findings for the next phases**
+
+- Angular keeps its host elements (`<lfae-root>`, `<router-outlet>`, component tags) in the HTML; the post-build removes them so the markup can match the Astro site. Component styles (emulated encapsulation, `_ngcontent-*` attributes + inline `<style>`) were **not** tested yet: if host elements are removed, component styles must not depend on `:host` (or use `ViewEncapsulation.None` with the current BEM classes) — decide in phase 2/3.
+- Angular does not copy `public/` yet: phase 2 adds it as `assets` (fonts, favicons, `_headers`, `_redirects`) and writes the result to `dist/`.
+- npm 11 did not run the install scripts of `esbuild` / `workerd` (allowScripts warning); both still work (platform binaries come as optional packages). No action needed now.
+- The CSP list of hashes is per page (Astro lists all site hashes on every page); same policy otherwise.
+
+**Not done**: content pipeline, real templates/components, sitemaps, `.ics`, images, tests switched to the Angular build — phase 2 onwards. Nothing pushed.
+
+**Next phase (2) needs**: content JSON from YAML with the same Zod schemas (framework-free module), `public/` as assets, output into `dist/`, sitemaps + `.ics`, image pipeline, `playwright.config.ts` → `npx wrangler dev --port 4321`, `_headers` cache path for Angular's hashed CSS (DECISIONS §21.8–9).
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.

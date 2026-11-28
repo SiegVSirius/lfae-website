@@ -264,6 +264,8 @@ Owner's request: migrate the site from Astro to Angular in phases 0–6, one per
 8. **Test preview server:** `playwright.config.ts` will start `npx wrangler dev --port 4321` instead of `astro preview` (owner: «Sim»), so tests run with the production behaviour (trailing slash, nested 404, 410s).
 9. **`public/_headers`:** the long-cache rule for `/_astro/*` is replaced by the path of Angular's hashed files once that path is known (owner: «Sim»). Same caching, new path.
 10. **Phases:** no fixed split from the owner («Vamos fazer a migração para Angular e depois continuar a partir daí»); `MIGRATION.md` §5 is the working plan, adjusted as needed, one phase per session with a plan shown before coding.
+11. **New dev dependencies (Phase 1, all free, MIT):** `@angular/{core,common,compiler,platform-browser,platform-server,ssr,build,compiler-cli,cli}` 22.3.0, `rxjs` 7, `tslib` 2, `esbuild` 0.28 (bundles the vanilla client scripts). Build tools only: none of them reaches the browser.
+12. **Layout during the migration:** Angular workspace = `angular.json` at the root, sources in `angular/src/` (own `angular/tsconfig.json`, type-checked by `ng build` with `strictTemplates`; excluded from `astro check`). `npm run ng:build` = `ng build` → `dist-angular/browser/`, then `scripts/ng-postbuild.mjs` → plain static site in `dist-angular/site/`. The Astro build (`npm run build` → `dist/`) stays the real site until the Angular output replaces it (planned for phase 2).
 
 ---
 
