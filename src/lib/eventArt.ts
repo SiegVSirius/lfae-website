@@ -5,26 +5,9 @@
  */
 import type { ImageMetadata } from 'astro';
 import credits from '../assets/images/events/credits.json';
+import { eventArtCity, type EventArtCity } from './eventArtCity';
 
-export const eventArtCities = [
-  'valencia',
-  'barcelona',
-  'madrid',
-  'porto',
-  'vaihingen',
-  'code',
-] as const;
-export type EventArtCity = (typeof eventArtCities)[number];
-
-/** Host church (entry ID) → picture city. Churches without one use the brand panel. */
-const byChurch: Record<string, EventArtCity> = {
-  madrid: 'madrid',
-  barcelona: 'barcelona',
-  valencia: 'valencia',
-  porto: 'porto',
-  kleinglattbach: 'vaihingen',
-  'torres-vedras': 'code',
-};
+export { eventArtCities, type EventArtCity } from './eventArtCity';
 
 export interface EventArtPhoto {
   image: ImageMetadata;
@@ -47,7 +30,7 @@ export function eventArtPhoto(
   artwork: EventArtCity | undefined,
   churchId: string | undefined,
 ): EventArtPhoto | undefined {
-  const city = artwork ?? (churchId ? byChurch[churchId] : undefined);
+  const city = eventArtCity(artwork, churchId);
   if (!city) return undefined;
   const image = images[`/src/assets/images/events/${city}.jpg`]?.default;
   const credit = creditList[city];

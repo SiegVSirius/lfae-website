@@ -27,7 +27,8 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
     "astro": "^7.4.13",
-    "marked": "^18.3.0"
+    "marked": "^18.3.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@angular/build": "^22.3.0",
