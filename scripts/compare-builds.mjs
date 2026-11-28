@@ -39,7 +39,7 @@ for (const f of only(b, a)) problems.push(`only in dist-angular/site/: ${f}`);
  * and asset URLs dropped) and whitespace-collapsed text. Head: SEO/meta/link tags as a sorted set
  * (stylesheets, <style>, the CSP meta and module scripts are build-specific and skipped).
  */
-const REGIONS = ['.skip-link', 'header.header', '#mobile-menu', 'footer.footer'];
+const REGIONS = ['.skip-link', 'header.header', '#mobile-menu', 'main#main', 'footer.footer'];
 function snapshot(regions) {
   const skipAttr = (n) => /^(data-astro-cid|_ngcontent|_nghost|data-astro-source)/.test(n);
   const norm = (node) => {
@@ -48,11 +48,18 @@ function snapshot(regions) {
       return text ? `"${text}"` : '';
     }
     if (node.nodeType !== Node.ELEMENT_NODE) return '';
+    // Inline module scripts: Astro puts each after its component, Angular's post-build at the end
+    // of <body>; their content is checked by the e2e tests, not here.
+    if (node.localName === 'script' && node.getAttribute('type') === 'module') return '';
+    // Processed images: build-specific file names → `ASSET.<ext>` (width descriptors are kept).
+    const asset = (v) => v.replace(/\/_(astro|assets)\/[^\s,]+\.(\w+)/g, 'ASSET.$2');
     const attrs = [...node.attributes]
       .filter((at) => !skipAttr(at.name))
       .map((at) => {
         const value =
-          at.name === 'class' ? at.value.split(/\s+/).filter(Boolean).sort().join(' ') : at.value;
+          at.name === 'class'
+            ? at.value.split(/\s+/).filter(Boolean).sort().join(' ')
+            : asset(at.value);
         return `${at.name}=${JSON.stringify(value)}`;
       })
       .sort();
@@ -131,5 +138,5 @@ if (problems.length) {
   process.exit(1);
 }
 console.warn(
-  'compare-builds: no differences in paths, languages, <head>, header, mobile menu, footer, sitemaps, .ics or public files.',
+  'compare-builds: no differences in paths, languages, <head>, header, mobile menu, main, footer, sitemaps, .ics or public files.',
 );
