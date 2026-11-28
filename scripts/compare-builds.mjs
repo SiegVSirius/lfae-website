@@ -80,9 +80,14 @@ function snapshot(regions) {
         : norm(el),
     )
     .sort();
+  // Tree + rendered text: the tree drops whitespace-only text, so spacing between inline
+  // elements ("privacidade.*" vs "privacidade . *") is checked through innerText — with all CSS
+  // off in both builds (Astro's CSS is in files, Angular's partly inline).
+  for (const sheet of document.styleSheets) sheet.disabled = true;
   const body = regions.map((sel) => {
     const el = document.querySelector(sel);
-    return `${sel}: ${el ? norm(el) : '(missing)'}`;
+    if (!el) return `${sel}: (missing)`;
+    return `${sel}: ${norm(el)}\nTEXT: ${el.innerText.replace(/[ \t]+/g, ' ').replace(/ ?\n ?/g, '\n').trim()}`;
   });
   return { head, body };
 }
