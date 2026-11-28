@@ -1,0 +1,7 @@
+{
+  "//": "npm run check: type-checks the Angular app (strict templates) and the vanilla client scripts; emits nothing.",
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "noEmit": true, "rootDir": "..", "moduleDetection": "force" },
+  "files": ["src/main.ts", "src/main.server.ts", "src/types.d.ts"],
+  "include": ["src/client/**/*.ts"]
+}
