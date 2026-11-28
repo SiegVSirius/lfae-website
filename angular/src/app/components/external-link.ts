@@ -11,7 +11,7 @@ import { useTranslations } from '../../../../src/i18n/utils';
   selector: 'a[lfae-external-link]',
   styleUrl: './external-link.css',
   host: { class: 'external', rel: 'noopener' },
-  template: `<ng-content /><span class="external__icon" aria-hidden="true"> ↗ </span
+  template: `<ng-content /><span class="external__icon" aria-hidden="true">↗</span
     ><span class="sr-only">{{ label() }}</span>`,
 })
 export class ExternalLink {

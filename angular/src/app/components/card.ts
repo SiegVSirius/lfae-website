@@ -9,21 +9,12 @@ import { Component, input } from '@angular/core';
 @Component({
   selector: 'lfae-card',
   styleUrl: './card.css',
-  template: `<ng-template #link
-      ><a
-        class="card__link"
-        [href]="href()"
-        [attr.rel]="external() ? (newTab() ? 'noopener noreferrer' : 'noopener') : null"
-        [attr.target]="newTab() ? '_blank' : null"
-        >{{ title() }}
-        @if (external()) {
-          <span aria-hidden="true"> ↗</span>
-        }
-        @if (external() && externalLabel()) {
-          <span class="sr-only"> {{ externalLabel() }}</span>
-        }
-      </a></ng-template
-    >
+  // No whitespace around the title and the ↗ marker (Astro compresses it away); prettier would
+  // put the @if blocks on their own lines, which adds a space.
+  template: `<ng-template #link>
+      <!-- prettier-ignore -->
+      <a class="card__link" [href]="href()" [attr.rel]="external() ? (newTab() ? 'noopener noreferrer' : 'noopener') : null" [attr.target]="newTab() ? '_blank' : null">{{ title() }}@if (external()) {<span aria-hidden="true"> ↗</span>}@if (external() && externalLabel()) {<span class="sr-only"> {{ externalLabel() }}</span>}</a>
+    </ng-template>
     <article class="card">
       @if (hasMedia()) {
         <div class="card__media"><ng-content select="[media]" /></div>

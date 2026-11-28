@@ -241,8 +241,8 @@ export class Video {
     <div class="field field--check">
       <input id="cf-consent" name="consent" type="checkbox" required />
       <label for="cf-consent"
-        >{{ t()('form.consentBefore') }} <a [href]="privacy()">{{ t()('nav.privacy') }}</a>
-        {{ t()('form.consentAfter') }} <span aria-hidden="true">*</span></label
+        >{{ t()('form.consentBefore') }}<a [href]="privacy()">{{ t()('nav.privacy') }}</a
+        >{{ t()('form.consentAfter') }}<span aria-hidden="true">*</span></label
       >
       <p class="field__error" id="cf-consent-error" hidden></p>
     </div>
