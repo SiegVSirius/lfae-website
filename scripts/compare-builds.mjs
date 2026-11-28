@@ -87,7 +87,10 @@ function snapshot(regions) {
   const body = regions.map((sel) => {
     const el = document.querySelector(sel);
     if (!el) return `${sel}: (missing)`;
-    return `${sel}: ${norm(el)}\nTEXT: ${el.innerText.replace(/[ \t]+/g, ' ').replace(/ ?\n ?/g, '\n').trim()}`;
+    return `${sel}: ${norm(el)}\nTEXT: ${el.innerText
+      .replace(/[ \t]+/g, ' ')
+      .replace(/ ?\n ?/g, '\n')
+      .trim()}`;
   });
   return { head, body };
 }
