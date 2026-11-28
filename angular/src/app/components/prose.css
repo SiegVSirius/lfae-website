@@ -26,7 +26,7 @@
 .prose ::ng-deep blockquote p:last-child {
   margin-bottom: 0;
 }
-.prose :global(blockquote p:last-child:not(:first-child)) {
+.prose ::ng-deep blockquote p:last-child:not(:first-child) {
   margin-top: var(--space-3);
   font-size: var(--text-base);
   font-family: var(--font-display);

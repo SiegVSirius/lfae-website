@@ -14,11 +14,24 @@ const source = await readFile(input, 'utf8');
 // The component's scoped style block: `<style>` without attributes (is:inline blocks are skipped).
 const blocks = [...source.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1] ?? '');
 if (blocks.length === 0) throw new Error(`${input}: no <style> block`);
-let css = blocks
-  .join('\n')
-  .replace(/:global\(([^()]*)\)/g, '::ng-deep $1')
-  .replace(/^ {2}/gm, '')
-  .trim();
+/** `:global(x)` → `::ng-deep x`, with balanced parentheses inside x (e.g. `:not(:first-child)`). */
+function unglobal(text) {
+  let out = '';
+  let i = 0;
+  for (let at = text.indexOf(':global(', i); at >= 0; at = text.indexOf(':global(', i)) {
+    let depth = 1;
+    let j = at + ':global('.length;
+    for (; j < text.length && depth > 0; j += 1) {
+      if (text[j] === '(') depth += 1;
+      else if (text[j] === ')') depth -= 1;
+    }
+    out += `${text.slice(i, at)}::ng-deep ${text.slice(at + ':global('.length, j - 1)}`;
+    i = j;
+  }
+  return out + text.slice(i);
+}
+
+let css = unglobal(blocks.join('\n')).replace(/^ {2}/gm, '').trim();
 if (flag === '--host') {
   // Selector lists before `{` (not @-rules): wrap each selector in :host(…).
   css = css.replace(/(^|[;{}]\s*)([^@;{}][^;{}]*?)\s*\{/g, (_, lead, selectors) => {
