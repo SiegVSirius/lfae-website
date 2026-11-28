@@ -11,7 +11,7 @@
     "dev": "node scripts/dev.mjs",
     "build": "node scripts/build.mjs",
     "precheck": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && node scripts/run-ts.mjs scripts/build-images.ts",
-    "preview": "wrangler dev --port 4321",
+    "preview": "wrangler dev --port 4321 --ip localhost",
     "check": "tsc --noEmit -p tsconfig.json && ngc -p angular/tsconfig.check.json",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",

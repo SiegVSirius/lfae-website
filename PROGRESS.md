@@ -267,6 +267,26 @@ Angular renders at build time only (no Angular JS in the browser); tests will us
 
 **Next (phase 6):** remove Astro (packages, `astro.config.ts`, `src/pages`, `src/components`, `src/templates`, `src/layouts`, `src/content.config.ts`, `src/lib/content.ts`, `eventArt.ts`, `postbuild.mjs`, `build:astro`/`compare`, `eslint-plugin-astro`, `prettier-plugin-astro`, `@astrojs/*`), replace `astro check` with a plain `tsc` for `src/`, `scripts/`, `tests/`, `worker/`; update CLAUDE.md; final full verification.
 
+### Phase 6 — Astro removed ✅ (2026-11-28) — migration complete
+
+**Done** (DECISIONS §21.23)
+
+- Reference taken first: clean `npm run build`, SHA-256 of all 158 files in `dist/`.
+- Post-build fix found on the way: only the images the manifest references are copied (the cache could hold files of older builds, which would have been deployed).
+- Deleted: `astro.config.ts`, `src/pages`, `src/components`, `src/templates`, `src/layouts`, `src/content.config.ts`, `src/lib/content.ts`, `src/lib/eventArt.ts`, `scripts/postbuild.mjs`, `scripts/extract-astro-css.mjs`, `scripts/compare-builds.mjs`, `npm run build:astro`/`compare`; packages `astro`, `@astrojs/sitemap`, `@astrojs/check`, `eslint-plugin-astro`, `prettier-plugin-astro`. Last Astro version: commit `20401a7`.
+- Root `tsconfig.json` with the old `strictest` options written out (45 files: `src/i18n`, `src/lib`, scripts, tests, Worker); `npm run check` = `tsc` + `ngc`. ESLint/Prettier without Astro. `scripts/screenshots.mjs` uses `wrangler dev`. `npm run preview` listens on `localhost`.
+- Docs: CLAUDE.md (stack, structure, naming, component CSS and whitespace rules, commands), README, DECISIONS §21.23 (superseded Astro decisions), MIGRATION.md (status: complete).
+- `src/content/**`, `src/i18n/ui/*`, `worker/`, `public/_redirects`, `wrangler.toml` and the tests were not changed (in the whole migration only `playwright.config.ts`'s web server and `public/_headers`' cache path changed, both owner-approved).
+
+**Verified (2026-11-28), from a clean `npm ci`**
+
+- `npm ci` ✅ (0 vulnerabilities) · `npm run build` ✅ 48 HTML pages, 0 `.js`, 2 `.ics`, 46 sitemap URLs · `npm run lint` ✅ · `npm run check` ✅.
+- `dist/` **identical to the reference** taken before the removal (158 files, same SHA-256; only the two `.ics` differ by their build time stamp).
+- `npm test` ✅ **291 passed, 6 skipped** · `npm run lhci` ✅ 17 URLs: accessibility 100, best practices 100 everywhere; performance 100 (`/ferramentas/` 96 in this run, budget ≥ 90); SEO 100 (404: 60, `noindex`).
+- `npm run preview`: 200 / 307 trailing slash / 404 PT+ES / 410 / 301 as before. `npx wrangler deploy --dry-run` ✅ (nothing uploaded).
+
+**Not done / owner's decision:** push the branch and open a pull request to `main`. That runs GitHub CI with the Angular build for the first time (not verified yet: CI on Linux with `wrangler dev` as test server), and merging deploys the Angular site through Workers Builds. Nothing has been pushed. Optional later tidy-up: move `angular/src/` under `src/` (not needed).
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.
