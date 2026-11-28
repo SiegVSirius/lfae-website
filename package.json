@@ -10,21 +10,17 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "node scripts/build.mjs",
-    "build:astro": "node scripts/build.mjs --astro",
     "precheck": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && node scripts/run-ts.mjs scripts/build-images.ts",
     "preview": "wrangler dev --port 4321",
-    "check": "astro check && ngc -p angular/tsconfig.check.json",
+    "check": "tsc --noEmit -p tsconfig.json && ngc -p angular/tsconfig.check.json",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
     "assets": "node scripts/build-assets.mjs",
     "test": "playwright test",
     "lhci": "node scripts/lhci.mjs",
-    "screenshots": "node scripts/screenshots.mjs",
-    "compare": "node scripts/compare-builds.mjs"
+    "screenshots": "node scripts/screenshots.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13",
     "marked": "^18.3.0",
     "zod": "^4.6.7"
   },
@@ -38,7 +34,6 @@
     "@angular/platform-browser": "^22.3.0",
     "@angular/platform-server": "^22.3.0",
     "@angular/ssr": "^22.3.0",
-    "@astrojs/check": "^0.9.12",
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@fontsource-variable/outfit": "^5.3.0",
@@ -53,10 +48,8 @@
     "d3-geo": "^3.1.2",
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
-    "eslint-plugin-astro": "^3.2.2",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
-    "prettier-plugin-astro": "^1.1.2",
     "rxjs": "^7.8.2",
     "sharp": "^0.35.5",
     "topojson-client": "^3.1.0",
