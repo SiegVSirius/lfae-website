@@ -22,6 +22,7 @@ import { localizePath } from '../src/i18n/utils';
 import type { EventData } from '../src/lib/contentSchema';
 import { cspDirectives, cspScriptSources, cspStyleSources } from '../src/lib/csp';
 import { buildIcs } from '../src/lib/ics';
+import type { ImageManifest } from '../src/lib/imagePresets';
 
 const root = process.cwd();
 const source = join(root, 'dist-angular', 'browser');
@@ -110,8 +111,30 @@ await cp(source, out, {
   recursive: true,
   filter: (src) => !/\.(js|css)$/.test(src) && !src.endsWith('index.csr.html'),
 });
+// Only the image files the manifest references (the cache may hold files of older builds).
 const images = join(root, '.angular', 'images', '_assets');
-if (existsSync(images)) await cp(images, join(out, '_assets'), { recursive: true });
+const manifest = JSON.parse(
+  await readFile(join(root, 'angular', 'src', 'generated', 'images.json'), 'utf8'),
+) as ImageManifest;
+const imageFiles = new Set(
+  Object.values(manifest).flatMap((presets) =>
+    Object.values(presets).flatMap((img) =>
+      img
+        ? [
+            img.fallback.src,
+            ...img.fallback.srcset.map((c) => c.src),
+            ...img.sources.flatMap((s) => s.srcset.map((c) => c.src)),
+          ]
+        : [],
+    ),
+  ),
+);
+await mkdir(join(out, '_assets'), { recursive: true });
+for (const src of imageFiles) {
+  const name = src.replace(/^\/_assets\//, '');
+  if (!existsSync(join(images, name))) throw new Error(`ng-postbuild: missing image ${src}`);
+  await cp(join(images, name), join(out, '_assets', name));
+}
 
 // 2. Global CSS → /_assets/ (hashed name kept).
 const cssFiles = (await readdir(source)).filter((f) => f.endsWith('.css'));
