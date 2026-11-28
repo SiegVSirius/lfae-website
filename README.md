@@ -1,6 +1,6 @@
 # Life for All Europe: website
 
-New site for [lifeforall-europe.org](https://lifeforall-europe.org): Angular, rendered to static pages at build time (no Angular JavaScript in the browser), Portuguese at `/`, Spanish at `/es/`, hosted on Cloudflare Workers with static assets (free plan). The migration from Astro is described in [`MIGRATION.md`](MIGRATION.md); the old Astro build is kept as `npm run build:astro` until it is removed.
+New site for [lifeforall-europe.org](https://lifeforall-europe.org): Angular, rendered to static pages at build time (no Angular JavaScript in the browser), Portuguese at `/`, Spanish at `/es/`, hosted on Cloudflare Workers with static assets (free plan). The migration from Astro is described in [`MIGRATION.md`](MIGRATION.md) (the last Astro version is commit `20401a7`).
 
 - **Spec:** [`docs/audit/REBUILD-BRIEF.md`](docs/audit/REBUILD-BRIEF.md). **Decisions (override the brief):** [`DECISIONS.md`](DECISIONS.md)
 - **Conventions for contributors and Claude Code:** [`CLAUDE.md`](CLAUDE.md). **Status:** [`PROGRESS.md`](PROGRESS.md)
@@ -27,17 +27,15 @@ npm run dev
 
 Open http://localhost:4321. `npm run dev` builds the whole site **with the sample entries** into `dist-dev/` and serves it with `wrangler dev` (the production Worker and asset rules). There is no live reload: after changing content or code, stop it (Ctrl+C) and run it again. Every build first regenerates logos, favicons, the social image and fonts from `brand/` (`scripts/build-assets.mjs`); those generated files are not committed.
 
-| Command               | What it does                                                                                                                                                                     |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`         | Build with samples into `dist-dev/` and serve it at http://localhost:4321                                                                                                        |
-| `npm run build`       | Production build into `dist/`: content (YAML → validated JSON), images, Angular prerender, post-build (no Angular JS, inline scripts + CSP, 404 pages, sitemaps, `.ics`)         |
-| `npm run preview`     | Serves `dist/` at http://localhost:4321 with `wrangler dev`                                                                                                                      |
-| `npm run check`       | Type checks: Angular app with strict templates, client scripts, Astro                                                                                                            |
-| `npm run lint`        | ESLint (incl. angular-eslint accessibility rules for templates) + Prettier check (`npm run format` fixes formatting)                                                             |
-| `npm test`            | Playwright against `dist/` served by `wrangler dev`: every route in PT and ES, axe (zero violations), language switcher, menus, 404s, unit tests. **Run `npm run build` first.** |
-| `npm run lhci`        | Lighthouse CI on one page per template (budget: performance ≥ 90, accessibility = 100)                                                                                           |
-| `npm run build:astro` | Old Astro build into `dist-astro/` (migration only)                                                                                                                              |
-| `npm run compare`     | Compares `dist-astro/` and `dist/` (paths, markup, text, sitemaps, `.ics`, public files)                                                                                         |
+| Command           | What it does                                                                                                                                                                     |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`     | Build with samples into `dist-dev/` and serve it at http://localhost:4321                                                                                                        |
+| `npm run build`   | Production build into `dist/`: content (YAML → validated JSON), images, Angular prerender, post-build (no Angular JS, inline scripts + CSP, 404 pages, sitemaps, `.ics`)         |
+| `npm run preview` | Serves `dist/` at http://localhost:4321 with `wrangler dev`                                                                                                                      |
+| `npm run check`   | Type checks: Angular app with strict templates and client scripts (`ngc`); shared code, scripts, tests and Worker (`tsc`)                                                        |
+| `npm run lint`    | ESLint (incl. angular-eslint accessibility rules for templates) + Prettier check (`npm run format` fixes formatting)                                                             |
+| `npm test`        | Playwright against `dist/` served by `wrangler dev`: every route in PT and ES, axe (zero violations), language switcher, menus, 404s, unit tests. **Run `npm run build` first.** |
+| `npm run lhci`    | Lighthouse CI on one page per template (budget: performance ≥ 90, accessibility = 100)                                                                                           |
 
 Build variables (`SITE_URL`, `SHOW_SAMPLES`, `PUBLIC_CF_BEACON_TOKEN`, `PUBLIC_TURNSTILE_SITE_KEY`) come from the environment or from an optional local `.env` (see `.env.example`); the environment wins.
 

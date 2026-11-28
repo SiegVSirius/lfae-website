@@ -1,5 +1,7 @@
 # MIGRATION — Astro → Angular
 
+> **Status (2026-11-28): migration complete** on branch `migracao-angular` (phases 0–6, PROGRESS.md). The site is built by Angular at build time only (no Angular JavaScript in the browser); Astro is removed (last Astro version: commit `20401a7`). The sections below are the phase-0 analysis, kept for reference.
+
 _Phase 0 (inventory and risks), 2026-11-27, branch `migracao-angular`. No Angular code yet. Decisions taken in this phase are in DECISIONS.md §21; everything marked **Proposed** waits for the owner. Owner answers of 2026-11-28 are in §6 and §7: **Angular renders at build time only; no Angular JavaScript in the browser.**_
 
 ## 0. Ground rules (owner, apply to every phase)
@@ -176,7 +178,7 @@ All keep the **same HTML output**: element types, class names, `data-*` attribut
 3. Layout + global components (header, menus, footer, SEO head) — header/menu/i18n/a11y tests green (done 2026-11-28; Emulated encapsulation, DECISIONS §21.16).
 4. All templates and UI components — full e2e + axe green (done 2026-11-28: rehearsal with the Angular output in `dist/` → 291 passed, Lighthouse 100 on 17 URLs).
 5. Angular becomes the build (`npm run build` → `dist/`), `_headers` `/_assets/*`, check/lint/dev for Angular (done 2026-11-28; client behaviour was finished in phase 4).
-6. Cleanup: remove Astro, update CLAUDE.md/README/CI, final comparison (file list, URLs, tests, Lighthouse), owner review before any merge.
+6. Cleanup: remove Astro, update CLAUDE.md/README, final verification (done 2026-11-28, DECISIONS §21.23); owner review before any merge.
 
 ## 6. Questions for the owner — answered 2026-11-28 (DECISIONS §21.7–10)
 
