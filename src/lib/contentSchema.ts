@@ -1,9 +1,8 @@
 /**
- * Content schemas (Zod), framework-free: the single source of truth for the Astro content
- * collections (src/content.config.ts) and the Angular content build (scripts/build-content.ts).
- * Only images and references depend on the loader, so they are passed in:
- *  - Astro: `image()` from the schema context and `reference('churches')`;
- *  - Angular build: a relative image path and a church entry ID, resolved by the build script.
+ * Content schemas (Zod), framework-free: the single source of truth for the content build
+ * (scripts/build-content.ts) and, later, the Sanity models. Images and references depend on the
+ * loader, so they are passed in: here a relative image path and a church entry ID, resolved by the
+ * build script.
  *
  * Shape rules so Sanity can replace the file loader without template changes:
  *  - entry IDs are stable, language-neutral (`church-madrid`), never localized;

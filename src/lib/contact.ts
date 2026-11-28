@@ -1,5 +1,5 @@
 /**
- * Contact form rules shared by the browser script (ContactForm.astro) and the Worker
+ * Contact form rules shared by the browser script (angular/src/client/contact-form.ts) and the Worker
  * (worker/contact.ts), so both sides validate the same way. Pure functions, no I/O.
  */
 
@@ -43,7 +43,7 @@ const text = (form: FormData, key: string): string => {
   return typeof value === 'string' ? value : '';
 };
 
-/** Reads the form fields (names match ContactForm.astro). */
+/** Reads the form fields (names match the contact form, angular/src/app/components/interactive.ts). */
 export function parseContact(form: FormData): ContactInput {
   return {
     name: text(form, 'name').trim(),

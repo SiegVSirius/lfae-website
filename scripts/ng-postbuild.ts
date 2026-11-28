@@ -42,7 +42,7 @@ const clientScripts = [
 
 /**
  * Cloudflare Web Analytics (DECISIONS §3, §19): cookieless beacon, only when the public build
- * variable PUBLIC_CF_BEACON_TOKEN is set (same tag as src/layouts/BaseLayout.astro).
+ * variable PUBLIC_CF_BEACON_TOKEN is set (same tag as the Astro site had).
  */
 const BEACON_SRC = 'https://static.cloudflareinsights.com/beacon.min.js';
 const beaconToken = process.env['PUBLIC_CF_BEACON_TOKEN'];

@@ -3,7 +3,7 @@
  *   1. add it to `locales` and `localeMeta` below,
  *   2. add `src/i18n/ui/<locale>.ts`,
  *   3. add its slugs in `routes.ts`,
- *   4. add the locale key in `localized()` in `src/content.config.ts` and translate content.
+ *   4. add the locale key in `localized()` in `src/lib/contentSchema.ts` and translate content.
  * Routes, templates and components need no changes.
  */
 export const locales = ['pt', 'es'] as const;
