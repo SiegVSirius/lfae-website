@@ -1,5 +1,5 @@
-/* From src/components/…/Button.astro (scoped styles; :global() removed). */
-.btn {
+/* From Button.astro (scoped styles; :global(x) → ::ng-deep x; selectors on the host element). */
+:host(.btn) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -20,56 +20,56 @@
     color var(--dur-fast) var(--ease-out),
     border-color var(--dur-fast) var(--ease-out);
 }
-.btn--sm {
+:host(.btn--sm) {
   padding-inline: var(--space-4);
 }
-.btn:hover {
+:host(.btn:hover) {
   text-decoration: none;
 }
 
-.btn--primary {
+:host(.btn--primary) {
   background: var(--color-navy);
   color: var(--color-white);
 }
-.btn--primary:hover {
+:host(.btn--primary:hover) {
   background: var(--color-navy-700);
   color: var(--color-white);
 }
 
-.btn--secondary {
+:host(.btn--secondary) {
   background: transparent;
   color: var(--color-navy);
   border-color: var(--color-navy);
 }
-.btn--secondary:hover {
+:host(.btn--secondary:hover) {
   background: var(--color-navy);
   color: var(--color-white);
 }
 
-.btn--inverse {
+:host(.btn--inverse) {
   background: var(--color-white);
   color: var(--color-navy);
 }
-.btn--inverse:hover {
+:host(.btn--inverse:hover) {
   background: var(--color-mist);
   color: var(--color-navy);
 }
 
-.btn--outline-inverse {
+:host(.btn--outline-inverse) {
   background: transparent;
   color: var(--color-white);
   border-color: var(--color-white);
 }
-.btn--outline-inverse:hover {
+:host(.btn--outline-inverse:hover) {
   background: var(--color-white);
   color: var(--color-navy);
 }
 
-.btn--accent {
+:host(.btn--accent) {
   background: var(--color-gold);
   color: var(--color-navy);
 }
-.btn--accent:hover {
+:host(.btn--accent:hover) {
   background: var(--color-white);
   color: var(--color-navy);
 }

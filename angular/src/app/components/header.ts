@@ -3,7 +3,7 @@
  * main nav with disclosure submenus · language menu · Give. Below 64rem: logo · Give · menu toggle.
  * Submenu script: angular/src/client/nav.ts (inlined by the post-build).
  */
-import { Component, computed, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import type { Locale } from '../../../../src/i18n/config';
 import type { RouteRef } from '../../../../src/i18n/routes';
 import { homePath, pathTo, useTranslations } from '../../../../src/i18n/utils';
@@ -15,7 +15,6 @@ import { SvgAsset } from './svg-asset';
 
 @Component({
   selector: 'lfae-header',
-  encapsulation: ViewEncapsulation.None,
   styleUrl: './header.css',
   imports: [Button, Icon, LanguageSwitcher, SvgAsset],
   template: `
@@ -76,9 +75,9 @@ import { SvgAsset } from './svg-asset';
             variant="dropdown"
             cls="header__lang"
           />
-          <lfae-button [href]="give()" variant="accent" size="sm" cls="header__give">{{
+          <a lfae-button [href]="give()" [variant]="'accent'" [size]="'sm'" class="header__give">{{
             t()('nav.give')
-          }}</lfae-button>
+          }}</a>
           <button
             type="button"
             class="header__menu-toggle"

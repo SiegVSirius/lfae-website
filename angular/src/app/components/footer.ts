@@ -2,7 +2,7 @@
  * Footer (same markup as src/components/global/Footer.astro). Columns: brand · Visit (churches) ·
  * Explore · About · Follow · Partners; bottom legal line; one watermark crown.
  */
-import { Component, computed, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { localeMeta, type Locale } from '../../../../src/i18n/config';
 import type { RouteRef } from '../../../../src/i18n/routes';
 import { homePath, localizePath, pathTo, useTranslations } from '../../../../src/i18n/utils';
@@ -17,7 +17,6 @@ import { SvgAsset } from './svg-asset';
 
 @Component({
   selector: 'lfae-footer',
-  encapsulation: ViewEncapsulation.None,
   styleUrl: './footer.css',
   imports: [Button, ExternalLink, LanguageSwitcher, SvgAsset],
   template: `
@@ -32,9 +31,9 @@ import { SvgAsset } from './svg-asset';
               </h2>
               <p class="footer__visit-text">{{ t()('church.citiesList', { cities: cities() }) }}</p>
             </div>
-            <lfae-button [href]="path('churches')" variant="inverse">{{
+            <a lfae-button [href]="path('churches')" [variant]="'inverse'">{{
               t()('page.home.ctaChurches')
-            }}</lfae-button>
+            }}</a>
           </section>
         }
         <div class="footer__brand">
@@ -98,32 +97,32 @@ import { SvgAsset } from './svg-asset';
             <h2 class="footer__heading">{{ t()('footer.follow') }}</h2>
             <ul>
               <li>
-                <lfae-external-link [href]="social.youtube" [locale]="locale()">{{
+                <a lfae-external-link [href]="social.youtube" [locale]="locale()">{{
                   t()('social.youtube')
-                }}</lfae-external-link>
+                }}</a>
               </li>
               <li>
-                <lfae-external-link [href]="social.spotify" [locale]="locale()">{{
+                <a lfae-external-link [href]="social.spotify" [locale]="locale()">{{
                   t()('social.spotify')
-                }}</lfae-external-link>
+                }}</a>
               </li>
               <li>
-                <lfae-external-link [href]="social.instagram" [locale]="locale()">{{
+                <a lfae-external-link [href]="social.instagram" [locale]="locale()">{{
                   t()('social.instagram')
-                }}</lfae-external-link>
+                }}</a>
               </li>
             </ul>
             <h2 class="footer__heading footer__heading--spaced">{{ t()('footer.partners') }}</h2>
             <ul>
               <li>
-                <lfae-external-link [href]="partners.arvore" [locale]="locale()">{{
+                <a lfae-external-link [href]="partners.arvore" [locale]="locale()">{{
                   t()('partner.arvore')
-                }}</lfae-external-link>
+                }}</a>
               </li>
               <li>
-                <lfae-external-link [href]="partners.ivpt" [locale]="locale()">{{
+                <a lfae-external-link [href]="partners.ivpt" [locale]="locale()">{{
                   t()('partner.ivpt')
-                }}</lfae-external-link>
+                }}</a>
               </li>
             </ul>
           </div>

@@ -1,4 +1,4 @@
-/* From src/components/…/MobileMenu.astro (scoped styles; :global() removed). */
+/* From MobileMenu.astro (scoped styles; :global(x) → ::ng-deep x). */
 .menu {
   width: 100%;
   max-width: 100%;
@@ -76,7 +76,7 @@
 .menu__sublist .menu__link {
   padding-inline-start: var(--space-4);
 }
-.menu .menu__give {
+.menu ::ng-deep .menu__give {
   width: 100%;
   margin-block-end: var(--space-6);
 }

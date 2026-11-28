@@ -1,11 +1,11 @@
-/* From src/components/…/Footer.astro (scoped styles; :global() removed). */
+/* From Footer.astro (scoped styles; :global(x) → ::ng-deep x). */
 .footer {
   position: relative;
   overflow: hidden;
   padding-block: var(--space-8) var(--space-6);
   border-top: var(--border-thin) solid var(--color-border-inverse);
 }
-.footer .footer__watermark {
+.footer ::ng-deep .footer__watermark {
   position: absolute;
   right: calc(var(--size-watermark) * -0.3);
   bottom: calc(var(--size-watermark) * -0.15);
@@ -51,7 +51,7 @@
   display: inline-flex;
   border-radius: var(--radius-sm);
 }
-.footer .footer__logo-img {
+.footer ::ng-deep .footer__logo-img {
   height: var(--size-logo-footer);
   width: auto;
 }

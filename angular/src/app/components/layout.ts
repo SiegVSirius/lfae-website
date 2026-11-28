@@ -3,7 +3,7 @@
  * menu, <main id="main">, footer. Static <head> parts are in angular/src/index.html; SEO tags
  * come from the Seo service.
  */
-import { Component, computed, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import type { Locale } from '../../../../src/i18n/config';
 import type { RouteRef } from '../../../../src/i18n/routes';
 import { useTranslations } from '../../../../src/i18n/utils';
@@ -15,7 +15,6 @@ import { MobileMenu } from './mobile-menu';
 
 @Component({
   selector: 'lfae-layout',
-  encapsulation: ViewEncapsulation.None,
   styleUrl: './layout.css',
   imports: [Footer, Header, MobileMenu],
   template: `

@@ -71,13 +71,17 @@ async function bundle(entry: string): Promise<string> {
 
 /** Removes Angular's runtime traces; returns the cleaned HTML. */
 function stripAngular(html: string): string {
-  return html
-    .replace(/<script\b[^>]*\bsrc=[^>]*><\/script>\s*/g, '')
-    .replace(/<link\b[^>]*\brel="modulepreload"[^>]*>\s*/g, '')
-    .replace(/<script\b[^>]*\bid="ng-state"[^>]*>[\s\S]*?<\/script>/g, '')
-    .replace(/<\/?(lfae-[a-z-]+|router-outlet)\b[^>]*>/g, '')
-    .replace(/\s(ng-version|ng-server-context|ngh)="[^"]*"/g, '')
-    .replace(/<!---->/g, '');
+  return (
+    html
+      .replace(/<script\b[^>]*\bsrc=[^>]*><\/script>\s*/g, '')
+      .replace(/<link\b[^>]*\brel="modulepreload"[^>]*>\s*/g, '')
+      .replace(/<script\b[^>]*\bid="ng-state"[^>]*>[\s\S]*?<\/script>/g, '')
+      .replace(/<\/?(lfae-[a-z-]+|router-outlet)\b[^>]*>/g, '')
+      .replace(/\s(ng-version|ng-server-context|ngh)="[^"]*"/g, '')
+      // Attribute selectors of attribute components (`<a lfae-button>`).
+      .replace(/\slfae-[a-z-]+(="")?(?=[\s>/])/g, '')
+      .replace(/<!---->/g, '')
+  );
 }
 
 function check(html: string, file: string): void {

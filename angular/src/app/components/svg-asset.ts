@@ -4,7 +4,7 @@
  * scripts/build-assets.mjs (src/assets/brand/, git-ignored); angular.json loads .svg as text.
  * The host element is removed by the post-build, so the page gets the bare <svg>.
  */
-import { Component, computed, inject, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { DomSanitizer, type SafeHtml } from '@angular/platform-browser';
 import crownWatermark from '../../../../src/assets/brand/crown-watermark.svg';
 import logoReversed from '../../../../src/assets/brand/lfae-horizontal-reversed.svg';
@@ -30,7 +30,6 @@ export function inlineSvg(raw: string, attrs: Record<string, string>): string {
 
 @Component({
   selector: 'lfae-svg-asset',
-  encapsulation: ViewEncapsulation.None,
   template: '',
   host: { '[innerHTML]': 'html()' },
 })

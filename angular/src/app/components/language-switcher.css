@@ -1,4 +1,4 @@
-/* From src/components/…/LanguageSwitcher.astro (scoped styles; :global() removed). */
+/* From LanguageSwitcher.astro (scoped styles; :global(x) → ::ng-deep x). */
 .lang--dropdown {
   position: relative;
 }
@@ -24,7 +24,7 @@
   text-decoration-thickness: var(--border-thick);
   text-underline-offset: var(--underline-offset-nav);
 }
-.lang__toggle[aria-expanded='true'] .nav__chevron {
+.lang__toggle[aria-expanded='true'] ::ng-deep .nav__chevron {
   transform: rotate(180deg);
 }
 .lang__menu {

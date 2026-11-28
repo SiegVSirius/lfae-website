@@ -1,4 +1,4 @@
-/* From src/components/…/Header.astro (scoped styles; :global() removed). */
+/* From Header.astro (scoped styles; :global(x) → ::ng-deep x). */
 .header {
   position: sticky;
   top: 0;
@@ -17,13 +17,13 @@
   margin-inline-end: auto;
   border-radius: var(--radius-sm);
 }
-.header__logo .header__logo-img {
+.header__logo ::ng-deep .header__logo-img {
   height: var(--size-logo-header);
   width: auto;
 }
 
 .header__nav,
-.header__actions .header__lang {
+.header__actions ::ng-deep .header__lang {
   display: none;
 }
 .header__actions {
@@ -85,10 +85,10 @@
   text-decoration-thickness: var(--border-thick);
   text-underline-offset: var(--underline-offset-nav);
 }
-.nav__toggle[aria-expanded='true'] .nav__chevron {
+.nav__toggle[aria-expanded='true'] ::ng-deep .nav__chevron {
   transform: rotate(180deg);
 }
-.nav__chevron {
+::ng-deep .nav__chevron {
   transition: transform var(--dur-fast) var(--ease-out);
 }
 .nav__sub {
@@ -124,13 +124,13 @@
   .header__inner {
     gap: var(--space-2);
   }
-  .header__logo .header__logo-img {
+  .header__logo ::ng-deep .header__logo-img {
     height: var(--size-logo-header-sm);
   }
 }
 /* Very narrow screens: keep the toggle's name for assistive tech, show the icon only. */
 @media (max-width: 23.75rem) {
-  .header__actions .header__give {
+  .header__actions ::ng-deep .header__give {
     padding-inline: var(--space-3);
   }
   .header__menu-label {
@@ -147,7 +147,7 @@
   .header__nav {
     display: block;
   }
-  .header__actions .header__lang {
+  .header__actions ::ng-deep .header__lang {
     display: block;
   }
   .header__menu-toggle {

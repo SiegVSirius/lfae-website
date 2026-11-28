@@ -1,4 +1,4 @@
-/* From src/components/…/Icon.astro (scoped styles; :global() removed). */
+/* From Icon.astro (scoped styles; :global(x) → ::ng-deep x). */
 .icon {
   width: var(--size-icon);
   height: var(--size-icon);

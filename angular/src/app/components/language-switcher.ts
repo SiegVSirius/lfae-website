@@ -4,7 +4,7 @@
  * and says so. `dropdown` (header): disclosure button + list (script: angular/src/client/nav.ts).
  * `full`: inline list of names (mobile menu, footer). `compact`: codes.
  */
-import { Component, computed, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { localeMeta, type Locale } from '../../../../src/i18n/config';
 import type { RouteRef } from '../../../../src/i18n/routes';
 import { switcherLinks, useTranslations } from '../../../../src/i18n/utils';
@@ -12,7 +12,6 @@ import { Icon } from './icon';
 
 @Component({
   selector: 'lfae-language-switcher',
-  encapsulation: ViewEncapsulation.None,
   styleUrl: './language-switcher.css',
   imports: [Icon],
   template: `

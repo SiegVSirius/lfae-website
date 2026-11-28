@@ -1,5 +1,5 @@
 /** Small decorative UI icons (stroke, currentColor). Same markup as src/components/ui/Icon.astro. */
-import { Component, computed, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 
 export type IconName =
   | 'menu'
@@ -37,7 +37,6 @@ const paths: Record<IconName, string> = {
 
 @Component({
   selector: 'lfae-icon',
-  encapsulation: ViewEncapsulation.None,
   styleUrl: './icon.css',
   template: `<svg
     [attr.class]="classes()"

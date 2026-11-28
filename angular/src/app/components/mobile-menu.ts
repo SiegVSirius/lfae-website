@@ -2,7 +2,7 @@
  * Mobile menu (<64rem) as a modal <dialog> (same markup as src/components/global/MobileMenu.astro).
  * Behaviour (showModal, focus trap, Esc, focus return): angular/src/client/mobile-menu.ts.
  */
-import { Component, computed, input, ViewEncapsulation } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import type { Locale } from '../../../../src/i18n/config';
 import type { RouteRef } from '../../../../src/i18n/routes';
 import { pathTo, useTranslations } from '../../../../src/i18n/utils';
@@ -13,7 +13,6 @@ import { LanguageSwitcher } from './language-switcher';
 
 @Component({
   selector: 'lfae-mobile-menu',
-  encapsulation: ViewEncapsulation.None,
   styleUrl: './mobile-menu.css',
   imports: [Button, Icon, LanguageSwitcher],
   template: `
@@ -59,9 +58,9 @@ import { LanguageSwitcher } from './language-switcher';
         </ul>
       </nav>
 
-      <lfae-button [href]="give()" variant="accent" cls="menu__give">{{
+      <a lfae-button [href]="give()" [variant]="'accent'" class="menu__give">{{
         t()('nav.give')
-      }}</lfae-button>
+      }}</a>
       <lfae-language-switcher
         [locale]="locale()"
         [routeRef]="routeRef()"

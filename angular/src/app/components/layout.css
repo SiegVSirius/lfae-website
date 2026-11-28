@@ -1,4 +1,4 @@
-/* From src/components/…/BaseLayout.astro (scoped styles; :global() removed). */
+/* From BaseLayout.astro (scoped styles; :global(x) → ::ng-deep x). */
 .skip-link {
   position: absolute;
   top: var(--space-2);

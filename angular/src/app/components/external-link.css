@@ -1,4 +1,4 @@
-/* From src/components/…/ExternalLink.astro (scoped styles; :global() removed). */
+/* From ExternalLink.astro (scoped styles; :global(x) → ::ng-deep x). */
 .external__icon {
   display: inline-block;
   margin-inline-start: var(--space-1);
