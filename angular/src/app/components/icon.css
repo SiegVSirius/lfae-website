@@ -1,0 +1,6 @@
+/* From src/components/…/Icon.astro (scoped styles; :global() removed). */
+.icon {
+  width: var(--size-icon);
+  height: var(--size-icon);
+  flex: none;
+}

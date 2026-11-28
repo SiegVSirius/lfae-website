@@ -1,0 +1,82 @@
+/* From src/components/…/MobileMenu.astro (scoped styles; :global() removed). */
+.menu {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: var(--space-4) var(--gutter) var(--space-7);
+  border: 0;
+  overflow-y: auto;
+}
+.menu::backdrop {
+  background: var(--color-navy-deep);
+}
+.menu__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--size-header);
+}
+.menu__title {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+.menu__close {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-target);
+  min-width: var(--size-target);
+  padding-inline: var(--space-3);
+  border: var(--border-thick) solid var(--color-white);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+}
+.menu__list,
+.menu__sublist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu__list {
+  margin-block: var(--space-4) var(--space-6);
+}
+.menu__list > li {
+  border-bottom: var(--border-thin) solid var(--color-border-inverse);
+}
+.menu__link {
+  display: flex;
+  align-items: center;
+  min-height: var(--size-target);
+  padding-block: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+}
+.menu__link[aria-current='page'] {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: var(--border-thick);
+}
+.menu__group {
+  padding-block: var(--space-3);
+}
+.menu__group-title {
+  margin: 0;
+  color: var(--color-text-inverse-muted);
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+}
+.menu__sublist .menu__link {
+  padding-inline-start: var(--space-4);
+}
+.menu .menu__give {
+  width: 100%;
+  margin-block-end: var(--space-6);
+}

@@ -20,6 +20,7 @@
             "outputMode": "static",
             "tsConfig": "angular/tsconfig.json",
             "styles": ["src/styles/tokens.css", "src/styles/fonts.css", "src/styles/base.css"],
+            "loader": { ".svg": "text" },
             "optimization": {
               "scripts": true,
               "styles": { "minify": true, "inlineCritical": false },
