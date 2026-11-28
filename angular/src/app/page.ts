@@ -10,7 +10,32 @@ import { ActivatedRoute } from '@angular/router';
 import { localeMeta } from '../../../src/i18n/config';
 import type { UiKey } from '../../../src/i18n/ui/pt';
 import { homePath, useTranslations } from '../../../src/i18n/utils';
-import { pageFor } from './site-paths';
+import type { Translate } from '../../../src/i18n/utils';
+import { getAllEvents, getChurches, getPrograms } from './content';
+import { pageFor, type PageRef } from './site-paths';
+
+/** Spike heading: the page title in its locale. */
+function headingOf(page: PageRef, t: Translate): string {
+  const l = page.locale;
+  switch (page.kind) {
+    case 'notFound':
+      return t('notFound.title');
+    case 'static':
+      return t(titleKeys[page.key] ?? 'site.name');
+    case 'church': {
+      const name = getChurches().find((c) => c.id === page.id)?.data.name;
+      return name?.[l] ?? name?.pt ?? '';
+    }
+    case 'event': {
+      const title = getAllEvents().find((e) => e.id === page.id)?.data.title;
+      return title?.[l] ?? title?.pt ?? '';
+    }
+    case 'program': {
+      const title = getPrograms().find((p) => p.id === page.id)?.data.title;
+      return title?.[l] ?? title?.pt ?? '';
+    }
+  }
+}
 
 const titleKeys: Record<string, UiKey> = {
   home: 'site.name',
@@ -73,10 +98,7 @@ export class Page {
     this.notFound = page.kind === 'notFound';
     this.showCopy = page.kind === 'static' && page.key === 'give';
     this.home = homePath(locale);
-    this.heading =
-      page.kind === 'notFound'
-        ? this.t('notFound.title')
-        : this.t(titleKeys[page.key] ?? 'site.name');
+    this.heading = headingOf(page, this.t);
 
     inject(DOCUMENT).documentElement.lang = localeMeta[locale].htmlLang;
     inject(Title).setTitle(`${this.heading} | ${this.t('site.name')}`);
