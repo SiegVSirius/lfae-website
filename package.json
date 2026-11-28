@@ -11,7 +11,7 @@
     "dev": "node scripts/dev.mjs",
     "build": "node scripts/build.mjs",
     "build:astro": "node scripts/build.mjs --astro",
-    "precheck": "node scripts/build-assets.mjs",
+    "precheck": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && node scripts/run-ts.mjs scripts/build-images.ts",
     "preview": "wrangler dev --port 4321",
     "check": "astro check && ngc -p angular/tsconfig.check.json",
     "lint": "eslint . && prettier --check .",
