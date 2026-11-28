@@ -208,6 +208,26 @@ Angular renders at build time only (no Angular JS in the browser); tests will us
 
 **Not done / next (phases 3–4):** real layout, components and templates with the Astro markup (header, menus, footer, SEO head, JSON-LD, analytics beacon, churches SVG map, filters CSS, every page); remaining client scripts; then point `npm run build`/`dist/` and `public/_headers` (`/_assets/*`) to the Angular output and run the full suite + Lighthouse against it. Open point from phase 1: removing Angular host elements vs. component style encapsulation.
 
+### Phase 3 — layout and global components ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.16–17)
+
+- `src/lib/navigation.ts` and `src/lib/jsonld.ts` no longer import Astro types (structural entry types; same behaviour).
+- Angular components with the Astro markup and CSS: `Layout` (skip link, `<main id="main" tabindex="-1">`), `Header`, `MobileMenu`, `LanguageSwitcher` (dropdown / full / compact, untranslated fallback), `Footer`, `Button` and `ExternalLink` (attribute components), `Icon`, `SvgAsset` (logo and watermark inlined from `src/assets/brand/`, `.svg` loaded as text). CSS copied by `scripts/extract-astro-css.mjs`.
+- `Seo` service + `page-meta.ts`: every page gets the same `<title>`, description, robots, canonical, hreflang + `x-default`, Open Graph, Twitter card and JSON-LD (Organization, Church, Event) as the Astro templates. Static head parts (favicons, manifest, 2 font preloads, theme colour, sitemap link) in `angular/src/index.html`.
+- Client scripts `angular/src/client/nav.ts` (submenus + language menu) and `mobile-menu.ts` copied unchanged from the Astro components, inlined with CSP hashes. Cloudflare Web Analytics beacon added by the post-build only when `PUBLIC_CF_BEACON_TOKEN` is set (checked with a fake token: tag present, build check passes; without it: no tag).
+- `ng:compare` now compares the DOM of `<head>`, skip link, header, mobile menu and footer (proved to catch a deliberate change).
+- Page content is still the placeholder (heading; copy button on Give) — phase 4.
+
+**Verified (2026-11-28)**
+
+- `npm run ng:build` ✅ 48 pages, 0 `.js`; `npm run ng:compare` ✅ **no differences** (paths, `lang`, `<head>`, header, mobile menu, footer, sitemaps, `.ics`, public files).
+- Playwright `menu.spec`, `i18n.spec`, `a11y.spec` (desktop + mobile) against the Angular output (`npx wrangler dev --assets ./dist-angular/site --port 4322`, `PLAYWRIGHT_BASE_URL`): **250 passed, 6 skipped, 1 failed** — axe zero violations on all 48 pages, structure, skip link, 44×44 targets, header width, mobile dialog, submenu, language menu, switcher round trip, hreflang/canonical, localized 404. The one failure is expected until phase 4: «events page shows the empty state» needs the Events page content (`[data-empty-state]`). No test was changed.
+- Pixel comparison (scratch script, Chromium, reduced motion): header at 1440 and 390 px, open mobile menu, open language menu — **identical**; footer — 0 pixels above tolerance (gradient dithering only).
+- Current site: `npm run lint` ✅, `npm run check` ✅ 0 errors, `npm run build` ✅, `npm test` ✅ **291 passed, 6 skipped**.
+
+**Next (phase 4):** templates and content components (PageHeader, SectionHeader, EmptyState, Card, CardGrid, ChurchCard, EventCard, ProgramCard, EventArt, ContentImage, StreetMap, ChurchesMap, MapPlaceholder, Breadcrumbs, Badge, Prose, Faq, FilterGroup + its CSS, CopyButton, Video, ContactForm) and their scripts; extend `ng:compare` to `<main>`; run the whole suite against the Angular output.
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.
