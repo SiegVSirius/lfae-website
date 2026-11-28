@@ -257,6 +257,30 @@ export const pageSchema = z.object({
   faq,
 });
 
+/**
+ * Helpers for builds outside Astro (Angular content build): an image is a path relative to the
+ * YAML file, a church reference is the church's entry ID. The build script resolves both.
+ */
+export const fileHelpers = { image: () => z.string(), churchRef: () => z.string() };
+type FileHelpers = SchemaHelpers<z.ZodString, z.ZodString>;
+
+export type EventData = z.output<ReturnType<typeof eventSchema<z.ZodString, z.ZodString>>>;
+export type ChurchData = z.output<ReturnType<typeof churchSchema<z.ZodString, z.ZodString>>>;
+export type ProgramData = z.output<ReturnType<typeof programSchema<z.ZodString, z.ZodString>>>;
+export type ResourceData = z.output<typeof resourceSchema>;
+export type GivingData = z.output<typeof givingSchema>;
+export type PageData = z.output<typeof pageSchema>;
+
+/** Schemas for the file-based (non-Astro) content build. */
+export const fileSchemas = {
+  events: eventSchema(fileHelpers satisfies FileHelpers),
+  churches: churchSchema(fileHelpers),
+  programs: programSchema(fileHelpers),
+  resources: resourceSchema,
+  giving: givingSchema,
+  pages: pageSchema,
+};
+
 /** Collection names = folders in src/content/. */
 export const collectionNames = [
   'events',

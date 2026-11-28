@@ -12,3 +12,4 @@ playwright-report/
 DECISIONS.md
 .angular/
 dist-angular/
+angular/src/generated/

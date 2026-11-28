@@ -41,3 +41,4 @@ docs/audit/assets/**
 # Angular migration (DECISIONS §21): build cache and spike output
 .angular/
 dist-angular/
+angular/src/generated/
