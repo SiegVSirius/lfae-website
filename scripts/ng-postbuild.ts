@@ -25,7 +25,8 @@ import { buildIcs } from '../src/lib/ics';
 
 const root = process.cwd();
 const source = join(root, 'dist-angular', 'browser');
-const out = join(root, 'dist');
+/** Output folder: dist/ (npm run dev uses dist-dev/ so a dev build never ends up in dist/). */
+const out = join(root, process.env['OUT_DIR'] ?? 'dist');
 const site = process.env['SITE_URL'] ?? 'https://lifeforall-europe.org';
 
 /** Client scripts: a page gets the script when its HTML contains the marker. */

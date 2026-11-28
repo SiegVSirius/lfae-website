@@ -43,3 +43,4 @@ docs/audit/assets/**
 dist-angular/
 angular/src/generated/
 dist-astro/
+dist-dev/

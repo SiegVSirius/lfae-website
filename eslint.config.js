@@ -19,6 +19,7 @@ export default [
       '.angular/',
       'dist-angular/',
       'dist-astro/',
+      'dist-dev/',
     ],
   },
   js.configs.recommended,
