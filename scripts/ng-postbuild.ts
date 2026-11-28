@@ -33,7 +33,10 @@ const site = process.env['SITE_URL'] ?? 'https://lifeforall-europe.org';
 const clientScripts = [
   { marker: 'data-nav-group', entry: 'angular/src/client/nav.ts' },
   { marker: 'data-menu-open', entry: 'angular/src/client/mobile-menu.ts' },
+  { marker: 'data-filter-group', entry: 'angular/src/client/filter.ts' },
   { marker: 'data-copy', entry: 'angular/src/client/copy.ts' },
+  { marker: 'data-video', entry: 'angular/src/client/video.ts' },
+  { marker: 'data-contact-form', entry: 'angular/src/client/contact-form.ts' },
 ];
 
 /**
@@ -78,6 +81,8 @@ function stripAngular(html: string): string {
       .replace(/<script\b[^>]*\bid="ng-state"[^>]*>[\s\S]*?<\/script>/g, '')
       .replace(/<\/?(lfae-[a-z-]+|router-outlet)\b[^>]*>/g, '')
       .replace(/\s(ng-version|ng-server-context|ngh)="[^"]*"/g, '')
+      // Content projection hints (only used at render time).
+      .replace(/\sngprojectas="[^"]*"/gi, '')
       // Attribute selectors of attribute components (`<a lfae-button>`).
       .replace(/\slfae-[a-z-]+(="")?(?=[\s>/])/g, '')
       .replace(/<!---->/g, '')
