@@ -1,0 +1,143 @@
+/* From HomeTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+/* Hero: navy, one watermark crown bleeding off the right edge (brand guide p.7). */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-8) var(--space-9);
+}
+.hero ::ng-deep .hero__crown {
+  position: absolute;
+  right: calc(var(--size-watermark) * -0.35);
+  top: var(--space-7);
+  width: var(--size-watermark);
+  height: auto;
+  pointer-events: none;
+}
+.hero__inner {
+  position: relative;
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+.hero__title {
+  max-width: var(--size-hero-text);
+  margin: 0;
+  font-size: var(--text-display);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+  hyphens: auto;
+}
+.hero__intro {
+  max-width: var(--size-hero-text);
+  margin: 0;
+  font-size: var(--text-xl);
+  color: var(--color-text-inverse-muted);
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+/* Bands alternate white / mist. */
+.band {
+  padding-block: var(--space-8);
+}
+.band--tint {
+  background: var(--color-bg-alt);
+}
+
+.church-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-church-card-min)), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mission__inner {
+  display: grid;
+  gap: var(--space-6);
+}
+.pillars {
+  display: grid;
+  gap: var(--space-5);
+}
+@media (min-width: 48rem) {
+  .pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.pillar {
+  padding: var(--space-6);
+  border-top: var(--border-thick) solid var(--color-accent-text);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+}
+.pillar__title {
+  margin: 0 0 var(--space-4);
+}
+.mission ::ng-deep .mission__prose h2 {
+  margin-top: var(--space-6);
+}
+.mission ::ng-deep .mission__prose h2:first-child {
+  margin-top: 0;
+}
+
+.programs {
+  display: grid;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 48rem) {
+  .programs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.resources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-6);
+  padding: var(--space-6);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.resources__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-xl);
+}
+.resources__text {
+  margin: 0;
+  max-width: var(--measure);
+  color: var(--color-text-muted);
+}
+
+.give-band {
+  padding-block: var(--space-8);
+}
+.give-band__inner {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+.give-band__accent {
+  margin: 0;
+  font-family: var(--font-accent);
+  font-size: var(--text-accent);
+  line-height: var(--leading-tight);
+  color: var(--color-accent);
+}
+.give-band__title {
+  margin: 0;
+}
+.give-band__text {
+  max-width: var(--measure);
+  color: var(--color-text-inverse-muted);
+}

@@ -37,16 +37,23 @@ const slug = (p) =>
       : p.replace(/^\/|\/$|\.html$/g, '').replace(/\//g, '-');
 
 mkdirSync(outDir, { recursive: true });
-const server = spawn(`npx astro preview --port ${PORT}`, { shell: true, stdio: 'ignore' });
+// Same server as the tests: the production Worker and asset rules over dist/.
+const server = spawn(
+  process.execPath,
+  ['node_modules/wrangler/bin/wrangler.js', 'dev', '--port', String(PORT), '--ip', 'localhost'],
+  { stdio: 'ignore' },
+);
 const base = `http://localhost:${PORT}`;
-for (let i = 0; i < 40; i++) {
+let up = false;
+for (let i = 0; i < 120 && !up; i++) {
   try {
-    if ((await fetch(base + '/')).ok) break;
+    up = (await fetch(base + '/')).ok;
   } catch {
-    /* server not up yet */
+    /* server not up yet (wrangler dev takes a while on first start) */
   }
-  await new Promise((r) => setTimeout(r, 500));
+  if (!up) await new Promise((r) => setTimeout(r, 500));
 }
+if (!up) console.error(`screenshots: server on ${base} did not start within 60 s`);
 
 const browser = await chromium.launch();
 try {
@@ -81,7 +88,9 @@ try {
   }
 } finally {
   await browser.close();
-  server.kill();
-  spawn(`npx astro preview stop`, { shell: true, stdio: 'ignore' });
+  // wrangler starts workerd as a child process: stop the whole tree (Windows needs taskkill).
+  if (process.platform === 'win32' && server.pid)
+    spawn('taskkill', ['/pid', String(server.pid), '/T', '/F'], { stdio: 'ignore' });
+  else server.kill();
 }
 console.warn(`screenshots: ${paths.length} page(s) × ${WIDTHS.length} widths → ${outDir}`);

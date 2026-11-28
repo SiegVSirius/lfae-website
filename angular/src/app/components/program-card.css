@@ -1,0 +1,65 @@
+/* From ProgramCard.astro (scoped styles; :global(x) → ::ng-deep x). */
+.program {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--dur-fast) var(--ease-out);
+}
+.program:hover {
+  box-shadow: var(--shadow-md);
+}
+.program ::ng-deep .program__img,
+.program__art {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--aspect-photo);
+  object-fit: cover;
+}
+.program__art {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-navy);
+}
+.program__art ::ng-deep .program__crown {
+  position: absolute;
+  right: var(--watermark-bleed-x);
+  bottom: var(--watermark-bleed-y);
+  width: var(--watermark-panel-size);
+  height: auto;
+}
+.program__body {
+  padding: var(--space-5);
+}
+.program__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-xl);
+}
+.program__link {
+  color: var(--color-navy);
+  text-decoration: none;
+}
+.program__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+}
+.program__link:hover {
+  text-decoration: underline;
+}
+.program__link:focus-visible {
+  outline: none;
+}
+.program__link:focus-visible::after {
+  outline: var(--focus-width) solid var(--focus-color);
+  outline-offset: var(--focus-offset);
+}
+.program__summary {
+  margin: 0;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,39 @@
+/* From Prose.astro (scoped styles; :global(x) → ::ng-deep x). */
+.prose ::ng-deep h2 {
+  margin-top: var(--space-7);
+}
+.prose ::ng-deep h2:first-child,
+.prose ::ng-deep h3:first-child {
+  margin-top: 0;
+}
+.prose ::ng-deep ul,
+.prose ::ng-deep ol {
+  padding-inline-start: var(--space-5);
+}
+.prose ::ng-deep li {
+  margin-bottom: var(--space-2);
+}
+/* Scripture / quote callout: larger text, gold-deep rule, reference on its own line. */
+.prose ::ng-deep blockquote {
+  margin: var(--space-6) 0;
+  padding: var(--space-5) var(--space-6);
+  border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background: var(--color-bg-alt);
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+}
+.prose ::ng-deep blockquote p:last-child {
+  margin-bottom: 0;
+}
+.prose ::ng-deep blockquote p:last-child:not(:first-child) {
+  margin-top: var(--space-3);
+  font-size: var(--text-base);
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+}
+.prose ::ng-deep h2,
+.prose ::ng-deep h3 {
+  hyphens: auto;
+}

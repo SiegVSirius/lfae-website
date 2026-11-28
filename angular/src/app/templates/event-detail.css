@@ -1,0 +1,72 @@
+/* From EventDetailTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.intro {
+  padding-block: var(--space-6) var(--space-7);
+  background: var(--color-bg-alt);
+}
+.intro__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.intro__title {
+  margin: 0;
+  max-width: var(--measure);
+  hyphens: auto;
+}
+.intro__summary {
+  max-width: var(--measure);
+  margin: var(--space-4) 0 0;
+  font-size: var(--text-lg);
+}
+.main {
+  padding-block: var(--space-7);
+}
+.main__grid {
+  display: grid;
+  gap: var(--space-6);
+  margin-bottom: var(--space-7);
+}
+@media (min-width: 48rem) {
+  .main__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+.facts__list {
+  display: grid;
+  gap: var(--space-5);
+  margin: 0 0 var(--space-6);
+}
+.facts__list dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+}
+.facts__list dd {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-lg);
+}
+.facts__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+}
+.ics {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  min-height: var(--size-target);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+}
+.ics__hint {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}

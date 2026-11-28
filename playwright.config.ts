@@ -6,7 +6,8 @@ const remote = process.env['PLAYWRIGHT_BASE_URL'];
 
 /**
  * E2E + accessibility smoke tests against the production build (`dist/`), served by
- * `astro preview`. Run `npm run build` first (CI does both). The route list always comes from
+ * `wrangler dev` (the production Worker + asset rules: trailing slash, nested 404, 410s;
+ * DECISIONS §21.8). Run `npm run build` first (CI does both). The route list always comes from
  * the local `dist/` sitemaps, so build the same commit you test remotely.
  */
 export default defineConfig({
@@ -26,10 +27,10 @@ export default defineConfig({
     ? {}
     : {
         webServer: {
-          command: `npx astro preview --port ${PORT}`,
+          command: `npx wrangler dev --port ${PORT} --ip localhost`,
           url: `http://localhost:${PORT}/`,
           reuseExistingServer: !process.env['CI'],
-          timeout: 60_000,
+          timeout: 120_000,
         },
       }),
   projects: [

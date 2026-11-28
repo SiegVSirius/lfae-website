@@ -1,5 +1,4 @@
 dist/
-.astro/
 .wrangler/
 node_modules/
 docs/
@@ -10,3 +9,7 @@ test-results/
 playwright-report/
 .lighthouseci/
 DECISIONS.md
+.angular/
+dist-angular/
+angular/src/generated/
+dist-dev/

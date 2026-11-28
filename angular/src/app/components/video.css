@@ -1,0 +1,59 @@
+/* From Video.astro (scoped styles; :global(x) → ::ng-deep x). */
+.video {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: var(--aspect-video);
+  overflow: hidden;
+  margin-bottom: var(--space-6);
+  border-radius: var(--radius-md);
+}
+.video ::ng-deep .video__crown {
+  position: absolute;
+  right: var(--watermark-bleed-x);
+  bottom: var(--watermark-bleed-y);
+  width: var(--watermark-panel-size);
+  height: auto;
+}
+.video__label {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  text-align: center;
+}
+.video__play {
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+}
+.video__play:hover .video__title,
+.video__play:focus-visible .video__title {
+  text-decoration: underline;
+}
+.video__icon {
+  display: grid;
+  place-items: center;
+  width: calc(var(--size-target) * 1.5);
+  height: calc(var(--size-target) * 1.5);
+  border-radius: var(--radius-pill);
+  background: var(--color-gold);
+  color: var(--color-navy);
+}
+.video__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+}
+.video__note {
+  font-size: var(--text-sm);
+  color: var(--color-text-inverse-muted);
+}
+.video ::ng-deep .video__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

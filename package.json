@@ -3,19 +3,16 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Life for All Europe website (Astro, static, PT/ES).",
+  "description": "Life for All Europe website (Angular, prerendered static, PT/ES).",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "predev": "node scripts/build-assets.mjs",
-    "dev": "astro dev",
-    "prebuild": "node scripts/build-assets.mjs",
-    "build": "astro build",
-    "postbuild": "node scripts/postbuild.mjs",
-    "precheck": "node scripts/build-assets.mjs",
-    "preview": "astro preview --port 4321",
-    "check": "astro check",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "precheck": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && node scripts/run-ts.mjs scripts/build-images.ts",
+    "preview": "wrangler dev --port 4321 --ip localhost",
+    "check": "tsc --noEmit -p tsconfig.json && ngc -p angular/tsconfig.check.json",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
     "assets": "node scripts/build-assets.mjs",
@@ -24,12 +21,19 @@
     "screenshots": "node scripts/screenshots.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13",
-    "marked": "^18.3.0"
+    "marked": "^18.3.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/platform-server": "^22.3.0",
+    "@angular/ssr": "^22.3.0",
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@fontsource-variable/outfit": "^5.3.0",
@@ -40,17 +44,20 @@
     "@types/d3-geo": "^3.1.1",
     "@types/geojson": "^7946.0.16",
     "@types/topojson-client": "^3.1.5",
+    "angular-eslint": "^22.8.0",
     "d3-geo": "^3.1.2",
+    "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
-    "eslint-plugin-astro": "^3.2.2",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
-    "prettier-plugin-astro": "^1.1.2",
+    "rxjs": "^7.8.2",
     "sharp": "^0.35.5",
     "topojson-client": "^3.1.0",
+    "tslib": "^2.9.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "world-atlas": "^2.0.2",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.169.0",
+    "yaml": "^2.9.1"
   }
 }

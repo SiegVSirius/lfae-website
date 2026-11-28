@@ -15,34 +15,48 @@ Rebuild of lifeforall-europe.org. **Spec:** `docs/audit/REBUILD-BRIEF.md` (+ `do
 
 ## Stack
 
-- **Astro** (latest stable), **TypeScript strict** (`astro/tsconfigs/strictest`), static output.
-- **No UI framework** (React/Vue/Svelte/etc.). Use `.astro` components and a small, typed vanilla `<script>` only where interaction is truly needed (mobile menu, language switcher). If a framework ever seems necessary, record the reason in `DECISIONS.md` first.
-- Content: **Astro content collections** with Zod schemas, shaped so a **Sanity** loader can replace the file loader later (see "Content").
-- Hosting: **Cloudflare Workers with static assets** (static `dist/`; DECISIONS §15.12). A small Worker script (`worker/`) runs only for `/api/*` and the 410 URLs listed in `run_worker_first` (DECISIONS §19). Config in `wrangler.toml` / `public/_headers` / `public/_redirects`. Deploys on push to `main` (Workers Builds: `npm run build` then `npx wrangler deploy`). Check Cloudflare behaviour locally with `npx wrangler dev` after a build.
-- Tooling: Prettier, ESLint (`eslint-plugin-astro`, `typescript-eslint`; `jsx-a11y` not compatible with ESLint 10 — see DECISIONS §15.6), Playwright + `@axe-core/playwright`, Lighthouse CI (`@lhci/cli`, run through `scripts/lhci.mjs`).
+- **Angular** (latest stable, 22.x), used **only at build time** (DECISIONS §21): `outputMode: "static"` prerenders every page, then `scripts/ng-postbuild.ts` removes all Angular JavaScript. **No Angular runtime, hydration or router in the browser.** The site was built with Astro until the migration (MIGRATION.md; last Astro version: commit `20401a7`) — comments saying "as Astro" explain why some markup looks the way it does.
+- **Browser JavaScript = small, typed vanilla scripts** in `angular/src/client/*.ts`, only where interaction is truly needed (menus, filter count, copy, video facade, contact form). The post-build bundles each with esbuild and inlines it as `<script type="module">` **only on pages that contain its marker attribute**, with its hash in the page's CSP `<meta>` (`src/lib/csp.ts`). No other UI framework; if one ever seems necessary, record the reason in `DECISIONS.md` first.
+- **TypeScript strict** everywhere: `angular/tsconfig.json` (+ `strictTemplates`) for the app, root `tsconfig.json` (the old `strictest` options) for `src/`, `scripts/`, `tests/`, `worker/`.
+- Content: YAML in `src/content/` validated by the Zod schemas in `src/lib/contentSchema.ts` (`scripts/build-content.ts` → `angular/src/generated/content.json`, build time only), shaped so a **Sanity** source can replace the files later (see "Content").
+- Hosting: **Cloudflare Workers with static assets** (static `dist/`; DECISIONS §15.12). A small Worker script (`worker/`) runs only for `/api/*` and the 410 URLs listed in `run_worker_first` (DECISIONS §19). Config in `wrangler.toml` / `public/_headers` / `public/_redirects`. Deploys on push to `main` (Workers Builds: `npm run build` then `npx wrangler deploy`). Check Cloudflare behaviour locally with `npm run preview` (`wrangler dev`) after a build.
+- Tooling: Prettier, ESLint (`typescript-eslint`, **`angular-eslint` with template accessibility rules**; `jsx-a11y` not compatible with ESLint 10 — DECISIONS §15.6, §21.21), Playwright + `@axe-core/playwright` (tests run against `dist/` served by `wrangler dev`), Lighthouse CI (`@lhci/cli`, run through `scripts/lhci.mjs`).
 - Local tooling on the owner's Windows machine: portable Node and MinGit in `%LOCALAPPDATA%\Programs` (on the user PATH). Chromium can only be started through Playwright there (chrome-launcher fails with `spawn UNKNOWN`), which is why `scripts/lhci.mjs` exists.
 - **Free tiers only.** No paid service, font, plugin or plan. Any new dependency or service must have a free tier that covers the site; note it in `DECISIONS.md`.
 
 ## Folder structure
 
 ```
-src/
-  components/
-    global/        Header, MobileMenu, LanguageSwitcher, Footer, SkipLink, SeoHead
-    ui/            Button, Card variants, Badge, Container, Section… (presentational)
-    sections/      Page-level blocks (Hero, CtaBand, EmptyState…)
-  layouts/         BaseLayout.astro (html/head/body, header/footer, <main id="main">)
+angular.json       Angular workspace (outputMode static, global styles from src/styles, .svg as text)
+angular/
+  tsconfig.json, tsconfig.check.json   App types (strict templates); check = + client scripts
+  src/
+    index.html     Static <head> parts (favicons, manifest, 2 font preloads, theme colour)
+    main.ts, main.server.ts   Browser entry (its output is removed) / prerender entry
+    types.d.ts     *.svg as text
+    app/
+      app.routes.ts, app.routes.server.ts   '' + '**' routes, all prerendered
+      site-paths.ts  Every page to prerender (route map + content; same order as before)
+      content.ts     Content access (generated JSON; locale, order, upcoming events)
+      page.ts        Layout + the template of the page; page-meta.ts + seo.ts = <head> SEO/JSON-LD
+      components/    layout, header, mobile-menu, language-switcher, footer, button (a[lfae-button]),
+                     external-link (a[lfae-external-link]), icon, svg-asset, picture, basics
+                     (PageHeader, SectionHeader, EmptyState, Badge, Breadcrumbs, CardGrid), card,
+                     cards (Church/Event/ProgramCard), text (Prose, Faq), media (ContentImage,
+                     MapPlaceholder, StreetMap, EventArt), churches-map, interactive (FilterGroup,
+                     CopyButton, Video, ContactForm); one .css per component
+      templates/     simple (NotFound, ContentPage, Programs, ProgramDetail), places (Churches,
+                     ChurchDetail, Events, EventDetail), others (Resources, Give, Contact, Home)
+    client/        Vanilla browser scripts: nav, mobile-menu, filter, copy, video, contact-form
+    generated/     content.json, images.json (GENERATED at build, git-ignored)
+src/               Framework-free source shared by the build, the tests and the Worker
   i18n/
     config.ts      Locales (pt default, es), locale metadata (label, lang, hreflang, dir)
     routes.ts      Route map: routeKey → localized path per locale (single source of truth)
     ui/pt.ts, ui/es.ts   UI strings (typed: es must satisfy the pt key set)
-    utils.ts       t(), localizePath(), alternates(), getLocaleFromUrl()
+    utils.ts       t(), localizePath(), alternates(), switcherLinks()
   content/
-    events/ churches/ programs/ resources/ pages/   (one file per entry, per locale fields inside)
-  content.config.ts   Collection schemas
-  pages/           [...path].astro (every page, from the route map) + 404.astro, es/404.astro
-  templates/       One template per page type (Home, ContentPage, Churches, ChurchDetail, Events,
-                   EventDetail, Programs, ProgramDetail, Resources, Give, Contact, NotFound)
+    events/ churches/ programs/ resources/ giving/ pages/   (one YAML per entry, per-locale fields)
   assets/brand/    GENERATED from brand/ by scripts/build-assets.mjs (git-ignored)
   assets/maps/     Church street maps (committed; made by scripts/fetch-maps.mjs)
   assets/images/events/  Default event pictures per city + credits.json (scripts/fetch-event-art.mjs)
@@ -50,16 +64,18 @@ src/
     tokens.css     ALL design tokens (custom properties)
     fonts.css      @font-face (self-hosted WOFF2)
     base.css       reset, base typography, focus, reduced motion
-  lib/             Pure helpers (dates, event status, JSON-LD builders)
+  lib/             Pure helpers: contentSchema (Zod), markdown, events, ics, jsonld, navigation,
+                   churches, contact, csp, imagePresets, eventArtCity, video, site
 public/
   fonts/           *.woff2 (subset Latin + Latin-Ext)
   favicon.svg, favicon-*.png, apple-touch-icon.png, site.webmanifest
   _headers, _redirects
 worker/            Worker script: /api/contact (Turnstile + Resend) and 410 Gone (DECISIONS §19)
-scripts/           build-assets.mjs (brand → site assets, runs before dev/build/check),
-                   fetch-maps.mjs (OSM street maps, run by hand),
-                   fetch-event-art.mjs (Commons event pictures, run by hand),
-                   postbuild.mjs (es/404.html), lhci.mjs (Lighthouse via Playwright Chromium)
+scripts/           build.mjs (the build), dev.mjs, build-assets.mjs (brand → site assets),
+                   build-content.ts (YAML → validated JSON), build-images.ts (AVIF/WebP/fallback),
+                   ng-postbuild.ts (strip Angular, inline scripts + CSP, 404s, sitemaps, .ics → dist/),
+                   run-ts.mjs (runs the .ts scripts), fetch-maps.mjs / fetch-event-art.mjs (by hand),
+                   lhci.mjs (Lighthouse via Playwright Chromium), screenshots.mjs
 tests/
   e2e/             Playwright specs (axe + structure on every sitemap URL, i18n/switcher, menus)
   unit/            Pure-function tests (route map, strings, event dates) — run by Playwright
@@ -69,11 +85,12 @@ docs/audit/        Site audit (read-only reference)
 
 ## Naming
 
-- Components: `PascalCase.astro`. Helpers/modules: `camelCase.ts`. CSS files: `kebab-case.css`.
+- Angular files: `kebab-case.ts` / `kebab-case.css`; component classes `PascalCase`; selectors `lfae-*` (element) or `a[lfae-*]` (attribute). Helpers/modules in `src/`: `camelCase.ts`. CSS files: `kebab-case.css`.
 - Content entry files: `kebab-case` stable IDs (e.g. `church-madrid.md`), **not** localized (the ID is shared across locales; slugs are localized fields).
 - Route keys: `camelCase` (`about`, `beliefs`, `churchDetail`, `programCeape`).
 - CSS custom properties: `--color-*`, `--font-*`, `--text-*`, `--leading-*`, `--weight-*`, `--space-*`, `--radius-*`, `--shadow-*`, `--dur-*`, `--ease-*`, `--z-*`, `--bp-*` (breakpoints are documented; media queries use the same values).
-- CSS classes: component-scoped Astro styles; no global utility framework.
+- CSS classes: BEM-style classes in **component-scoped CSS** (Angular's default `Emulated` encapsulation, which scopes like Astro did — DECISIONS §21.16); no global utility framework. Use `::ng-deep` only to style elements of child components or Markdown HTML (as Astro's `:global()`); `:host(…)` only in attribute components (`<a lfae-button>`), because other host elements (`lfae-*`) are removed from the HTML by the post-build.
+- **Markup is whitespace-exact:** don't add spaces between inline elements that the design doesn't have (e.g. `privacidade.*`, `YouTube↗`); prettier may move `@if` blocks onto new lines and add a space — use `<!-- prettier-ignore -->` there (see `card.ts`).
 
 ## i18n rules
 
@@ -112,24 +129,25 @@ docs/audit/        Site audit (read-only reference)
 - Localized fields are objects keyed by locale (`title: { pt, es }`); `pt` is required, other locales optional (a missing locale = "not translated yet").
 - Keep **required fields minimal**; every field gets a `.describe()` written for non-technical volunteers.
 - Sample entries are marked `sample: true`; they appear only in `npm run dev` (or with `SHOW_SAMPLES=true`) and never in production builds (enforced by `tests/e2e/content.spec.ts`).
-- Long text fields are **Markdown** (rendered by `src/lib/markdown.ts`; raw HTML ignored). Payment methods live in `src/content/giving/`. Content images live in `src/assets/images/` and go through `astro:assets` with a localized `imageAlt`; no photos of identifiable people until DECISIONS open question 4 is answered.
+- Long text fields are **Markdown** (rendered by `src/lib/markdown.ts`; raw HTML ignored). Payment methods live in `src/content/giving/`. Content images live in `src/assets/images/` and go through the image build (`scripts/build-images.ts` → `<lfae-picture>`) with a localized `imageAlt`; no photos of identifiable people until DECISIONS open question 4 is answered.
 - Every text written without a source is listed as NEW in `REVIEW.md`; never invent facts, dates, names or numbers. PT is pt-PT, ES is es-ES; scripture: ARC (PT) and RVR1960 (ES) — DECISIONS §16.
 - Events: `status` (`open` / `coming-soon` / `closed`), generic `registrationUrl`, `startDate`/`endDate`; events after their end date are **excluded automatically at build time** (rebuild daily to keep it current).
 
 ## Performance
 
-- Ship zero JS by default; a page's JS must be justified. Images through `astro:assets` (AVIF/WebP, explicit dimensions, lazy below the fold).
+- Ship zero JS by default; a page's JS must be justified (only the inlined vanilla scripts; the post-build fails if any other script or inline event handler reaches `dist/`). Images through the image build (AVIF/WebP, explicit dimensions, lazy below the fold).
 - Lighthouse CI budget: **performance ≥ 90, accessibility = 100** (placeholders; tighten later).
 
 ## Commands (Windows PowerShell)
 
 ```
-npm run dev        # local dev server
-npm run build      # production build to dist/
-npm run preview    # serve dist/
-npm run check      # astro check (types)
-npm run lint       # eslint + prettier --check
+npm run dev        # build with samples into dist-dev/ + wrangler dev on :4321 (no live reload)
+npm run build      # production build to dist/ (content → images → ng build → post-build)
+npm run preview    # serve dist/ with wrangler dev on :4321
+npm run check      # tsc (src, scripts, tests, worker) + ngc (Angular, strict templates)
+npm run lint       # eslint (incl. angular-eslint template a11y) + prettier --check
 npm run format     # prettier --write
-npm test           # playwright (routes + axe) against preview build
+npm test           # playwright (routes + axe) against dist/ served by wrangler dev
 npm run lhci       # lighthouse CI against dist/
+npm run screenshots -- <outDir> --all   # full-page screenshots of every page (after a build)
 ```

@@ -3,10 +3,15 @@
  * (an audit finding). Launch scope (DECISIONS §2, §7, §8): Programs = CEAPE + Immersion only,
  * no Photos.
  */
-import type { CollectionEntry } from 'astro:content';
-import type { Locale } from '@/i18n/config';
+import type { Locale, Localized } from '@/i18n/config';
 import type { RouteRef } from '@/i18n/routes';
 import { localizePath, pathTo, useTranslations } from '@/i18n/utils';
+
+/** What the menus need from a program entry (Astro and Angular content entries both fit). */
+export interface ProgramNavEntry {
+  id: string;
+  data: { slug: Localized<string>; title: Localized<string> };
+}
 
 export interface NavLink {
   label: string;
@@ -29,7 +34,7 @@ export function refId(ref: RouteRef): string {
   return 'id' in ref ? `${ref.key}:${ref.id}` : ref.key;
 }
 
-export function programLinks(programs: CollectionEntry<'programs'>[], locale: Locale): NavLink[] {
+export function programLinks(programs: ProgramNavEntry[], locale: Locale): NavLink[] {
   return programs.flatMap((p) => {
     const href = localizePath({ key: 'programDetail', slugs: p.data.slug, id: p.id }, locale);
     const label = p.data.title[locale];
@@ -37,7 +42,7 @@ export function programLinks(programs: CollectionEntry<'programs'>[], locale: Lo
   });
 }
 
-export function mainNav(locale: Locale, programs: CollectionEntry<'programs'>[]): NavItem[] {
+export function mainNav(locale: Locale, programs: ProgramNavEntry[]): NavItem[] {
   const t = useTranslations(locale);
   return [
     { label: t('nav.churches'), href: pathTo('churches', locale), match: 'churches' },

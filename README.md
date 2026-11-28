@@ -1,6 +1,6 @@
 # Life for All Europe: website
 
-New site for [lifeforall-europe.org](https://lifeforall-europe.org): Astro (static), Portuguese at `/`, Spanish at `/es/`, hosted on Cloudflare Pages (free plan).
+New site for [lifeforall-europe.org](https://lifeforall-europe.org): Angular, rendered to static pages at build time (no Angular JavaScript in the browser), Portuguese at `/`, Spanish at `/es/`, hosted on Cloudflare Workers with static assets (free plan). The migration from Astro is described in [`MIGRATION.md`](MIGRATION.md) (the last Astro version is commit `20401a7`).
 
 - **Spec:** [`docs/audit/REBUILD-BRIEF.md`](docs/audit/REBUILD-BRIEF.md). **Decisions (override the brief):** [`DECISIONS.md`](DECISIONS.md)
 - **Conventions for contributors and Claude Code:** [`CLAUDE.md`](CLAUDE.md). **Status:** [`PROGRESS.md`](PROGRESS.md)
@@ -25,25 +25,27 @@ npx playwright install chromium
 npm run dev
 ```
 
-Open http://localhost:4321. `npm run dev` first regenerates logos, favicons, the social image and fonts from `brand/` (`scripts/build-assets.mjs`); those generated files are not committed.
+Open http://localhost:4321. `npm run dev` builds the whole site **with the sample entries** into `dist-dev/` and serves it with `wrangler dev` (the production Worker and asset rules). There is no live reload: after changing content or code, stop it (Ctrl+C) and run it again. Every build first regenerates logos, favicons, the social image and fonts from `brand/` (`scripts/build-assets.mjs`); those generated files are not committed.
 
-| Command           | What it does                                                                                                                                              |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm run dev`     | Development server with live reload                                                                                                                       |
-| `npm run build`   | Production build into `dist/` (+ moves `es/404/index.html` to `es/404.html`)                                                                              |
-| `npm run preview` | Serves `dist/` at http://localhost:4321                                                                                                                   |
-| `npm run check`   | TypeScript and Astro type checks                                                                                                                          |
-| `npm run lint`    | ESLint + Prettier check (`npm run format` fixes formatting)                                                                                               |
-| `npm test`        | Playwright against the build: every route in PT and ES, axe (zero violations), language switcher, menus, 404s, unit tests. **Run `npm run build` first.** |
-| `npm run lhci`    | Lighthouse CI on one page per template (budget: performance ≥ 90, accessibility = 100)                                                                    |
+| Command           | What it does                                                                                                                                                                     |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`     | Build with samples into `dist-dev/` and serve it at http://localhost:4321                                                                                                        |
+| `npm run build`   | Production build into `dist/`: content (YAML → validated JSON), images, Angular prerender, post-build (no Angular JS, inline scripts + CSP, 404 pages, sitemaps, `.ics`)         |
+| `npm run preview` | Serves `dist/` at http://localhost:4321 with `wrangler dev`                                                                                                                      |
+| `npm run check`   | Type checks: Angular app with strict templates and client scripts (`ngc`); shared code, scripts, tests and Worker (`tsc`)                                                        |
+| `npm run lint`    | ESLint (incl. angular-eslint accessibility rules for templates) + Prettier check (`npm run format` fixes formatting)                                                             |
+| `npm test`        | Playwright against `dist/` served by `wrangler dev`: every route in PT and ES, axe (zero violations), language switcher, menus, 404s, unit tests. **Run `npm run build` first.** |
+| `npm run lhci`    | Lighthouse CI on one page per template (budget: performance ≥ 90, accessibility = 100)                                                                                           |
+
+Build variables (`SITE_URL`, `SHOW_SAMPLES`, `PUBLIC_CF_BEACON_TOKEN`, `PUBLIC_TURNSTILE_SITE_KEY`) come from the environment or from an optional local `.env` (see `.env.example`); the environment wins.
 
 "Done" for any change = `build`, `lint`, `check` and `test` all pass. GitHub Actions runs all of them (plus Lighthouse) on every push and pull request: [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
 ## How the site is organised
 
-- **Routes:** one route map, [`src/i18n/routes.ts`](src/i18n/routes.ts), lists every page and its slug per language. All pages are generated by [`src/pages/[...path].astro`](src/pages/[...path].astro) from that map and the content.
+- **Routes:** one route map, [`src/i18n/routes.ts`](src/i18n/routes.ts), lists every page and its slug per language. All pages are prerendered by Angular ([`angular/src/app/`](angular/src/app/): `site-paths.ts` lists them, `page.ts` picks the template) from that map and the content.
 - **Texts in the interface** (menus, buttons, labels): [`src/i18n/ui/pt.ts`](src/i18n/ui/pt.ts) and [`es.ts`](src/i18n/ui/es.ts).
-- **Content** (events, churches, programs, resources, editable pages): YAML files in [`src/content/`](src/content/). Schemas with help text: [`src/content.config.ts`](src/content.config.ts). Will be replaced by Sanity later. Entries marked `sample: true` are placeholders; build with `HIDE_SAMPLES=true` to hide them.
+- **Content** (events, churches, programs, resources, editable pages): YAML files in [`src/content/`](src/content/). Schemas with help text: [`src/lib/contentSchema.ts`](src/lib/contentSchema.ts). Will be replaced by Sanity later. Entries marked `sample: true` are placeholders, shown only by `npm run dev` (or a build with `SHOW_SAMPLES=true`).
 - **Design tokens:** [`src/styles/tokens.css`](src/styles/tokens.css) is the only place colours, sizes and spacing are defined.
 - **Events:** past events (after `endDate`) disappear at build time, so the site must be **rebuilt daily** once real events exist (see PROGRESS.md).
 
@@ -52,7 +54,7 @@ Open http://localhost:4321. `npm run dev` first regenerates logos, favicons, the
 1. `src/i18n/config.ts`: add `'en'` to `locales` and its entry in `localeMeta` (prefix `en`).
 2. Add `src/i18n/ui/en.ts` (the type system lists any missing keys).
 3. `src/i18n/routes.ts`: add `en:` slugs to each route.
-4. `src/content.config.ts`: add `en: schema.optional()` in `localized()`, then translate content.
+4. `src/lib/contentSchema.ts`: add `en: schema.optional()` in `localized()`, then translate content.
 
 No templates or components change. Pages without an English translation simply aren't generated in English, and the switcher falls back to the English home page.
 
@@ -74,7 +76,7 @@ Created in the dashboard: **Workers & Pages** → **Create** → **Import a repo
 
 The site is served at `https://lfae-website.<account>.workers.dev` (all `*.workers.dev` URLs send `X-Robots-Tag: noindex`, see `public/_headers`).
 
-Local check of the Cloudflare behaviour (redirects, headers, 404s, 410s, `/api/contact`): `npm run build`, then `npx wrangler dev` (open `http://127.0.0.1:8787`). Without the secrets from step 5 the form answers «not active yet».
+Local check of the Cloudflare behaviour (redirects, headers, 404s, 410s, `/api/contact`): `npm run build`, then `npm run preview` (open `http://localhost:4321`). Without the secrets from step 5 the form answers «not active yet».
 
 Test the deployed site with the same e2e/axe suite (build the same commit first; the route list comes from `dist/`):
 

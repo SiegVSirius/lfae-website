@@ -1,0 +1,75 @@
+/* From Button.astro (scoped styles; :global(x) → ::ng-deep x; selectors on the host element). */
+:host(.btn) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--size-target);
+  min-width: var(--size-target);
+  padding: var(--space-2) var(--space-5);
+  border: var(--border-thick) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-base);
+  line-height: var(--leading-snug);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out);
+}
+:host(.btn--sm) {
+  padding-inline: var(--space-4);
+}
+:host(.btn:hover) {
+  text-decoration: none;
+}
+
+:host(.btn--primary) {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+:host(.btn--primary:hover) {
+  background: var(--color-navy-700);
+  color: var(--color-white);
+}
+
+:host(.btn--secondary) {
+  background: transparent;
+  color: var(--color-navy);
+  border-color: var(--color-navy);
+}
+:host(.btn--secondary:hover) {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+:host(.btn--inverse) {
+  background: var(--color-white);
+  color: var(--color-navy);
+}
+:host(.btn--inverse:hover) {
+  background: var(--color-mist);
+  color: var(--color-navy);
+}
+
+:host(.btn--outline-inverse) {
+  background: transparent;
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+:host(.btn--outline-inverse:hover) {
+  background: var(--color-white);
+  color: var(--color-navy);
+}
+
+:host(.btn--accent) {
+  background: var(--color-gold);
+  color: var(--color-navy);
+}
+:host(.btn--accent:hover) {
+  background: var(--color-white);
+  color: var(--color-navy);
+}

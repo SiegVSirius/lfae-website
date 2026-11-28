@@ -1,0 +1,81 @@
+/* From ProgramDetailTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.intro {
+  padding-block: var(--space-6) var(--space-7);
+  background: var(--color-bg-alt);
+}
+.intro__title {
+  margin: 0;
+  max-width: var(--measure);
+  hyphens: auto;
+}
+.intro__text {
+  max-width: var(--measure);
+  margin: var(--space-4) 0 0;
+  font-size: var(--text-lg);
+}
+.intro__cta {
+  margin: var(--space-5) 0 0;
+}
+
+.main {
+  padding-block: var(--space-7);
+}
+.main__body {
+  min-width: 0;
+}
+@media (min-width: 64rem) {
+  .main--side {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--space-7);
+    align-items: start;
+  }
+  .side {
+    position: sticky;
+    top: calc(var(--size-header) + var(--space-5));
+  }
+}
+.side {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+@media (min-width: 64rem) {
+  .side {
+    margin-top: 0;
+  }
+}
+.side__card {
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+.side__title {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-xl);
+}
+.side__facts {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+}
+.side__facts dt {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+}
+.side__facts dd {
+  margin: var(--space-1) 0 0;
+}
+.side__mail {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-target);
+  overflow-wrap: anywhere;
+}
+.faq-wrap {
+  padding-bottom: var(--space-7);
+}

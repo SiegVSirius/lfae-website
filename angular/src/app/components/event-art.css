@@ -1,0 +1,72 @@
+/* From EventArt.astro (scoped styles; :global(x) → ::ng-deep x). */
+.event-art__figure {
+  margin: 0;
+}
+.event-art {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 100%;
+  aspect-ratio: var(--aspect-photo);
+  overflow: hidden;
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
+.event-art ::ng-deep .event-art__crown {
+  position: absolute;
+  right: var(--watermark-bleed-x);
+  top: var(--space-5);
+  width: var(--watermark-panel-size);
+  height: auto;
+}
+.event-art ::ng-deep .event-art__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Navy shade from the bottom so the white/gold text stays readable on any photo. */
+.event-art--photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--color-photo-shade) 15%, var(--texture-fade) 75%);
+}
+.event-art__days,
+.event-art__month,
+.event-art__place {
+  position: relative;
+  z-index: var(--z-raised);
+}
+.event-art__days {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+}
+.event-art__month {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  color: var(--color-accent);
+}
+.event-art__place {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-inverse-muted);
+}
+.event-art--photo .event-art__place {
+  color: var(--color-text-inverse);
+}
+.event-art__credit {
+  margin-top: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+.event-art__credit a {
+  color: inherit;
+}

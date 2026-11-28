@@ -147,6 +147,146 @@
 - CODE logo (event picture for CODE events) — owner to add the file in `brand/Logos/`.
 - Human review of the items in REVIEW.md → «Owner changes».
 
+## Migração para Angular (branch `migracao-angular`)
+
+### Phase 0 — inventory and risks ✅ (2026-11-27)
+
+- **Done:** branch `migracao-angular` created from `main` (`20401a7`), not pushed. Read the whole codebase (config, i18n, content schemas, lib, scripts, components, templates, layout, pages, Worker, headers/redirects, tests, CI, LHCI). Wrote `MIGRATION.md`: URL table, inventory of every page/template/component/client script/build feature with its proposed Angular equivalent, 19 risks, proposed phases, questions. DECISIONS §21 records what is decided.
+- **Verified:** `npm view @angular/core version` → **22.3.0** (also CLI/SSR/build 22.3.0); engines `^22.22.3 || ^24.15.0 || >=26.0.0` (local Node 26.13.1); `@angular/build` needs TS `>=6.0 <6.1`. angular.dev read: SSR/prerender (`outputMode: "static"`, `RenderMode.Prerender`, `getPrerenderParams`, `prerender.format`), hydration + incremental hydration (default with `provideClientHydration()`), zoneless (default since v21), security (`autoCsp`: scripts only, "not with server-side rendering"), workspace config (`outputPath`). `npm run build` (Astro) → **48 HTML files** (46 sitemap URLs + 2 404s), 2 `.ics`, 3 sitemaps; inline module scripts only.
+- **Not done:** no Angular code, no dependency added, tests and Lighthouse not run in this phase (nothing in the site changed).
+- **Next phase needs:** the owner's answers to `MIGRATION.md` §6 (especially question 1, JavaScript budget), then Phase 1 spike (zoneless hydration, trailing slash, 404 at unknown URLs, CSP, JS size/Lighthouse) with a go/no-go.
+
+### Owner answers (2026-11-28)
+
+Angular renders at build time only (no Angular JS in the browser); tests will use `wrangler dev`; `_headers` cache path may change; `MIGRATION.md` §5 is the working plan. Recorded in DECISIONS §21.7–10 (commit `9d469a5`).
+
+### Phase 1 — spike ✅ GO (2026-11-28)
+
+**Done**
+
+- Angular 22.3.0 workspace (`angular.json`, `angular/src/`), zoneless, no hydration, `outputMode: "static"`, `optimization.styles.inlineCritical: false` (no inline `onload` handler).
+- Routing from the existing route map, unchanged: `''` + `**` routes, `getPrerenderParams` returns every static path of `src/i18n/routes.ts` (PT + ES) plus `/404/` and `/es/404/`; one spike `Page` component sets `<html lang>`, `<title>`, meta description, `noindex` on 404, localized texts from `src/i18n/ui` (unchanged). Content detail pages wait for the content pipeline (phase 2).
+- `scripts/ng-postbuild.mjs`: copies the build without `.js`/`index.csr.html`; removes Angular `<script>`, `modulepreload`, `ng-state`, `ng-version`/`ng-server-context`, host elements (`lfae-*`, `router-outlet`) and empty comments; inlines the vanilla client script a page needs (`angular/src/client/copy.ts`, bundled by esbuild) as `<script type="module">`; writes the same CSP `<meta>` as `astro.config.ts` with that page's hashes; moves `404/index.html` → `404.html` and `es/404/index.html` → `es/404.html`; **fails the build** if any other script or an inline event handler remains.
+- `npm run ng:build` script; DECISIONS §21.11–12 (dependencies, folder layout). Config touched: `.gitignore`/`.prettierignore` (`.angular/`, `dist-angular/`), `eslint.config.js` (ignore build output; allow decorator-only classes in `angular/`), root `tsconfig.json` (exclude Angular folders from `astro check`).
+
+**Verified**
+
+- `npm run ng:build`: 24 routes prerendered (22 static + 2 404) in 18–34 s; after post-build **24 HTML files, 0 `.js` files**, 676 bytes of inline script in total (only on the Give pages). Without the post-build, every page would have loaded `main-*.js` (223 KB raw / 60 KB transferred).
+- `npx wrangler dev --assets ./dist-angular/site --port 4322` (real Worker + asset rules): `/`, `/es/`, `/ofertar/`, `/es/sobre-nosotros/creencias/` → 200 with `lang` pt-PT / es-ES; `/ofertar` → 307 `/ofertar/`; `/esta-pagina-nao-existe/` → 404 PT page; `/es/nada/` → 404 ES page; `/frota-code/`, `/es/frota-code/` → 410 with the PT / ES 404 page; `/404.html` → 307 `/404` (same `html_handling` as today).
+- Playwright (Chromium) on `/ofertar/`: copy button revealed and copies the IBAN («IBAN copiado.»), **no CSP violation**, the only request is the page itself, the only script is the inline module, URL keeps its trailing slash.
+- Current site unchanged: `npm run lint` ✅, `npm run check` ✅ 0 errors (88 files), `npm run build` ✅, `npm test` ✅ **291 passed, 6 skipped** (same as before the migration).
+
+**Findings for the next phases**
+
+- Angular keeps its host elements (`<lfae-root>`, `<router-outlet>`, component tags) in the HTML; the post-build removes them so the markup can match the Astro site. Component styles (emulated encapsulation, `_ngcontent-*` attributes + inline `<style>`) were **not** tested yet: if host elements are removed, component styles must not depend on `:host` (or use `ViewEncapsulation.None` with the current BEM classes) — decide in phase 2/3.
+- Angular does not copy `public/` yet: phase 2 adds it as `assets` (fonts, favicons, `_headers`, `_redirects`) and writes the result to `dist/`.
+- npm 11 did not run the install scripts of `esbuild` / `workerd` (allowScripts warning); both still work (platform binaries come as optional packages). No action needed now.
+- The CSP list of hashes is per page (Astro lists all site hashes on every page); same policy otherwise.
+
+**Not done**: content pipeline, real templates/components, sitemaps, `.ics`, images, tests switched to the Angular build — phase 2 onwards. Nothing pushed.
+
+**Next phase (2) needs**: content JSON from YAML with the same Zod schemas (framework-free module), `public/` as assets, output into `dist/`, sitemaps + `.ics`, image pipeline, `playwright.config.ts` → `npx wrangler dev --port 4321`, `_headers` cache path for Angular's hashed CSS (DECISIONS §21.8–9).
+
+### Phase 2 — build pipeline ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.13–15)
+
+- Tests now serve `dist/` with `npx wrangler dev --port 4321` (`playwright.config.ts`, webServer only; DECISIONS §21.8).
+- Content schemas moved to `src/lib/contentSchema.ts` (framework-free; Astro passes `image()`/`reference()`); Astro HTML and sitemaps unchanged byte for byte (only `.ics` `DTSTAMP` differs, it is the build time).
+- `scripts/build-content.ts`: YAML (same parser options as Astro) → Zod validation → image and church-reference checks → samples dropped unless `SHOW_SAMPLES=true` → `angular/src/generated/content.json` (git-ignored, build-time only).
+- Prerender of every page: static routes + 9 churches + upcoming events + 2 programs per locale + two 404s, same order and rules as `[...path].astro` (`angular/src/app/content.ts`, `site-paths.ts`). Pages still have the spike markup.
+- `scripts/build-images.ts`: AVIF/WebP/JPEG-PNG at the Astro component widths, hashed names in `/_assets/`, manifest `angular/src/generated/images.json`, cache in `.angular/images/` (first run ≈ 10 s, then 0 new files). Same counts as Astro for AVIF/WebP/PNG (27/27/18); JPEG 11 vs 15 (Astro also copies 4 unused originals).
+- `scripts/ng-postbuild.ts` (replaces the `.mjs`): copies `public/`, images and global CSS (`/_assets/styles-*.css`), strips Angular, inlines client scripts with CSP hashes (policy now shared in `src/lib/csp.ts`, also used by `astro.config.ts`), moves the 404 pages, writes the 3 sitemaps and the `.ics` files.
+- `scripts/compare-builds.mjs` (`npm run ng:compare`).
+
+**Verified (2026-11-28)**
+
+- `npm run ng:build`: 48 HTML pages, **0 `.js` files**, 676 bytes of inline script (Give pages), 2 `.ics`, 46 sitemap URLs.
+- `npm run ng:compare` after `npm run build`: **no differences** — 48 HTML paths, `lang`, sitemaps, `.ics` (without DTSTAMP) and every `public/` file identical. Assets: `_astro/` 91 files vs `_assets/` 84.
+- `npx wrangler dev --assets ./dist-angular/site`: content pages 200 with the right `lang`; `/ofertar` 307 → `/ofertar/`; unknown URLs 404 in PT/ES; `/frota-code/`, `/sitemap-2.xml` 410; `/doar/` 301 → `/ofertar/` (`_redirects`); sitemaps `application/xml`; `.ics` `text/calendar`. Chromium on `/es/ofrendar/`: CSS from `/_assets/`, both preloaded fonts load, no CSP violation, no failed request.
+- Current site: `npm run lint` ✅, `npm run check` ✅ 0 errors (95 files), `npm run build` ✅, `npm test` (wrangler dev) ✅ **291 passed, 6 skipped**.
+
+**Not done / next (phases 3–4):** real layout, components and templates with the Astro markup (header, menus, footer, SEO head, JSON-LD, analytics beacon, churches SVG map, filters CSS, every page); remaining client scripts; then point `npm run build`/`dist/` and `public/_headers` (`/_assets/*`) to the Angular output and run the full suite + Lighthouse against it. Open point from phase 1: removing Angular host elements vs. component style encapsulation.
+
+### Phase 3 — layout and global components ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.16–17)
+
+- `src/lib/navigation.ts` and `src/lib/jsonld.ts` no longer import Astro types (structural entry types; same behaviour).
+- Angular components with the Astro markup and CSS: `Layout` (skip link, `<main id="main" tabindex="-1">`), `Header`, `MobileMenu`, `LanguageSwitcher` (dropdown / full / compact, untranslated fallback), `Footer`, `Button` and `ExternalLink` (attribute components), `Icon`, `SvgAsset` (logo and watermark inlined from `src/assets/brand/`, `.svg` loaded as text). CSS copied by `scripts/extract-astro-css.mjs`.
+- `Seo` service + `page-meta.ts`: every page gets the same `<title>`, description, robots, canonical, hreflang + `x-default`, Open Graph, Twitter card and JSON-LD (Organization, Church, Event) as the Astro templates. Static head parts (favicons, manifest, 2 font preloads, theme colour, sitemap link) in `angular/src/index.html`.
+- Client scripts `angular/src/client/nav.ts` (submenus + language menu) and `mobile-menu.ts` copied unchanged from the Astro components, inlined with CSP hashes. Cloudflare Web Analytics beacon added by the post-build only when `PUBLIC_CF_BEACON_TOKEN` is set (checked with a fake token: tag present, build check passes; without it: no tag).
+- `ng:compare` now compares the DOM of `<head>`, skip link, header, mobile menu and footer (proved to catch a deliberate change).
+- Page content is still the placeholder (heading; copy button on Give) — phase 4.
+
+**Verified (2026-11-28)**
+
+- `npm run ng:build` ✅ 48 pages, 0 `.js`; `npm run ng:compare` ✅ **no differences** (paths, `lang`, `<head>`, header, mobile menu, footer, sitemaps, `.ics`, public files).
+- Playwright `menu.spec`, `i18n.spec`, `a11y.spec` (desktop + mobile) against the Angular output (`npx wrangler dev --assets ./dist-angular/site --port 4322`, `PLAYWRIGHT_BASE_URL`): **250 passed, 6 skipped, 1 failed** — axe zero violations on all 48 pages, structure, skip link, 44×44 targets, header width, mobile dialog, submenu, language menu, switcher round trip, hreflang/canonical, localized 404. The one failure is expected until phase 4: «events page shows the empty state» needs the Events page content (`[data-empty-state]`). No test was changed.
+- Pixel comparison (scratch script, Chromium, reduced motion): header at 1440 and 390 px, open mobile menu, open language menu — **identical**; footer — 0 pixels above tolerance (gradient dithering only).
+- Current site: `npm run lint` ✅, `npm run check` ✅ 0 errors, `npm run build` ✅, `npm test` ✅ **291 passed, 6 skipped**.
+
+**Next (phase 4):** templates and content components (PageHeader, SectionHeader, EmptyState, Card, CardGrid, ChurchCard, EventCard, ProgramCard, EventArt, ContentImage, StreetMap, ChurchesMap, MapPlaceholder, Breadcrumbs, Badge, Prose, Faq, FilterGroup + its CSS, CopyButton, Video, ContactForm) and their scripts; extend `ng:compare` to `<main>`; run the whole suite against the Angular output.
+
+### Phase 4 — templates and content components ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.18–19)
+
+- All 12 templates (`angular/src/app/templates/`: NotFound, ContentPage, Programs, ProgramDetail, Churches, ChurchDetail, Events, EventDetail, Resources, Give, Contact, Home) and ~20 content components (`angular/src/app/components/`: headers, Badge, Breadcrumbs, Card/CardGrid, Prose, Faq, ContentImage, MapPlaceholder, StreetMap, EventArt, Church/Event/ProgramCard, ChurchesMap, FilterGroup, CopyButton, Video, ContactForm, Picture) with the Astro markup and CSS. `Page` picks the template like `[...path].astro`; the placeholder content is gone.
+- Client scripts `filter.ts`, `video.ts`, `contact-form.ts` copied unchanged and inlined with CSP hashes only where used.
+- `ng:compare` now covers `<main>` and the rendered text (CSS off). Fixes found by the comparisons: `:global()` with nested parentheses in the CSS extraction (scripture reference style), whitespace that Astro compresses away (consent sentence, external links, card titles), Astro's always-present empty media slot on event cards.
+
+**Verified (2026-11-28)**
+
+- `npm run ng:compare` ✅ **no differences** on all 48 pages: paths, `lang`, `<head>`, header, mobile menu, `<main>`, footer, rendered text, sitemaps, `.ics`, public files.
+- Pixel comparison of full pages (scratch script, Chromium, reduced motion, both builds served by `wrangler dev`): **96/96 identical** (48 pages × 390 and 1440 px; one home capture had a lazy image still loading and was identical on two re-runs).
+- **Rehearsal with the Angular output copied into `dist/`** (no test or config change): `npm test` ✅ **291 passed, 6 skipped** (same as Astro) — e2e, axe zero violations on every page, unit; `npm run lhci` ✅ **17 URLs: performance 100, accessibility 100, best practices 100, SEO 100** (404: SEO 60, `noindex` on purpose, warning only).
+- `dist/` restored with the Astro build afterwards: `npm run lint` ✅, `npm run check` ✅ 0 errors, `npm run build` ✅, `npm test` ✅ 291 passed, 6 skipped.
+- Note: `wrangler dev --assets` stops serving (HTTP 500) when the post-build deletes and recreates its folder; restart it after `npm run ng:build`.
+
+**Next (phase 5):** make Angular the real build: `npm run build` → Angular pipeline writing `dist/`; `public/_headers` `/_astro/*` → `/_assets/*` (DECISIONS §21.9); `npm run check`/`lint` for Angular; CI and the nightly workflow; `npm run dev` equivalent (samples). Phase 6: remove Astro, update CLAUDE.md/README.
+
+### Phase 5 — Angular is the build ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.20–22)
+
+- `npm run build` → Angular pipeline (`scripts/build.mjs`) writing **`dist/`**; `npm run build:astro` → `dist-astro/` and `npm run compare` for the comparison; `npm run preview` = `wrangler dev`; optional `.env` loaded (environment wins).
+- `public/_headers`: long cache on `/_assets/*` instead of `/_astro/*`.
+- `npm run dev`: sample build into `dist-dev/` + `wrangler dev` on http://localhost:4321 (checked: the sample event is shown there, not in `dist/`).
+- `npm run check`: + `ngc` (strict templates, client scripts); `precheck` prepares the generated manifests (checked from a clean folder). `npm run lint`: + angular-eslint with template accessibility rules (no findings; a deliberate probe — missing alt, click without keyboard — was caught).
+- CI (`ci.yml`) and the nightly deploy (`daily-deploy.yml`) unchanged: they call the same npm scripts and deploy `dist/`. README updated (commands, organisation, build variables).
+
+**Verified (2026-11-28), clean build**
+
+- `npm run build` ✅ 48 HTML pages, 0 `.js`, 2 `.ics`, 46 sitemap URLs → `dist/`; `npm run build:astro` ✅; `npm run compare` ✅ **no differences**.
+- `npm run lint` ✅ · `npm run check` ✅ 0 errors · `npm test` ✅ **291 passed, 6 skipped** · `npm run lhci` ✅ **17 URLs: performance 100, accessibility 100, best practices 100, SEO 100** (404: SEO 60, `noindex`).
+- `npm run preview` (`wrangler dev` on `dist/`): pages 200; `/ofertar` 307 → `/ofertar/`; unknown URLs 404 (PT/ES); `/frota-code/` 410; `/doar/`, `/about-us/` 301; `/_assets/*` CSS and images and `/fonts/*` `Cache-Control: public, max-age=31536000, immutable`; HTML `max-age=0`.
+- `npx wrangler deploy --dry-run` ✅ (owner-approved; nothing uploaded): 208 files read from `dist/`, Worker bundle 6.68 KiB.
+
+**Not verified:** CI on GitHub (nothing pushed): first CI run with `wrangler dev` as test server and the Angular build; Workers Builds with the Angular build. Both happen only when the branch is pushed/merged (owner's decision).
+
+**Next (phase 6):** remove Astro (packages, `astro.config.ts`, `src/pages`, `src/components`, `src/templates`, `src/layouts`, `src/content.config.ts`, `src/lib/content.ts`, `eventArt.ts`, `postbuild.mjs`, `build:astro`/`compare`, `eslint-plugin-astro`, `prettier-plugin-astro`, `@astrojs/*`), replace `astro check` with a plain `tsc` for `src/`, `scripts/`, `tests/`, `worker/`; update CLAUDE.md; final full verification.
+
+### Phase 6 — Astro removed ✅ (2026-11-28) — migration complete
+
+**Done** (DECISIONS §21.23)
+
+- Reference taken first: clean `npm run build`, SHA-256 of all 158 files in `dist/`.
+- Post-build fix found on the way: only the images the manifest references are copied (the cache could hold files of older builds, which would have been deployed).
+- Deleted: `astro.config.ts`, `src/pages`, `src/components`, `src/templates`, `src/layouts`, `src/content.config.ts`, `src/lib/content.ts`, `src/lib/eventArt.ts`, `scripts/postbuild.mjs`, `scripts/extract-astro-css.mjs`, `scripts/compare-builds.mjs`, `npm run build:astro`/`compare`; packages `astro`, `@astrojs/sitemap`, `@astrojs/check`, `eslint-plugin-astro`, `prettier-plugin-astro`. Last Astro version: commit `20401a7`.
+- Root `tsconfig.json` with the old `strictest` options written out (45 files: `src/i18n`, `src/lib`, scripts, tests, Worker); `npm run check` = `tsc` + `ngc`. ESLint/Prettier without Astro. `scripts/screenshots.mjs` uses `wrangler dev`. `npm run preview` listens on `localhost`.
+- Docs: CLAUDE.md (stack, structure, naming, component CSS and whitespace rules, commands), README, DECISIONS §21.23 (superseded Astro decisions), MIGRATION.md (status: complete).
+- `src/content/**`, `src/i18n/ui/*`, `worker/`, `public/_redirects`, `wrangler.toml` and the tests were not changed (in the whole migration only `playwright.config.ts`'s web server and `public/_headers`' cache path changed, both owner-approved).
+
+**Verified (2026-11-28), from a clean `npm ci`**
+
+- `npm ci` ✅ (0 vulnerabilities) · `npm run build` ✅ 48 HTML pages, 0 `.js`, 2 `.ics`, 46 sitemap URLs · `npm run lint` ✅ · `npm run check` ✅.
+- `dist/` **identical to the reference** taken before the removal (158 files, same SHA-256; only the two `.ics` differ by their build time stamp).
+- `npm test` ✅ **291 passed, 6 skipped** · `npm run lhci` ✅ 17 URLs: accessibility 100, best practices 100 everywhere; performance 100 (`/ferramentas/` 96 in this run, budget ≥ 90); SEO 100 (404: 60, `noindex`).
+- `npm run preview`: 200 / 307 trailing slash / 404 PT+ES / 410 / 301 as before. `npx wrangler deploy --dry-run` ✅ (nothing uploaded).
+
+**Not done / owner's decision:** push the branch and open a pull request to `main`. That runs GitHub CI with the Angular build for the first time (not verified yet: CI on Linux with `wrangler dev` as test server), and merging deploys the Angular site through Workers Builds. Nothing has been pushed. Optional later tidy-up: move `angular/src/` under `src/` (not needed).
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.

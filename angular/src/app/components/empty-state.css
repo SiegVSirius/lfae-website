@@ -1,0 +1,17 @@
+/* From EmptyState.astro (scoped styles; :global(x) → ::ng-deep x). */
+.empty {
+  max-width: var(--container-narrow);
+  padding: var(--space-6);
+  border: var(--border-thin) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+}
+.empty__title {
+  margin-top: 0;
+  font-size: var(--text-xl);
+}
+.empty__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

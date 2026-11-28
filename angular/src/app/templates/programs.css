@@ -1,0 +1,16 @@
+/* From ProgramsTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.section {
+  padding-block: var(--space-7);
+}
+.programs {
+  display: grid;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 48rem) {
+  .programs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

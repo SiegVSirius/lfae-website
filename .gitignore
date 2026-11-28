@@ -1,7 +1,6 @@
 # dependencies & build output
 node_modules/
 dist/
-.astro/
 .wrangler/
 
 # test & audit tooling output
@@ -37,3 +36,9 @@ docs/audit/**/rendered.html
 docs/audit/lighthouse/*.html
 docs/audit/assets/**
 !docs/audit/assets/manifest.json
+
+# Angular migration (DECISIONS §21): build cache and spike output
+.angular/
+dist-angular/
+angular/src/generated/
+dist-dev/

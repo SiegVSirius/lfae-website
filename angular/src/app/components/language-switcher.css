@@ -1,0 +1,112 @@
+/* From LanguageSwitcher.astro (scoped styles; :global(x) → ::ng-deep x). */
+.lang--dropdown {
+  position: relative;
+}
+.lang__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--size-target);
+  min-width: var(--size-target);
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+.lang__toggle:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: var(--border-thick);
+  text-underline-offset: var(--underline-offset-nav);
+}
+.lang__toggle[aria-expanded='true'] ::ng-deep .nav__chevron {
+  transform: rotate(180deg);
+}
+.lang__menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: var(--z-dropdown);
+  min-width: var(--size-subnav);
+  margin: 0;
+  padding: var(--space-2);
+  list-style: none;
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  box-shadow: var(--shadow-md);
+}
+.lang__item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: var(--size-target);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-navy);
+  text-decoration: none;
+}
+a.lang__item:hover {
+  background: var(--color-mist);
+  text-decoration: underline;
+}
+.lang__item--current {
+  font-weight: var(--weight-semibold);
+  box-shadow: inset var(--border-thick) 0 0 var(--color-accent-text);
+}
+.lang__menu :focus-visible {
+  outline-color: var(--focus-color);
+}
+.lang__menu .lang__note {
+  color: var(--color-text-muted);
+}
+.lang__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lang--full .lang__list {
+  gap: var(--space-2) var(--space-4);
+}
+.lang__link,
+.lang__current {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: var(--size-target);
+  min-width: var(--size-target);
+  padding-inline: var(--space-2);
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-snug);
+}
+.lang--compact .lang__link,
+.lang--compact .lang__current {
+  align-items: center;
+}
+.lang__current {
+  border-bottom: var(--border-thick) solid var(--color-accent);
+}
+.lang__link {
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.lang__link:hover {
+  text-decoration: underline;
+}
+.lang__note {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+}
+.lang--compact .lang__note {
+  font-size: var(--text-sm);
+}

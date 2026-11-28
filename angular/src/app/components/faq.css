@@ -1,0 +1,38 @@
+/* From Faq.astro (scoped styles; :global(x) → ::ng-deep x). */
+.faq {
+  max-width: var(--measure);
+}
+.faq__title {
+  margin-top: 0;
+}
+.faq__item {
+  border-bottom: var(--border-thin) solid var(--color-border);
+}
+.faq__item:first-of-type {
+  border-top: var(--border-thin) solid var(--color-border);
+}
+.faq__q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--size-target);
+  padding-block: var(--space-3);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-lg);
+  cursor: pointer;
+  list-style: none;
+}
+.faq__q::-webkit-details-marker {
+  display: none;
+}
+.faq__q ::ng-deep .faq__icon {
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.faq__item[open] .faq__q ::ng-deep .faq__icon {
+  transform: rotate(180deg);
+}
+.faq__a {
+  padding-bottom: var(--space-4);
+}

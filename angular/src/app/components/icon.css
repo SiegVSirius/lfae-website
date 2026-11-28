@@ -1,0 +1,6 @@
+/* From Icon.astro (scoped styles; :global(x) → ::ng-deep x). */
+.icon {
+  width: var(--size-icon);
+  height: var(--size-icon);
+  flex: none;
+}
