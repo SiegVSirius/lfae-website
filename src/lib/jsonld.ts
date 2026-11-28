@@ -1,9 +1,17 @@
 /** JSON-LD builders (schema.org). Pages pass the result to BaseLayout's `jsonLd` slot. */
-import type { CollectionEntry } from 'astro:content';
 import type { Locale } from '@/i18n/config';
+import type { ChurchData, EventData } from './contentSchema';
 import { site } from './site';
 
 export type JsonLd = Record<string, unknown>;
+
+/** The fields these builders read (Astro and Angular content entries both fit). */
+interface EventEntry {
+  data: Pick<EventData, 'title' | 'startDate' | 'endDate' | 'venue' | 'location' | 'summary'>;
+}
+interface ChurchEntry {
+  data: Pick<ChurchData, 'name' | 'address' | 'city' | 'coordinates' | 'services'>;
+}
 
 export function organization(origin: string): JsonLd {
   return {
@@ -17,7 +25,7 @@ export function organization(origin: string): JsonLd {
   };
 }
 
-export function eventLd(event: CollectionEntry<'events'>, locale: Locale, url: string): JsonLd {
+export function eventLd(event: EventEntry, locale: Locale, url: string): JsonLd {
   const d = event.data;
   const day = (date: Date) => date.toISOString().slice(0, 10);
   return {
@@ -49,7 +57,7 @@ const schemaDays: Record<string, string> = {
   saturday: 'Saturday',
 };
 
-export function churchLd(church: CollectionEntry<'churches'>, locale: Locale, url: string): JsonLd {
+export function churchLd(church: ChurchEntry, locale: Locale, url: string): JsonLd {
   const d = church.data;
   return {
     '@context': 'https://schema.org',
