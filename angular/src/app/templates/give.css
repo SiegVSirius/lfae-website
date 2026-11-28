@@ -1,0 +1,77 @@
+/* From GiveTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.section {
+  padding-block: var(--space-7);
+}
+.give__heading {
+  margin-top: 0;
+}
+.give__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-card-min)), 1fr));
+  gap: var(--space-5);
+  margin: 0 0 var(--space-8);
+  padding: 0;
+  list-style: none;
+}
+.give__card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+.give__title {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+.give__desc {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+.give__details {
+  display: grid;
+  gap: var(--space-3);
+  width: 100%;
+  margin: 0;
+}
+.give__details dt {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+}
+.give__details dd {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+  margin: 0;
+}
+.give__value {
+  font-size: var(--text-lg);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.give__more {
+  display: grid;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+@media (min-width: 64rem) {
+  .give__more {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+.trust {
+  padding: var(--space-5);
+  border-inline-start: var(--border-thick) solid var(--color-gold-deep);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+}
+.trust__title {
+  margin-top: 0;
+  font-size: var(--text-xl);
+}

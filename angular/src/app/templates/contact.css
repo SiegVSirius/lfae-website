@@ -1,0 +1,47 @@
+/* From ContactTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.section {
+  display: grid;
+  gap: var(--space-7);
+  padding-block: var(--space-7);
+}
+@media (min-width: 64rem) {
+  .section {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: start;
+  }
+}
+.section__title {
+  margin-top: 0;
+}
+.side {
+  display: grid;
+  gap: var(--space-5);
+}
+.side__card {
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+}
+.side__title {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-xl);
+}
+.side__mail {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-target);
+  margin-bottom: var(--space-3);
+  font-size: var(--text-lg);
+  overflow-wrap: anywhere;
+}
+.side__social {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.side__social ::ng-deep a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-target);
+}

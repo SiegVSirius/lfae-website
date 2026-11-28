@@ -1,0 +1,95 @@
+/* From ContentPageTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.intro {
+  padding-block: var(--space-6) var(--space-7);
+  background: var(--color-bg-alt);
+}
+.intro__title {
+  margin: 0;
+  max-width: var(--measure);
+  hyphens: auto;
+}
+.intro__text {
+  max-width: var(--measure);
+  margin: var(--space-4) 0 0;
+  font-size: var(--text-lg);
+}
+.intro__updated {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-muted);
+}
+
+.main {
+  padding-block: var(--space-7);
+}
+.main__body {
+  display: grid;
+  gap: var(--space-8);
+  min-width: 0;
+}
+@media (min-width: 64rem) {
+  .main--toc {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    gap: var(--space-7);
+    align-items: start;
+  }
+  .toc {
+    position: sticky;
+    top: calc(var(--size-header) + var(--space-5));
+    max-height: calc(100vh - var(--size-header) - var(--space-7));
+    overflow-y: auto;
+  }
+}
+
+.toc {
+  margin-bottom: var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+}
+.toc__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-base);
+}
+.toc__list {
+  margin: 0;
+  padding-inline-start: var(--space-5);
+  font-size: var(--text-sm);
+}
+.toc__list a {
+  display: inline-block;
+  padding-block: var(--space-2);
+}
+
+/* Headings scrolled to from the TOC clear the sticky header (base.css scroll-padding). */
+.main ::ng-deep .body h2 {
+  scroll-margin-top: var(--space-4);
+}
+
+/* Statement of faith: large numbered points. */
+.main--beliefs ::ng-deep .body ol {
+  counter-reset: belief;
+  list-style: none;
+  padding: 0;
+}
+.main--beliefs ::ng-deep .body ol > li {
+  counter-increment: belief;
+  position: relative;
+  margin-bottom: var(--space-5);
+  padding-inline-start: var(--space-8);
+}
+.main--beliefs ::ng-deep .body ol > li::before {
+  content: counter(belief);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: var(--size-target);
+  height: var(--size-target);
+  border-radius: var(--radius-pill);
+  background: var(--color-navy);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+}

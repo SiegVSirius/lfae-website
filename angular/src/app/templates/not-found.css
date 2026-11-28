@@ -1,0 +1,33 @@
+/* From NotFoundTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.section {
+  padding-block: var(--space-7);
+}
+.section__title {
+  margin-top: var(--space-7);
+  font-size: var(--text-xl);
+}
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-subnav)), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.links__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(var(--size-target) * 1.25);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-thin) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-navy);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+}
+.links__item:hover {
+  background: var(--color-mist);
+  text-decoration: underline;
+}

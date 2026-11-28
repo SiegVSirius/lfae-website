@@ -1,0 +1,11 @@
+/* From EventsTemplate.astro (scoped styles; :global(x) → ::ng-deep x). */
+.section {
+  padding-block: var(--space-7);
+}
+.section ::ng-deep .empty-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-target);
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+}
