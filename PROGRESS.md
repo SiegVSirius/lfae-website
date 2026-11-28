@@ -228,6 +228,24 @@ Angular renders at build time only (no Angular JS in the browser); tests will us
 
 **Next (phase 4):** templates and content components (PageHeader, SectionHeader, EmptyState, Card, CardGrid, ChurchCard, EventCard, ProgramCard, EventArt, ContentImage, StreetMap, ChurchesMap, MapPlaceholder, Breadcrumbs, Badge, Prose, Faq, FilterGroup + its CSS, CopyButton, Video, ContactForm) and their scripts; extend `ng:compare` to `<main>`; run the whole suite against the Angular output.
 
+### Phase 4 — templates and content components ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.18–19)
+
+- All 12 templates (`angular/src/app/templates/`: NotFound, ContentPage, Programs, ProgramDetail, Churches, ChurchDetail, Events, EventDetail, Resources, Give, Contact, Home) and ~20 content components (`angular/src/app/components/`: headers, Badge, Breadcrumbs, Card/CardGrid, Prose, Faq, ContentImage, MapPlaceholder, StreetMap, EventArt, Church/Event/ProgramCard, ChurchesMap, FilterGroup, CopyButton, Video, ContactForm, Picture) with the Astro markup and CSS. `Page` picks the template like `[...path].astro`; the placeholder content is gone.
+- Client scripts `filter.ts`, `video.ts`, `contact-form.ts` copied unchanged and inlined with CSP hashes only where used.
+- `ng:compare` now covers `<main>` and the rendered text (CSS off). Fixes found by the comparisons: `:global()` with nested parentheses in the CSS extraction (scripture reference style), whitespace that Astro compresses away (consent sentence, external links, card titles), Astro's always-present empty media slot on event cards.
+
+**Verified (2026-11-28)**
+
+- `npm run ng:compare` ✅ **no differences** on all 48 pages: paths, `lang`, `<head>`, header, mobile menu, `<main>`, footer, rendered text, sitemaps, `.ics`, public files.
+- Pixel comparison of full pages (scratch script, Chromium, reduced motion, both builds served by `wrangler dev`): **96/96 identical** (48 pages × 390 and 1440 px; one home capture had a lazy image still loading and was identical on two re-runs).
+- **Rehearsal with the Angular output copied into `dist/`** (no test or config change): `npm test` ✅ **291 passed, 6 skipped** (same as Astro) — e2e, axe zero violations on every page, unit; `npm run lhci` ✅ **17 URLs: performance 100, accessibility 100, best practices 100, SEO 100** (404: SEO 60, `noindex` on purpose, warning only).
+- `dist/` restored with the Astro build afterwards: `npm run lint` ✅, `npm run check` ✅ 0 errors, `npm run build` ✅, `npm test` ✅ 291 passed, 6 skipped.
+- Note: `wrangler dev --assets` stops serving (HTTP 500) when the post-build deletes and recreates its folder; restart it after `npm run ng:build`.
+
+**Next (phase 5):** make Angular the real build: `npm run build` → Angular pipeline writing `dist/`; `public/_headers` `/_astro/*` → `/_assets/*` (DECISIONS §21.9); `npm run check`/`lint` for Angular; CI and the nightly workflow; `npm run dev` equivalent (samples). Phase 6: remove Astro, update CLAUDE.md/README.
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.
