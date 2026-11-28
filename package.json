@@ -3,18 +3,16 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Life for All Europe website (Astro, static, PT/ES).",
+  "description": "Life for All Europe website (Angular, prerendered static, PT/ES).",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "predev": "node scripts/build-assets.mjs",
-    "dev": "astro dev",
-    "prebuild": "node scripts/build-assets.mjs",
-    "build": "astro build",
-    "postbuild": "node scripts/postbuild.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "build:astro": "node scripts/build.mjs --astro",
     "precheck": "node scripts/build-assets.mjs",
-    "preview": "astro preview --port 4321",
+    "preview": "wrangler dev --port 4321",
     "check": "astro check",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
@@ -22,8 +20,7 @@
     "test": "playwright test",
     "lhci": "node scripts/lhci.mjs",
     "screenshots": "node scripts/screenshots.mjs",
-    "ng:build": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && node scripts/run-ts.mjs scripts/build-images.ts && ng build && node scripts/run-ts.mjs scripts/ng-postbuild.ts",
-    "ng:compare": "node scripts/compare-builds.mjs"
+    "compare": "node scripts/compare-builds.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

@@ -18,6 +18,7 @@ export default [
       '.lighthouseci/',
       '.angular/',
       'dist-angular/',
+      'dist-astro/',
     ],
   },
   js.configs.recommended,

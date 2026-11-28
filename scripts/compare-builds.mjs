@@ -1,15 +1,15 @@
-// Compares the Astro build (dist/) with the Angular build (dist-angular/site/) during the
+// Compares the old Astro build (dist-astro/) with the Angular build (dist/) during the
 // migration (DECISIONS §21.2): same pages at the same paths, same <html lang>, identical sitemaps,
 // same .ics files (ignoring DTSTAMP, the build time), identical public/ files. Asset folders
 // (_astro/ vs _assets/) are listed but not compared: their names are build-specific.
-// Build both first (npm run build; npm run ng:build) on the same day. Exit code 1 on differences.
+// Build both first (npm run build:astro; npm run build) on the same day. Exit code 1 on differences.
 import { createHash } from 'node:crypto';
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from '@playwright/test';
 
-const astro = join(process.cwd(), 'dist');
-const angular = join(process.cwd(), 'dist-angular', 'site');
+const astro = join(process.cwd(), 'dist-astro');
+const angular = join(process.cwd(), 'dist');
 const ASSET_DIRS = /^(_astro|_assets)\//;
 
 async function list(dir) {
@@ -30,8 +30,8 @@ const langOf = (html) => /<html[^>]*\slang="([^"]+)"/.exec(html)?.[1] ?? '(none)
 const [a, b] = await Promise.all([list(astro), list(angular)]);
 const problems = [];
 const only = (x, y) => x.filter((f) => !ASSET_DIRS.test(f) && !y.includes(f));
-for (const f of only(a, b)) problems.push(`only in dist/: ${f}`);
-for (const f of only(b, a)) problems.push(`only in dist-angular/site/: ${f}`);
+for (const f of only(a, b)) problems.push(`only in dist-astro/: ${f}`);
+for (const f of only(b, a)) problems.push(`only in dist/: ${f}`);
 
 /**
  * Markup of the shared page parts, as the browser parses it (JavaScript off): a normalized tree
@@ -139,7 +139,7 @@ await browser.close();
 
 const assets = (files, dir) => files.filter((f) => f.startsWith(dir)).length;
 console.warn(
-  `compare-builds: ${pages} HTML pages in both; assets: dist/_astro ${assets(a, '_astro/')} files, dist-angular/site/_assets ${assets(b, '_assets/')} files`,
+  `compare-builds: ${pages} HTML pages in both; assets: dist-astro/_astro ${assets(a, '_astro/')} files, dist/_assets ${assets(b, '_assets/')} files`,
 );
 if (problems.length) {
   console.warn(`${problems.length} difference(s):\n${problems.join('\n')}`);

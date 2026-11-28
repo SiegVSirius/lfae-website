@@ -1,7 +1,6 @@
 /**
  * Angular post-build (DECISIONS §21.7): Angular renders the pages at build time ONLY. This step
- * turns `dist-angular/browser/` into the static site in `dist-angular/site/`, with the same files
- * the Astro build puts in `dist/`:
+ * turns `dist-angular/browser/` into the static site in `dist/` that the Worker serves:
  *   1. copies `public/` (fonts, icons, manifest, _headers, _redirects) and the built pages, without
  *      Angular's JavaScript and helper files; images from scripts/build-images.ts → `/_assets/`;
  *   2. moves Angular's global CSS to `/_assets/` and links it with an absolute URL;
@@ -26,7 +25,7 @@ import { buildIcs } from '../src/lib/ics';
 
 const root = process.cwd();
 const source = join(root, 'dist-angular', 'browser');
-const out = join(root, 'dist-angular', 'site');
+const out = join(root, 'dist');
 const site = process.env['SITE_URL'] ?? 'https://lifeforall-europe.org';
 
 /** Client scripts: a page gets the script when its HTML contains the marker. */

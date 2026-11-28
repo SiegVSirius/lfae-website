@@ -13,3 +13,4 @@ DECISIONS.md
 .angular/
 dist-angular/
 angular/src/generated/
+dist-astro/
