@@ -30,7 +30,21 @@ const out = join(root, 'dist-angular', 'site');
 const site = process.env['SITE_URL'] ?? 'https://lifeforall-europe.org';
 
 /** Client scripts: a page gets the script when its HTML contains the marker. */
-const clientScripts = [{ marker: 'data-copy', entry: 'angular/src/client/copy.ts' }];
+const clientScripts = [
+  { marker: 'data-nav-group', entry: 'angular/src/client/nav.ts' },
+  { marker: 'data-menu-open', entry: 'angular/src/client/mobile-menu.ts' },
+  { marker: 'data-copy', entry: 'angular/src/client/copy.ts' },
+];
+
+/**
+ * Cloudflare Web Analytics (DECISIONS §3, §19): cookieless beacon, only when the public build
+ * variable PUBLIC_CF_BEACON_TOKEN is set (same tag as src/layouts/BaseLayout.astro).
+ */
+const BEACON_SRC = 'https://static.cloudflareinsights.com/beacon.min.js';
+const beaconToken = process.env['PUBLIC_CF_BEACON_TOKEN'];
+const beaconTag = beaconToken
+  ? `<script defer src="${BEACON_SRC}" data-cf-beacon="${JSON.stringify({ token: beaconToken }).replace(/"/g, '&quot;')}"></script>`
+  : '';
 
 const toPosix = (path: string) => path.split('\\').join('/');
 const sha256 = (text: string) => `'sha256-${createHash('sha256').update(text).digest('base64')}'`;
@@ -70,8 +84,9 @@ function check(html: string, file: string): void {
   const problems: string[] = [];
   for (const m of html.matchAll(/<script\b([^>]*)>/g)) {
     const attrs = m[1] ?? '';
-    if (!/type="(module|application\/ld\+json)"/.test(attrs) || /\bsrc=/.test(attrs))
-      problems.push(`script ${m[0]}`);
+    const beacon = attrs.includes(`src="${BEACON_SRC}"`);
+    const inline = /type="(module|application\/ld\+json)"/.test(attrs) && !/\bsrc=/.test(attrs);
+    if (!beacon && !inline) problems.push(`script ${m[0]}`);
   }
   if (/\son[a-z]+=/i.test(html.replace(/<script\b[\s\S]*?<\/script>/g, '')))
     problems.push('inline event handler');
@@ -102,6 +117,7 @@ let inlineBytes = 0;
 for (const file of await filesIn(out, '.html')) {
   let html = stripAngular(await readFile(file, 'utf8'));
   for (const css of cssFiles) html = html.replace(`href="${css}"`, `href="/_assets/${css}"`);
+  if (beaconTag) html = html.replace('</head>', `${beaconTag}</head>`);
   const scripts = clientScripts
     .filter((s) => html.includes(s.marker))
     .map((s) => bundles.get(s.marker) ?? '');
