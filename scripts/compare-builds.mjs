@@ -6,6 +6,7 @@
 import { createHash } from 'node:crypto';
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { chromium } from '@playwright/test';
 
 const astro = join(process.cwd(), 'dist');
 const angular = join(process.cwd(), 'dist-angular', 'site');
@@ -32,6 +33,70 @@ const only = (x, y) => x.filter((f) => !ASSET_DIRS.test(f) && !y.includes(f));
 for (const f of only(a, b)) problems.push(`only in dist/: ${f}`);
 for (const f of only(b, a)) problems.push(`only in dist-angular/site/: ${f}`);
 
+/**
+ * Markup of the shared page parts, as the browser parses it (JavaScript off): a normalized tree
+ * of each region — tags, attributes (sorted; class tokens sorted; framework scoping attributes
+ * and asset URLs dropped) and whitespace-collapsed text. Head: SEO/meta/link tags as a sorted set
+ * (stylesheets, <style>, the CSP meta and module scripts are build-specific and skipped).
+ */
+const REGIONS = ['.skip-link', 'header.header', '#mobile-menu', 'footer.footer'];
+function snapshot(regions) {
+  const skipAttr = (n) => /^(data-astro-cid|_ngcontent|_nghost|data-astro-source)/.test(n);
+  const norm = (node) => {
+    if (node.nodeType === Node.TEXT_NODE) {
+      const text = node.textContent.replace(/\s+/g, ' ').trim();
+      return text ? `"${text}"` : '';
+    }
+    if (node.nodeType !== Node.ELEMENT_NODE) return '';
+    const attrs = [...node.attributes]
+      .filter((at) => !skipAttr(at.name))
+      .map((at) => {
+        const value =
+          at.name === 'class' ? at.value.split(/\s+/).filter(Boolean).sort().join(' ') : at.value;
+        return `${at.name}=${JSON.stringify(value)}`;
+      })
+      .sort();
+    const children = [...node.childNodes].map(norm).filter(Boolean);
+    return `<${node.localName}${attrs.length ? ` ${attrs.join(' ')}` : ''}>${children.join('')}</${node.localName}>`;
+  };
+  const head = [...document.head.children]
+    .filter((el) => {
+      if (el.localName === 'style') return false;
+      if (el.localName === 'link' && el.getAttribute('rel') === 'stylesheet') return false;
+      if (el.getAttribute('http-equiv') === 'content-security-policy') return false;
+      if (el.localName === 'script') return el.getAttribute('type') === 'application/ld+json';
+      return true;
+    })
+    .map((el) =>
+      el.localName === 'script'
+        ? `ld+json ${JSON.stringify(JSON.parse(el.textContent))}`
+        : norm(el),
+    )
+    .sort();
+  const body = regions.map((sel) => {
+    const el = document.querySelector(sel);
+    return `${sel}: ${el ? norm(el) : '(missing)'}`;
+  });
+  return { head, body };
+}
+
+/** First differing position of two strings, with some context. */
+function firstDiff(x, y) {
+  let i = 0;
+  while (i < x.length && x[i] === y[i]) i += 1;
+  const from = Math.max(0, i - 80);
+  return `\n    astro:   …${x.slice(from, i + 120)}\n    angular: …${y.slice(from, i + 120)}`;
+}
+
+const browser = await chromium.launch();
+const context = await browser.newContext({ javaScriptEnabled: false });
+const tab = await context.newPage();
+await tab.route('**/*', (route) => route.abort());
+const domOf = async (html) => {
+  await tab.setContent(html, { waitUntil: 'domcontentloaded' });
+  return tab.evaluate(snapshot, REGIONS);
+};
+
 let pages = 0;
 for (const f of a.filter((f) => b.includes(f) && !ASSET_DIRS.test(f))) {
   const [x, y] = await Promise.all([readFile(join(astro, f)), readFile(join(angular, f))]);
@@ -39,6 +104,14 @@ for (const f of a.filter((f) => b.includes(f) && !ASSET_DIRS.test(f))) {
     pages += 1;
     const [lx, ly] = [langOf(x.toString()), langOf(y.toString())];
     if (lx !== ly) problems.push(`lang differs: ${f} (${lx} vs ${ly})`);
+    const [dx, dy] = [await domOf(x.toString()), await domOf(y.toString())];
+    const hx = dx.head.join('\n');
+    const hy = dy.head.join('\n');
+    if (hx !== hy) problems.push(`<head> differs: ${f}${firstDiff(hx, hy)}`);
+    dx.body.forEach((region, i) => {
+      const other = dy.body[i] ?? '';
+      if (region !== other) problems.push(`${REGIONS[i]} differs: ${f}${firstDiff(region, other)}`);
+    });
   } else if (f.endsWith('.ics')) {
     const strip = (buf) => buf.toString().replace(/^DTSTAMP:.*\r\n/m, '');
     if (strip(x) !== strip(y)) problems.push(`.ics differs: ${f}`);
@@ -47,12 +120,16 @@ for (const f of a.filter((f) => b.includes(f) && !ASSET_DIRS.test(f))) {
   }
 }
 
+await browser.close();
+
 const assets = (files, dir) => files.filter((f) => f.startsWith(dir)).length;
-console.log(
+console.warn(
   `compare-builds: ${pages} HTML pages in both; assets: dist/_astro ${assets(a, '_astro/')} files, dist-angular/site/_assets ${assets(b, '_assets/')} files`,
 );
 if (problems.length) {
-  console.log(`${problems.length} difference(s):\n${problems.join('\n')}`);
+  console.warn(`${problems.length} difference(s):\n${problems.join('\n')}`);
   process.exit(1);
 }
-console.log('compare-builds: no differences in paths, languages, sitemaps, .ics or public files.');
+console.warn(
+  'compare-builds: no differences in paths, languages, <head>, header, mobile menu, footer, sitemaps, .ics or public files.',
+);
