@@ -175,7 +175,7 @@ All keep the **same HTML output**: element types, class names, `data-*` attribut
 2. Build pipeline: content JSON (Zod), images, sitemaps, `.ics`, 404 move, CSP; tests served by `wrangler dev`; `npm run ng:compare` (done 2026-11-28; output stays in `dist-angular/site/` until the templates are real, the churches SVG map moves to phase 4 with its component).
 3. Layout + global components (header, menus, footer, SEO head) — header/menu/i18n/a11y tests green (done 2026-11-28; Emulated encapsulation, DECISIONS §21.16).
 4. All templates and UI components — full e2e + axe green (done 2026-11-28: rehearsal with the Angular output in `dist/` → 291 passed, Lighthouse 100 on 17 URLs).
-5. Client behaviour (filters count, copy, video, contact form) + Lighthouse CI; Worker check with `wrangler dev`.
+5. Angular becomes the build (`npm run build` → `dist/`), `_headers` `/_assets/*`, check/lint/dev for Angular (done 2026-11-28; client behaviour was finished in phase 4).
 6. Cleanup: remove Astro, update CLAUDE.md/README/CI, final comparison (file list, URLs, tests, Lighthouse), owner review before any merge.
 
 ## 6. Questions for the owner — answered 2026-11-28 (DECISIONS §21.7–10)

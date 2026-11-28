@@ -246,6 +246,27 @@ Angular renders at build time only (no Angular JS in the browser); tests will us
 
 **Next (phase 5):** make Angular the real build: `npm run build` → Angular pipeline writing `dist/`; `public/_headers` `/_astro/*` → `/_assets/*` (DECISIONS §21.9); `npm run check`/`lint` for Angular; CI and the nightly workflow; `npm run dev` equivalent (samples). Phase 6: remove Astro, update CLAUDE.md/README.
 
+### Phase 5 — Angular is the build ✅ (2026-11-28)
+
+**Done** (DECISIONS §21.20–22)
+
+- `npm run build` → Angular pipeline (`scripts/build.mjs`) writing **`dist/`**; `npm run build:astro` → `dist-astro/` and `npm run compare` for the comparison; `npm run preview` = `wrangler dev`; optional `.env` loaded (environment wins).
+- `public/_headers`: long cache on `/_assets/*` instead of `/_astro/*`.
+- `npm run dev`: sample build into `dist-dev/` + `wrangler dev` on http://localhost:4321 (checked: the sample event is shown there, not in `dist/`).
+- `npm run check`: + `ngc` (strict templates, client scripts); `precheck` prepares the generated manifests (checked from a clean folder). `npm run lint`: + angular-eslint with template accessibility rules (no findings; a deliberate probe — missing alt, click without keyboard — was caught).
+- CI (`ci.yml`) and the nightly deploy (`daily-deploy.yml`) unchanged: they call the same npm scripts and deploy `dist/`. README updated (commands, organisation, build variables).
+
+**Verified (2026-11-28), clean build**
+
+- `npm run build` ✅ 48 HTML pages, 0 `.js`, 2 `.ics`, 46 sitemap URLs → `dist/`; `npm run build:astro` ✅; `npm run compare` ✅ **no differences**.
+- `npm run lint` ✅ · `npm run check` ✅ 0 errors · `npm test` ✅ **291 passed, 6 skipped** · `npm run lhci` ✅ **17 URLs: performance 100, accessibility 100, best practices 100, SEO 100** (404: SEO 60, `noindex`).
+- `npm run preview` (`wrangler dev` on `dist/`): pages 200; `/ofertar` 307 → `/ofertar/`; unknown URLs 404 (PT/ES); `/frota-code/` 410; `/doar/`, `/about-us/` 301; `/_assets/*` CSS and images and `/fonts/*` `Cache-Control: public, max-age=31536000, immutable`; HTML `max-age=0`.
+- `npx wrangler deploy --dry-run` ✅ (owner-approved; nothing uploaded): 208 files read from `dist/`, Worker bundle 6.68 KiB.
+
+**Not verified:** CI on GitHub (nothing pushed): first CI run with `wrangler dev` as test server and the Angular build; Workers Builds with the Angular build. Both happen only when the branch is pushed/merged (owner's decision).
+
+**Next (phase 6):** remove Astro (packages, `astro.config.ts`, `src/pages`, `src/components`, `src/templates`, `src/layouts`, `src/content.config.ts`, `src/lib/content.ts`, `eventArt.ts`, `postbuild.mjs`, `build:astro`/`compare`, `eslint-plugin-astro`, `prettier-plugin-astro`, `@astrojs/*`), replace `astro check` with a plain `tsc` for `src/`, `scripts/`, `tests/`, `worker/`; update CLAUDE.md; final full verification.
+
 ## Next: Phase 5 — needs
 
 1. **Owner:** the account steps above; answers in `REVIEW.md` (incl. privacy policy approval by ACIP); photos decision (open question 4); confirm DECISIONS §18–19.
