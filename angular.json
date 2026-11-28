@@ -19,7 +19,7 @@
             "server": "angular/src/main.server.ts",
             "outputMode": "static",
             "tsConfig": "angular/tsconfig.json",
-            "styles": [],
+            "styles": ["src/styles/tokens.css", "src/styles/fonts.css", "src/styles/base.css"],
             "optimization": {
               "scripts": true,
               "styles": { "minify": true, "inlineCritical": false },

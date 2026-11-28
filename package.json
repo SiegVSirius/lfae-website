@@ -22,7 +22,7 @@
     "test": "playwright test",
     "lhci": "node scripts/lhci.mjs",
     "screenshots": "node scripts/screenshots.mjs",
-    "ng:build": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && ng build && node scripts/ng-postbuild.mjs"
+    "ng:build": "node scripts/build-assets.mjs && node scripts/run-ts.mjs scripts/build-content.ts && node scripts/run-ts.mjs scripts/build-images.ts && ng build && node scripts/run-ts.mjs scripts/ng-postbuild.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
