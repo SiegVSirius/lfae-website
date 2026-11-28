@@ -1,6 +1,6 @@
 # MIGRATION — Astro → Angular
 
-_Phase 0 (inventory and risks), 2026-11-27, branch `migracao-angular`. No Angular code yet. Decisions taken in this phase are in DECISIONS.md §21; everything marked **Proposed** or listed under "Questions" waits for the owner._
+_Phase 0 (inventory and risks), 2026-11-27, branch `migracao-angular`. No Angular code yet. Decisions taken in this phase are in DECISIONS.md §21; everything marked **Proposed** waits for the owner. Owner answers of 2026-11-28 are in §6 and §7: **Angular renders at build time only; no Angular JavaScript in the browser.**_
 
 ## 0. Ground rules (owner, apply to every phase)
 
@@ -171,16 +171,23 @@ All keep the **same HTML output**: element types, class names, `data-*` attribut
 ## 5. Proposed phases (to align with the owner's 0–6 plan)
 
 0. Inventory and risks (this document). ✅
-1. **Spike** in a separate folder of this branch: Angular 22 zoneless, `outputMode: "static"`, one `**` prerendered route, 2 pages (home + contacto PT/ES) and the 404; measure JS size and Lighthouse; check hydration zoneless, trailing slash, 404 at an unknown URL, CSP. **Go/no-go** on R1/R3/R4/R7.
+1. **Spike** (updated for build-only Angular, §7): Angular 22 zoneless, `outputMode: "static"`, one `**` prerendered route, a few pages (PT/ES) and the 404; post-build step that removes Angular's scripts, inlines one vanilla script with its CSP hash and flattens into a separate output folder; check trailing slash, file layout, zero Angular JS, CSP. **Go/no-go** on R3/R10/R11/R20.
 2. Build pipeline: content JSON (Zod), images, maps, sitemaps, `.ics`, 404 move, CSP, output in `dist/`; test config switched to the new build.
 3. Layout + global components (header, menus, footer, SEO head) — header/menu/i18n/a11y tests green.
 4. All templates and UI components — full e2e + axe green.
 5. Client behaviour (filters count, copy, video, contact form) + Lighthouse CI; Worker check with `wrangler dev`.
 6. Cleanup: remove Astro, update CLAUDE.md/README/CI, final comparison (file list, URLs, tests, Lighthouse), owner review before any merge.
 
-## 6. Questions for the owner
+## 6. Questions for the owner — answered 2026-11-28 (DECISIONS §21.7–10)
 
-1. **How much JavaScript is acceptable?** (a) A real Angular app on every page (hydrated, ~tens of KB of framework JS per page), or (b) Angular used only to _build_ the pages, with the runtime removed from the HTML and the current small scripts kept (near-zero JS, like today). (a) is "Angular" in the browser but risks Lighthouse and the CSP; (b) keeps today's performance but Angular does nothing in the browser.
-2. **Test preview server:** may `playwright.config.ts` use `npx wrangler dev --port 4321` (same behaviour as production) instead of `astro preview`?
-3. **`public/_headers`:** may the long-cache rule for `/_astro/*` be replaced by the Angular output path (e.g. `/media/*` or hashed `*.js`/`*.css`)? Functionally the same, only the path.
-4. Do the 7 phases above match your plan, or should I follow a different split?
+1. **JavaScript:** (b) — «o Angular só a gerar as páginas no build, mantendo os scripts pequenos de hoje». Angular is a build-time renderer; no Angular runtime in the browser.
+2. **Test preview server** `npx wrangler dev --port 4321`: «Sim».
+3. **`public/_headers`** cache rule moved from `/_astro/*` to Angular's hashed-file path: «Sim».
+4. **Phases:** «Não sei. Vamos fazer a migração para Angular e depois continuar a partir daí.» → §5 is the working plan.
+
+## 7. Effect of answer 1 (build-only Angular) on the plan
+
+- **R1, R2, R4, R7, R9 mostly disappear:** nothing boots in the browser, so no framework JS, no hydration mismatch, no router rewriting URLs, no router on the 404 page, no content bundle in the browser.
+- **§3.4 changes:** the client scripts stay **vanilla TypeScript** (moved out of the `.astro` files into framework-free modules, e.g. `src/client/*.ts`), bundled by esbuild at build time and inlined as `<script type="module">` only in the pages that need them — the same model as Astro today, so the CSP hashes work the same way.
+- **New risk R20 — stripping Angular from the output:** the post-build step must remove every Angular `<script>` (main/polyfills/chunks, event-dispatch/`jsaction` inline script) and the `modulepreload` links, and must not leave inline event handlers (critical-CSS inlining adds `onload="this.media='all'"`, blocked by the CSP → set `optimization.styles.inlineCritical: false` or handle it). `ng-state` JSON, `ng-version`/`ngh`/`_ngcontent-*` attributes are harmless but can be removed. A test should fail if any Angular JS reaches `dist/`.
+- **R3 (CSP)** becomes the same job as today: hash the inlined vanilla scripts per page and write the same `<meta>` policy.

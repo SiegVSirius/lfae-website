@@ -260,7 +260,10 @@ Owner's request: migrate the site from Astro to Angular in phases 0–6, one per
 4. **Static output with `outputMode: "static"`** and build-time prerendering (`RenderMode.Prerender`); no server at runtime.
 5. **Framework-free modules stay where they are:** `src/i18n/{config,routes,utils,ui/*}.ts` and `src/lib/{events,video,contact,ics,markdown,jsonld}.ts` keep their paths and stay free of Astro/Angular imports, because the unit tests and the Worker import them directly.
 6. **The final static files are in `dist/`** at the same layout as today (tests read `dist/`, `wrangler.toml` serves `./dist`).
-7. **Open (owner):** how much browser JavaScript is acceptable (hydrated Angular app vs. build-only Angular); preview server for tests; `_headers` cache path for Angular's hashed files — see `MIGRATION.md` §6.
+7. **Angular renders the pages at build time only** (owner, 2026-11-28: «o Angular só a gerar as páginas no build, mantendo os scripts pequenos de hoje»). The prerendered HTML ships **without the Angular runtime** (no hydration, no router in the browser); the current small vanilla scripts (menus, filter count, copy, video, contact form) stay the only browser JavaScript, inlined per page with CSP hashes as today. Consequences: risks R1, R2, R4, R7, R9 of `MIGRATION.md` mostly disappear; a post-build step removes Angular's scripts and must be tested.
+8. **Test preview server:** `playwright.config.ts` will start `npx wrangler dev --port 4321` instead of `astro preview` (owner: «Sim»), so tests run with the production behaviour (trailing slash, nested 404, 410s).
+9. **`public/_headers`:** the long-cache rule for `/_astro/*` is replaced by the path of Angular's hashed files once that path is known (owner: «Sim»). Same caching, new path.
+10. **Phases:** no fixed split from the owner («Vamos fazer a migração para Angular e depois continuar a partir daí»); `MIGRATION.md` §5 is the working plan, adjusted as needed, one phase per session with a plan shown before coding.
 
 ---
 
