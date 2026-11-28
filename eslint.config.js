@@ -16,6 +16,8 @@ export default [
       'test-results/',
       'playwright-report/',
       '.lighthouseci/',
+      '.angular/',
+      'dist-angular/',
     ],
   },
   js.configs.recommended,
@@ -27,5 +29,10 @@ export default [
       '@typescript-eslint/consistent-type-imports': 'error',
       'no-console': ['warn', { allow: ['warn', 'error'] }],
     },
+  },
+  {
+    // Angular components may be empty classes carrying only a decorator (DECISIONS §21).
+    files: ['angular/**/*.ts'],
+    rules: { '@typescript-eslint/no-extraneous-class': ['error', { allowWithDecorator: true }] },
   },
 ];

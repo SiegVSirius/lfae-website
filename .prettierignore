@@ -10,3 +10,5 @@ test-results/
 playwright-report/
 .lighthouseci/
 DECISIONS.md
+.angular/
+dist-angular/
